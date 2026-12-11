@@ -1,9 +1,9 @@
 # Canonical Exercise Catalog
 
-> Regenerated from the exact Git index on `2026-11-27` by `tools/refresh_structure_catalogs.py`.
+> Regenerated from the exact Git index on `2026-12-11` by `tools/refresh_structure_catalogs.py`.
 
-- Base HEAD: `685e0353aeca0886ed60483c3dc976728c30daa1`
-- Source-index fingerprint: `sha256:11886465719b66d0dea6fde6e3b2d40ad626c2729dca268b98135642c85aa72c` (generated outputs excluded)
+- Base HEAD: `0dcd74ba8bd805ef9a9574d39dc766cafa9a3868`
+- Source-index fingerprint: `sha256:409194b757a4b8e96bc2e145be137bb13a82c8a33bd5c2ec01ac39df69724ec0` (generated outputs excluded)
 
 This catalog proves repository presence and path integrity only. It does not prove that an exercise runs, that Kevin can explain it, or that it is mastered or portfolio-ready.
 
@@ -245,7 +245,7 @@ This catalog proves repository presence and path integrity only. It does not pro
 | `Week7NodejsAndReact/Day3MiniProject/Exercises/RealTimeChatApp` | Mini Project | CSS \| HTML \| JSON \| JavaScript | 8 | present (canonical) | [source](<../../Week7NodejsAndReact/Day3MiniProject/Exercises/RealTimeChatApp>); runtime unverified |
 | `Week7NodejsAndReact/Day3MiniProject/Exercises/TaskManagementAPI` | Mini Project | JSON \| JavaScript | 15 | present (canonical) | [source](<../../Week7NodejsAndReact/Day3MiniProject/Exercises/TaskManagementAPI>); runtime unverified |
 | `Week7NodejsAndReact/Day4IntroductionToReact/DailyChallenge/ReactCarousel` | Daily Challenge | CSS \| HTML \| JSON \| JavaScript | 11 | present (canonical) | [source](<../../Week7NodejsAndReact/Day4IntroductionToReact/DailyChallenge/ReactCarousel>); runtime unverified |
-| `Week7NodejsAndReact/Day4IntroductionToReact/Exercises/ExercisesXP` | Exercise | CSS \| HTML \| JSON \| JavaScript | 15 | present (canonical) | [source](<../../Week7NodejsAndReact/Day4IntroductionToReact/Exercises/ExercisesXP>); runtime unverified |
+| `Week7NodejsAndReact/Day4IntroductionToReact/Exercises/ExercisesXP` | Exercise | CSS \| HTML \| JSON \| JavaScript | 16 | present (canonical) | [source](<../../Week7NodejsAndReact/Day4IntroductionToReact/Exercises/ExercisesXP>); runtime unverified |
 | `Week7NodejsAndReact/Day4IntroductionToReact/Exercises/ExercisesXPGold` | Exercise | CSS \| HTML \| JSON \| JavaScript | 20 | present (canonical) | [source](<../../Week7NodejsAndReact/Day4IntroductionToReact/Exercises/ExercisesXPGold>); runtime unverified |
 | `Week7NodejsAndReact/Day4IntroductionToReact/Exercises/LandingPageUsingReact` | Mini Project | CSS \| HTML \| JSON \| JavaScript | 16 | present (canonical) | [source](<../../Week7NodejsAndReact/Day4IntroductionToReact/Exercises/LandingPageUsingReact>); runtime unverified |
 | `Week7NodejsAndReact/Day5ReactComponentsAndState/DailyChallenge/VotingApp` | Daily Challenge | CSS \| HTML \| JSON \| JavaScript | 10 | present (canonical) | [source](<../../Week7NodejsAndReact/Day5ReactComponentsAndState/DailyChallenge/VotingApp>); runtime unverified |
