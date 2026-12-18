@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/readme/fullstack2026-banner.svg">
-    <img src="./assets/readme/fullstack2026-banner-animated.svg" width="100%" alt="Fullstack 2026 — Evidence-led weeks, tests and transparent audits">
+    <source media="(prefers-reduced-motion: no-preference)" srcset="./assets/readme/fullstack2026-banner-animated.svg">
+    <img src="./assets/readme/fullstack2026-banner.svg" width="100%" alt="Fullstack 2026 — Evidence-led weeks, tests and transparent audits">
   </picture>
 </p>
 
