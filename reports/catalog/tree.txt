@@ -1,8 +1,8 @@
 Fullstack2026 canonical Git-index tree
-Regenerated: 2026-12-11
-Base HEAD: 0dcd74ba8bd805ef9a9574d39dc766cafa9a3868
-Source-index SHA-256 (generated outputs excluded): 409194b757a4b8e96bc2e145be137bb13a82c8a33bd5c2ec01ac39df69724ec0
-Indexed files: 3220
+Regenerated: 2026-12-18
+Base HEAD: 72d252ca6effdde885b264a7dd9b3c603040fa35
+Source-index SHA-256 (generated outputs excluded): 052afd70e1adba608802dfef0a43a898100272a921c3f8cd7f1a5c2d7c75cab0
+Indexed files: 3222
 
 .
 ├── .github
@@ -444,6 +444,8 @@ Indexed files: 3220
 │   │   ├── cosmic-banner.svg
 │   │   ├── folder-pulse.svg
 │   │   ├── fullstack-banner.svg
+│   │   ├── fullstack2026-banner-animated.svg
+│   │   ├── fullstack2026-banner.svg
 │   │   ├── health-center.svg
 │   │   ├── learning-orbit.svg
 │   │   ├── README.md
