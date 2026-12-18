@@ -1,3 +1,10 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: no-preference)" srcset="./assets/readme/fullstack2026-banner-animated.svg">
+    <img src="./assets/readme/fullstack2026-banner.svg" width="100%" alt="Fullstack 2026 — Evidence-led weeks, tests and transparent audits">
+  </picture>
+</p>
+
 <div align="center">
 
 <img src="./assets/readme/hero/root-banner.svg" width="100%" alt="Fullstack2026 fourteen-week course map: Weeks 1–6 hold my Python, JavaScript, TypeScript, SQL and Node.js work; Weeks 7–14 hold the React, Redux, TypeScript and web projects.">
