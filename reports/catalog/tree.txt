@@ -1,8 +1,8 @@
 Fullstack2026 canonical Git-index tree
-Regenerated: 2026-11-27
-Base HEAD: 685e0353aeca0886ed60483c3dc976728c30daa1
-Source-index SHA-256 (generated outputs excluded): 11886465719b66d0dea6fde6e3b2d40ad626c2729dca268b98135642c85aa72c
-Indexed files: 3219
+Regenerated: 2026-12-11
+Base HEAD: 0dcd74ba8bd805ef9a9574d39dc766cafa9a3868
+Source-index SHA-256 (generated outputs excluded): 409194b757a4b8e96bc2e145be137bb13a82c8a33bd5c2ec01ac39df69724ec0
+Indexed files: 3220
 
 .
 ├── .github
@@ -3005,6 +3005,7 @@ Indexed files: 3219
 │   │   │   │   │   ├── main.jsx
 │   │   │   │   │   └── README.md
 │   │   │   │   ├── index.html
+│   │   │   │   ├── package-lock.json
 │   │   │   │   ├── package.json
 │   │   │   │   ├── README.md
 │   │   │   │   └── vite.config.js
