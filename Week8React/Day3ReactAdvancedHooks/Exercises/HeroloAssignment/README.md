@@ -16,6 +16,10 @@ The demo opens on Tel Aviv using Open-Meteo. Try adding the city to Favorites, r
 
 The original no-key mode uses Open-Meteo, so it still runs straight after `npm install`. The provider selector also supports AccuWeather through a same-origin Node proxy: its account key stays on the server, never in the browser bundle. Both modes keep the existing city search, favorites, unit switch and theme.
 
+![The weather app with city search, the Open-Meteo provider and a five-day forecast](../../../../assets/readme/screens/herolo-weather.jpg)
+
+_Captured on 21 December 2026. The forecast is a snapshot of the public site on the capture date._
+
 ## ▶️ How to run
 
 ```bash

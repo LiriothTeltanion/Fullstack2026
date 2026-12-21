@@ -10,6 +10,10 @@
 
 A drum kit in the browser. There are nine pads, and each one plays its sound when I press its key or click it.
 
+![Drum pads with A through L shortcuts and one sound per key](../../../../assets/readme/screens/drum-pads.jpg)
+
+_Captured on 21 December 2026. The local browser view shows the keyboard mapping._
+
 ## ▶️ How to run
 
 Open `index.html` in a browser (or run `npm run dev` from the repo root and go to `http://localhost:8000/Week3JavaScriptandDOM/Day5MiniProject/Exercises/drumset-mini/`). Press `A S D F G H J K L` or click the pads. The nine `.wav` files are already in `sounds/`.

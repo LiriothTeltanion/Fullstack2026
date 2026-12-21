@@ -182,6 +182,15 @@ The [course map](.learning/course-map.yml) lists every week and day, and the [di
 
 Open either exercise's local `index.html` in a browser. Both screenshots were captured from this repository on 21 December 2026.
 
+## From a browser exercise to a React app
+
+| [Herolo Weather](https://fullstack2026-herolo.onrender.com/) | [Collaborative Storytelling](https://fullstack2026-storytelling.onrender.com/) |
+| --- | --- |
+| ![City search, a Tel Aviv forecast and five daily cards with Open-Meteo selected](assets/readme/screens/herolo-weather.jpg) | ![Public sign-in screen with empty fields, a registration tab and a theme switch](assets/readme/screens/story-sign-in.jpg) |
+| [Read the weather exercise](Week8React/Day3ReactAdvancedHooks/Exercises/HeroloAssignment/README.md) | [Read the client and server setup](Week10AdvancedTypeScriptAndAuthentication/Day4TypeScriptAuthenticationProject/Exercises/CollaborativeStorytellingApp/README.md) |
+
+Captured on 21 December 2026 from the public Render frontends. The forecast reflects that session. The storytelling preview stops at the sign-in screen.
+
 ## 🌟 Project highlights
 
 In the [exercise showcase](https://kevincusnir.netlify.app), choose **React** or **Redux** and type a project name to narrow the list. Each card links to the exercise on GitHub. Static browser exercises also have an **Open demo** button.

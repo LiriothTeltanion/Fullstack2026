@@ -10,6 +10,10 @@
 
 A collaborative story editor with a React TypeScript client, Redux Toolkit and an Express API backed by PostgreSQL. Authors invite collaborators to continue their stories. The author alone can delete the story or remove collaborators.
 
+![Public story editor landing page with blank login fields and a sign-up tab](../../../../assets/readme/screens/story-sign-in.jpg)
+
+_Captured on 21 December 2026. This public screen is visible before signing in._
+
 ## ▶️ How to run
 
 Create a new local PostgreSQL database named storytelling first.
