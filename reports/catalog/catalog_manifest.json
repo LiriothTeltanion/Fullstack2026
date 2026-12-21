@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
-  "generated_on": "2026-12-11",
+  "generated_on": "2026-12-21",
   "generator": "tools/refresh_structure_catalogs.py",
-  "base_head": "0dcd74ba8bd805ef9a9574d39dc766cafa9a3868",
-  "source_index_sha256": "409194b757a4b8e96bc2e145be137bb13a82c8a33bd5c2ec01ac39df69724ec0",
-  "source_index_file_count": 3213,
+  "base_head": "796fe0965bf7b5852e964fe81a5f641151d96ce3",
+  "source_index_sha256": "83cca3b57b468f9ffb164b44128543bf0d0ec35d49f8df0ad13527555a904dd1",
+  "source_index_file_count": 3215,
   "fingerprint_excludes": [
     "reports/catalog/catalog_manifest.json",
     "reports/catalog/exercise_catalog.csv",

@@ -173,6 +173,15 @@ The [course map](.learning/course-map.yml) lists every week and day, and the [di
 
 ---
 
+## Two JavaScript exercises to try
+
+| [Pixel art](Week3JavaScriptandDOM/Day5MiniProject/Exercises/MiniProjectColoringGame/index.html) | [Drum pads](Week3JavaScriptandDOM/Day5MiniProject/Exercises/drumset-mini/index.html) |
+| --- | --- |
+| ![A small white and orange rocket drawn on the 16 by 16 grid with the color picker visible](assets/readme/screens/rocket-grid.jpg) | ![The nine pads in the drum kit, each labelled with its sound and keyboard shortcut](assets/readme/screens/drum-pads.jpg) |
+| Try changing the grid size, choosing a color and dragging across the cells. The rocket was drawn through the controls. | Compare the keyboard and pointer handlers. The sound samples are separate from the interface. |
+
+Open either exercise's local `index.html` in a browser. Both screenshots were captured from this repository on 21 December 2026.
+
 ## 🌟 Project highlights
 
 In the [exercise showcase](https://kevincusnir.netlify.app), choose **React** or **Redux** and type a project name to narrow the list. Each card links to the exercise on GitHub. Static browser exercises also have an **Open demo** button.
