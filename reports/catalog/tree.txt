@@ -1,8 +1,8 @@
 Fullstack2026 canonical Git-index tree
 Regenerated: 2026-12-21
-Base HEAD: 796fe0965bf7b5852e964fe81a5f641151d96ce3
-Source-index SHA-256 (generated outputs excluded): 83cca3b57b468f9ffb164b44128543bf0d0ec35d49f8df0ad13527555a904dd1
-Indexed files: 3222
+Base HEAD: 3ea551481d3fb0ccc44b244e5be8078bbeea36a4
+Source-index SHA-256 (generated outputs excluded): 929e21635b5701dddcd01c4800e371d8a4458d9a846b139262d2f76702a4f79e
+Indexed files: 3224
 
 .
 ├── .github
@@ -443,7 +443,9 @@ Indexed files: 3222
 │   │   │   └── workflows-93d7c4b837.svg
 │   │   ├── screens
 │   │   │   ├── drum-pads.jpg
-│   │   │   └── rocket-grid.jpg
+│   │   │   ├── herolo-weather.jpg
+│   │   │   ├── rocket-grid.jpg
+│   │   │   └── story-sign-in.jpg
 │   │   ├── cosmic-banner.svg
 │   │   ├── folder-pulse.svg
 │   │   ├── fullstack-banner.svg
