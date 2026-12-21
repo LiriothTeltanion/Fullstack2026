@@ -17,6 +17,7 @@ does not reinterpret early work as production-ready code.
 
 ### Added
 
+- 2026-12-21 09:27 Asia/Jerusalem · Add weather and story sign-in captures to the [browser gallery](README.md#from-a-browser-exercise-to-a-react-app). Show each of the four exercises in its own guide.
 - Added the Week 4 Day 5 daily challenges (Gifs and Promise.all()) and the
   Week 14 Day 7 Search Book App, with READMEs and progress cards. The showcase
   now lists 264 exercises.

@@ -10,6 +10,10 @@
 
 A pixel drawing board. I pick a color, hold the mouse button down and drag across the grid, and every square I pass gets painted.
 
+![A white and orange rocket on a 16 by 16 pixel grid beside the color picker](../../../../assets/readme/screens/rocket-grid.jpg)
+
+_Captured on 21 December 2026. The rocket was drawn with the grid and palette controls._
+
 ## ▶️ How to run
 
 Open `index.html` in a browser (or run `npm run dev` from the repo root and go to `http://localhost:8000/Week3JavaScriptandDOM/Day5MiniProject/Exercises/MiniProjectColoringGame/`).
