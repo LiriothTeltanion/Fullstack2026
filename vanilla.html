@@ -1,0 +1,48 @@
+<!doctype html>
+<html dir="ltr" lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src data:; frame-src 'self' about:; connect-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>Browser lab · Fullstack2026</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b1029'/%3E%3Ctext x='32' y='42' font-size='28' text-anchor='middle' fill='%2367e8f9' font-family='Segoe UI,Arial' font-weight='800'%3EKC%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/course/vanilla/lab.css">
+<script defer src="assets/course/vanilla/runtime.js"></script>
+<script defer src="assets/course/vanilla/lab.js"></script>
+</head>
+<body>
+<header>
+<a href="index.html" id="home">← Fullstack2026</a>
+<div><a id="code" href="code.html">Files</a>
+<a href="https://github.com/LiriothTeltanion/Fullstack2026" id="git" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+<select id="lang" aria-label="Language · Idioma · שפה">
+<option value="en">EN</option><option value="es">ES</option><option value="he">HE</option>
+</select></div>
+</header>
+<main>
+<div class="heading"><small id="label">FULLSTACK2026</small><h1 id="title">Browser lab</h1></div>
+<div class="options">
+<label><span id="labLabel">Exercise</span><select id="lab"></select></label>
+<label><span id="fileLabel">Entry point</span><select id="page"></select></label>
+</div>
+<div class="details" id="explanation"></div>
+<details id="options" hidden>
+<summary id="toggle">Sample answers</summary>
+<label><span id="help"></span><textarea rows="3" id="lines" dir="auto" spellcheck="false" autocomplete="off"></textarea></label>
+</details>
+<div class="actions">
+<button type="button" disabled id="run">Run</button>
+<button type="button" id="stop" hidden>Stop</button>
+<a href="#" hidden id="original" target="_blank" rel="noopener noreferrer">Original ↗</a>
+</div>
+<p id="status" role="status"></p>
+<div class="output" id="output">
+<div id="view"></div>
+<section id="trace" hidden><h2 id="consoleLabel">Console</h2><pre id="log" tabindex="0" dir="ltr"></pre></section>
+</div>
+<footer id="privacy"></footer>
+</main>
+</body>
+</html>

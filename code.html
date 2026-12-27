@@ -6,7 +6,7 @@
 <meta name="color-scheme" content="dark">
 <meta name="referrer" content="no-referrer">
 <title>Source library · Fullstack2026</title>
-<meta name="description" content="Search source files and exercise instructions from fourteen weeks of full-stack development. Run reviewed HTML exercises in your browser.">
+<meta name="description" content="Search source files and exercise instructions from fourteen weeks of full-stack development. Open interactive demos across every week.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b1029'/%3E%3Ctext x='32' y='42' font-size='28' text-anchor='middle' fill='%2367e8f9' font-family='Segoe UI,Arial' font-weight='800'%3EKC%3C/text%3E%3C/svg%3E">
 <link rel="stylesheet" href="assets/course/reader.css">
 <script defer src="assets/course/reader.js"></script>
@@ -20,7 +20,8 @@
 </header>
 <main>
   <div class="headline"><div><h1>Source <span>library</span></h1><p>Search 14 weeks of code, instructions and notes.</p></div>
-    <button id="examples" type="button" aria-pressed="false"><span aria-hidden="true">▶</span> Browser exercises <strong id="labs"></strong></button>
+    <div class="lab-tabs"><button id="demos" type="button" aria-pressed="false">▶ All demos <strong id="demo-count"></strong></button>
+    <button id="examples" type="button" aria-pressed="false"><span aria-hidden="true">▶</span> Inline previews <strong id="labs"></strong></button></div>
   </div>
   <div class="filters" role="search">
     <label class="search"><svg viewBox="0 0 24 24" width="23" height="23" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 7 7"/></svg>
@@ -49,6 +50,7 @@
         <div class="context">
           <span id="meta"></span>
           <button id="siblings" type="button">Same folder</button>
+          <a id="demo" hidden>▶ Open demo</a>
           <button id="run" type="button" hidden>▶ Run</button>
         </div>
       </div>

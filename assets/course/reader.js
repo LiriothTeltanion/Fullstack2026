@@ -13,7 +13,7 @@
   const words = (s) => s.replace(/[_-]+/g, ' ').replace(/([a-z])([A-Z])/g,'$1 $2');
   const compare = new Intl.Collator('en', { numeric: true }).compare;
   const PAGE = 40;
-  const state = { files: [], matches: [], byPath: new Map(), examples: new Map(), position: 0, folder: '', labs: false };
+  const state = { files: [], matches: [], byPath: new Map(), examples: new Map(), position: 0, folder: '', labs: false, demos: false, routes: new Map() };
   let debounce, generation = 0;
   function textNode(tag, value, cls) {
     const element = document.createElement(tag);
@@ -28,10 +28,14 @@
     const week = String(Number(path.match(/^Week(\d+)/)[1]));
     const type = typeNames[name.split('.').pop().toLowerCase()] || 'Other';
     const example = state.examples.get(path);
-    const heading = example ? example[1] : name;
+    let parent = folder;
+    while (parent && !state.routes.has(parent)) parent = parent.split('/').slice(0,-1).join('/');
+    const demo = state.routes.get(parent);
+    const primary = !!demo && name === 'README.md' && folder === parent;
+    const heading = example ? example[1] : primary ? words(folder.split('/').pop()) : name;
     const context = parts.slice(1).reverse().map(words).join(' · ');
     const label = [path, context, type, heading].join(' ').toLowerCase();
-    return { path, source, folder, name, type, week, context, heading, label, code: source.toLowerCase(), example };
+    return { path, source, folder, name, type, week, context, heading, label, code: source.toLowerCase(), example, demo, primary };
   }
   function fromAddress() {
     const url = new URL(location.href);
@@ -40,7 +44,8 @@
     el('kind').value = types.includes(get('type')) ? get('type') : '';
     el('week').value = /^(?:[1-9]|1[0-4])$/.test(get('week')) ? get('week') : '';
     state.folder = get('folder').replace(/\/+$/, '');
-    state.labs = get('examples') === '1';
+    state.demos = get('demos') === '1';
+    state.labs = !state.demos && get('examples') === '1';
     apply(get('file'), false);
   }
   function address(method) {
@@ -48,7 +53,7 @@
     url.search = '';
     const values = {
       q: el('q').value.trim(), week: el('week').value, type: el('kind').value,
-      folder: state.folder, examples: state.labs ? '1' : '',
+      folder: state.folder, demos: state.demos ? '1' : '', examples: state.labs ? '1' : '',
       file: state.matches[state.position]?.path
     };
     for (const [key, value] of Object.entries(values)) if (value) url.searchParams.set(key, value);
@@ -56,6 +61,7 @@
   }
   function reset() {
     el('q').value = el('week').value = el('kind').value = state.folder = '';
+    state.demos = false;
     state.labs = false;
     apply();
     el('q').focus();
@@ -67,13 +73,14 @@
     const week = el('week').value, kind = el('kind').value;
     state.terms = [...new Set(query.split(/\s+/).filter(Boolean))];
     state.matches = state.files.filter(file =>
-      (!state.labs || file.example) && (!week || file.week === week) && (!kind || file.type === kind) &&
+      (!state.demos || file.primary) && (!state.labs || file.example) && (!week || file.week === week) && (!kind || file.type === kind) &&
       (!state.folder || file.path.startsWith(state.folder + '/')) &&
       state.terms.every(term => file.label.includes(term) || file.code.includes(term))
     );
     if (!requested && state.folder) requested = state.folder + '/README.md';
     state.position = Math.max(0, state.matches.findIndex(file => file.path === requested));
     const count = state.matches.length;
+    el('demos').setAttribute('aria-pressed', String(state.demos));
     el('examples').setAttribute('aria-pressed', String(state.labs));
     el('scope').hidden = !state.folder;
     el('scope').textContent = words(state.folder.split('/').pop()) + ' ×';
@@ -102,13 +109,20 @@
       const item = textNode('button', '', 'file');
       item.dataset.index = String(pos);
       if (pos === state.position) item.setAttribute('aria-current', 'true');
-      item.append(textNode('small', 'Week ' + file.week + '  /  ' + file.type + (file.example ? '  /  ▶ Run' : '')));
+      item.append(textNode('small', 'Week ' + file.week + '  /  ' + file.type + (file.example ? '  /  ▶ Run' : file.demo ? '  /  ▶ '+file.demo.label : '')));
       item.append(textNode('b', file.heading));
       const context = file.context || words(file.folder);
       item.append(textNode('span', context.length > 105 ? context.slice(0, 102) + '…' : context));
       item.title = file.path;
       item.onclick = () => choose(pos, true);
-      list.append(item);
+      if (state.demos && file.demo) {
+        const row = textNode('div', '', 'demo-row');
+        const open = textNode('a', '▶ Open', 'quick-demo');
+        open.href = file.demo.href;
+        open.setAttribute('aria-label', 'Open demo for '+file.heading+' · '+file.context);
+        row.append(item, open);
+        list.append(row);
+      } else list.append(item);
     });
     if (start + PAGE < state.matches.length) addPage('Next files ↓', start + PAGE);
     const current = list.querySelector('[aria-current]');
@@ -161,6 +175,11 @@
     el('next').disabled = state.position + 1 >= state.matches.length;
     el('filename').textContent = file.example ? file.heading + ' · ' + file.name : file.name;
     el('directory').textContent = file.folder.split('/').join(' / ');
+    el('demo').hidden = !file.demo;
+    if (file.demo) {
+      el('demo').href = file.demo.href;
+      el('demo').textContent = '▶ Open demo · '+file.demo.label;
+    }
     el('run').hidden = !file.example;
     el('run').disabled = false;
     const lines = file.source.split(/\r?\n/);
@@ -250,7 +269,9 @@
       return res.json();
     };
     try {
-      const [rows, labs] = await Promise.all([get('lessons.json'), get('assets/course/examples.json')]);
+      const [rows, labs, routes] = await Promise.all([get('lessons.json'), get('assets/course/examples.json'), get('assets/course/demos.json')]);
+      state.routes = new Map(Object.entries(routes));
+      el('demo-count').textContent = number(state.routes.size);
       state.examples = new Map(labs.map(item => [item[0],item]));
       state.files = rows.map(makeFile).sort((a,b) => compare(a.path,b.path));
       state.byPath = new Map(state.files.map(f => [f.path,f]));
@@ -267,7 +288,14 @@
   el('week').onchange = el('kind').onchange = () => apply();
   el('reset').onclick = el('clear').onclick = reset;
   el('retry').onclick = () => location.reload();
+  el('demos').onclick = () => {
+    state.demos = !state.demos;
+    state.labs = false;
+    if (state.demos) el('kind').value = el('week').value = el('q').value = state.folder = '';
+    apply();
+  };
   el('examples').onclick = () => {
+    state.demos = false;
     state.labs = !state.labs;
     if (state.labs) el('kind').value = el('week').value = el('q').value = state.folder = '';
     apply();
@@ -276,6 +304,7 @@
   el('siblings').onclick = () => {
     const file = state.matches[state.position];
     state.folder = file.folder;
+    state.demos = false;
     state.labs = false; el('week').value = el('kind').value = el('q').value = '';
     apply(file.path, false);address('pushState');
     if (matchMedia('(max-width:850px)').matches) el('results').scrollIntoView({block:'start'});

@@ -1,0 +1,1432 @@
+{
+  "version": 1,
+  "items": {
+    "Week3JavaScriptandDOM/Day1IntroductiontoJavaScript/Exercises/ExercisesXP": {
+      "id": 0,
+      "week": 3,
+      "title": "Exercises XP",
+      "entry": "index.html",
+      "pages": [
+        "index.html"
+      ],
+      "mode": "page",
+      "files": [
+        "index.html",
+        "script.js"
+      ],
+      "media": "",
+      "answers": [
+        "12"
+      ],
+      "sample": false,
+      "sha256": "262c48a74f75f47bc280fe8eb95a96de959bef1c2188f6a20e8e1b7f6f98e404"
+    },
+    "Week3JavaScriptandDOM/Day1IntroductiontoJavaScript/Exercises/ExercisesXPGold": {
+      "id": 1,
+      "week": 3,
+      "title": "Exercises XP Gold",
+      "entry": "index.html",
+      "pages": [
+        "index.html"
+      ],
+      "mode": "page",
+      "files": [
+        "index.html",
+        "script.js"
+      ],
+      "media": "",
+      "answers": [
+        "wendy"
+      ],
+      "sample": false,
+      "sha256": "8b70e43eb16a3a6066e6541963f945ea5749e2390060efe20f108e7b2df9848f"
+    },
+    "Week3JavaScriptandDOM/Day1IntroductiontoJavaScript/Exercises/ExercisesXPNinja": {
+      "id": 2,
+      "week": 3,
+      "title": "Exercises XP Ninja",
+      "entry": "index.js",
+      "pages": [
+        "index.js"
+      ],
+      "mode": "console",
+      "files": [
+        "index.js"
+      ],
+      "media": "",
+      "answers": [],
+      "sample": false,
+      "sha256": "ebdbc42dbe6d8e962c3720a4b967088c6302a5b9facc70a2320d6a7adb7b6d9d"
+    },
+    "Week3JavaScriptandDOM/Day1IntroductiontoJavaScript/DailyChallenge/DailyChallengeNotBad": {
+      "id": 3,
+      "week": 3,
+      "title": "Not Bad",
+      "entry": "index.html",
+      "pages": [
+        "index.html"
+      ],
+      "mode": "page",
+      "files": [
+        "index.html",
+        "script.js"
+      ],
+      "media": "",
+      "answers": [
+        "The class is not that bad."
+      ],
+      "sample": false,
+      "sha256": "1dfa13bf185e5b05ad71a65df89ca60fae709c54d44cb0f4eb2c35a43e538819"
+    },
+    "Week3JavaScriptandDOM/Day1IntroductiontoJavaScript/DailyChallenge/DailyChallengeStars": {
+      "id": 4,
+      "week": 3,
+      "title": "Stars",
+      "entry": "index.html",
+      "pages": [
+        "index.html"
+      ],
+      "mode": "page",
+      "files": [
+        "index.html",
+        "script.js"
+      ],
+      "media": "",
+      "answers": [],
+      "sample": false,
+      "sha256": "c5ab323446058cbc3cdbd4e419b7297626c54b2424d0da5373694846008e0bc9"
+    },
+    "Week3JavaScriptandDOM/Day1IntroductiontoJavaScript/DailyChallenge/BubbleSort": {
+      "id": 5,
+      "week": 3,
+      "title": "Bubble Sort",
+      "entry": "index.js",
+      "pages": [
+        "index.js"
+      ],
+      "mode": "console",
+      "files": [
+        "index.js"
+      ],
+      "media": "",
+      "answers": [],
+      "sample": false,
+      "sha256": "027ec4718f40f5eb9ec279bb738228902c44c1cbd5f2fd5989d555f8c90560ae"
+    },
+    "Week3JavaScriptandDOM/Day2FunctionsandDOMIntroduction/Exercises/ExercisesXP": {
+      "id": 6,
+      "week": 3,
+      "title": "Exercises XP",
+      "entry": "index.html",
+      "pages": [
+        "index.html"
+      ],
+      "mode": "page",
+      "files": [
+        "index.html",
+        "script.js"
+      ],
+      "media": "",
+      "answers": [
+        "3",
+        "London",
+        "4"
+      ],
+      "sample": false,
+      "sha256": "24acf6b3ae84a8ddd002fceefe0054e905022505e1335821a132e8b130730a2a"
+    },
+    "Week3JavaScriptandDOM/Day2FunctionsandDOMIntroduction/Exercises/ExercisesXPGold": {
+      "id": 7,
+      "week": 3,
+      "title": "Exercises XP Gold",
+      "entry": "index.html",
+      "pages": [
+        "index.html"
+      ],
+      "mode": "page",
+      "files": [
+        "index.html",
+        "index.js"
+      ],
+      "media": "",
+      "answers": [],
+      "sample": false,
+      "sha256": "d8902a375c7064edcb1af684a67c21a89056ea523c5e5961064584a3ae430014"
+    },
+    "Week3JavaScriptandDOM/Day2FunctionsandDOMIntroduction/Exercises/ExercisesXPNinja": {
+      "id": 8,
+      "week": 3,
+      "title": "Exercises XP Ninja",
+      "entry": "index.html",
+      "pages": [
+        "index.html"
+      ],
+      "mode": "page",
+      "files": [
+        "index.html",
+        "index.js"
+      ],
+      "media": "",
+      "answers": [],
+      "sample": false,
+      "sha256": "44802928f15576e4c59a33e86e895c9afa62e646ded3b9db7e425f1a16337d8a"
+    },
+    "Week3JavaScriptandDOM/Day2FunctionsandDOMIntroduction/Exercises/BuildFacebook1": {
+      "id": 9,
+      "week": 3,
+      "title": "Build Facebook 1",
+      "entry": "index.html",
+      "pages": [
+        "index.html"
+      ],
+      "mode": "page",
+      "files": [
+        "app.js",
+        "auth.js",
+        "index.html",
+        "style.css"
+      ],
+      "media": "",
+      "answers": [
+        "mira",
+        "mira-demo"
+      ],
+      "sample": false,
+      "sha256": "7de09025affc554beabd5bcbb56809920be89cb7d890f936a95557e8b4923e56"
+    },
+    "Week3JavaScriptandDOM/Day2FunctionsandDOMIntroduction/Exercises/BuildFacebook2": {
+      "id": 10,
+      "week": 3,
+      "title": "Build Facebook 2",
+      "entry": "index.html",
+      "pages": [
+        "index.html"
+      ],
+      "mode": "page",
+      "files": [
+        "app.js",
+        "auth.js",
+        "index.html",
+        "style.css"
+      ],
+      "media": "",
+      "answers": [
+        "mira",
+        "mira-demo"
+      ],
+      "sample": false,
+      "sha256": "36a21e72d6dc9cc2dacfaf9dd8918435c58b5d276787d52dfa7ae63652738436"
+    },
+    "Week3JavaScriptandDOM/Day2FunctionsandDOMIntroduction/DailyChallenge/DailyChallengePlanets": {
+      "id": 11,
+      "week": 3,
+      "title": "Planets",
+      "entry": "planets.html",
+      "pages": [
+        "planets.html"
+      ],
+      "mode": "page",
+      "files": [
+        "planets.html",
+        "planets.js"
+      ],
+      "media": "",
+      "answers": [],
+      "sample": false,
+      "sha256": "dee35d503f0e2054165ada32202ed8af0837f210ee6ec2f6e3377cff47a81abb"
+    },
+    "Week3JavaScriptandDOM/Day2FunctionsandDOMIntroduction/DailyChallenge/WordsInTheStars": {
+      "id": 12,
+      "week": 3,
+      "title": "Words in the Stars",
+      "entry": "index.js",
+      "pages": [
+        "index.js"
+      ],
+      "mode": "console",
+      "files": [
+        "index.js"
+      ],
+      "media": "",
+      "answers": [
+        "code, learn, create"
+      ],
+      "sample": false,
+      "sha256": "9dada1f8573180e0789ba785d87a076f670416fe8912de58c4b3353e1e725ab9"
+    },
+    "Week3JavaScriptandDOM/Day3LearningDOMEvents/Exercises/ExercisesXP": {
+      "id": 13,
+      "week": 3,
+      "title": "Exercises XP",
+      "entry": "index_dom_exercises.html",
+      "pages": [
+        "index_dom_exercises.html"
+      ],
+      "mode": "page",
+      "files": [
+        "dom_exercises.js",
+        "index_dom_exercises.html"
+      ],
+      "media": "",
+      "answers": [],
+      "sample": false,
+      "sha256": "e66958f4452f58783e752b03ac7306f07a6cc9df6fb5f83849354bfe851daf39"
+    },
+    "Week3JavaScriptandDOM/Day3LearningDOMEvents/Exercises/ExercisesXPAnimations": {
+      "id": 14,
+      "week": 3,
+      "title": "Exercises XP Animations",
+      "entry": "index_move.html",
+      "pages": [
+        "index_move.html",
+        "index_timer.html"
+      ],
+      "mode": "page",
+      "files": [
+        "index_move.html",
+        "index_timer.html",
+        "move.js",
+        "timer.js"
+      ],
+      "media": "",
+      "answers": [],
+      "sample": false,
+      "sha256": "d4e62a68afe2961277eae62364f10be784bd4671662af75a329870207cc1849f"
+    },
+    "Week3JavaScriptandDOM/Day3LearningDOMEvents/Exercises/ExercisesXPGold": {
+      "id": 15,
+      "week": 3,
+      "title": "Exercises XP Gold",
+      "entry": "index.html",
+      "pages": [
+        "index.html"
+      ],
+      "mode": "page",
+      "files": [
+        "index.html",
+        "index.js"
+      ],
+      "media": "",
+      "answers": [],
+      "sample": false,
+      "sha256": "840d42f668e68399c8c3e918e2cad43e8f2bc732ead3c932e6a0d2e0221cd618"
+    },
+    "Week3JavaScriptandDOM/Day3LearningDOMEvents/Exercises/ExercisesXPNinja": {
+      "id": 16,
+      "week": 3,
+      "title": "Exercises XP Ninja",
+      "entry": "index.html",
+      "pages": [
+        "index.html"
+      ],
+      "mode": "page",
+      "files": [
+        "index.html",
+        "main.js"
+      ],
+      "media": "",
+      "answers": [],
+      "sample": true,
+      "sha256": "14be7dc4a2df546f2cba02e79b5dce772bd63a9aeddec0149665af8fd94f34bf"
+    },
+    "Week3JavaScriptandDOM/Day3LearningDOMEvents/DailyChallenge/Letters": {
+      "id": 17,
+      "week": 3,
+      "title": "Letters",
+      "entry": "index.html",
+      "pages": [
+        "index.html"
+      ],
+      "mode": "page",
+      "files": [
+        "index.html",
+        "main.js"
+      ],
+      "media": "",
+      "answers": [],
+      "sample": false,
+      "sha256": "0e147abe778ef9644b34187573b89280aba70a1393851afa903d537b17a22083"
+    },
+    "Week3JavaScriptandDOM/Day3LearningDOMEvents/DailyChallenge/TellTheStory": {
+      "id": 18,
+      "week": 3,
+      "title": "Tell the Story",
+      "entry": "index.html",
+      "pages": [
+        "index.html"
+      ],
+      "mode": "page",
+      "files": [
+        "index.html",
+        "madlibs.js"
+      ],
+      "media": "",
+      "answers": [],
+      "sample": false,
+      "sha256": "0c254008fa8926ab101b807adb85ef09c2415418795fc8cac5430f20c6e5ef91"
+    },
+    "Week3JavaScriptandDOM/Day3LearningDOMEvents/Exercises/MiniProjectCreateaSignInForm": {
+      "id": 19,
+      "week": 3,
+      "title": "Sign In Form",
+      "entry": "index.html",
+      "pages": [
+        "index.html"
+      ],
+      "mode": "page",
+      "files": [
+        "css/styles.css",
+        "index.html",
+        "js/app.js"
+      ],
+      "media": "",
+      "answers": [],
+      "sample": false,
+      "sha256": "d7f1d254b446b8981d3a11f46fc9417941c6f23aed4531f875232f92d7c5034c"
+    },
+    "Week3JavaScriptandDOM/Day4AdvancedJavaScriptFunctions/Exercises/ExercisesXP": {
+      "id": 20,
+      "week": 3,
+      "title": "Exercises XP",
+      "entry": "index_advanced_js.html",
+      "pages": [
+        "index_advanced_js.html"
+      ],
+      "mode": "page",
+      "files": [
+        "advanced_js.js",
+        "index_advanced_js.html"
+      ],
+      "media": "",
+      "answers": [],
+      "sample": false,
+      "sha256": "e43523d9a2a71f2513331973cc2120291e03dfd499b69d8895204584aa777840"
+    },
+    "Week3JavaScriptandDOM/Day4AdvancedJavaScriptFunctions/Exercises/ExercisesXPGold": {
+      "id": 21,
+      "week": 3,
+      "title": "Exercises XP Gold",
+      "entry": "index.js",
+      "pages": [
+        "index.js"
+      ],
+      "mode": "console",
+      "files": [
+        "index.js"
+      ],
+      "media": "",
+      "answers": [],
+      "sample": false,
+      "sha256": "119c734fcbe774e0d89ad4a8700d99551422a080b952df084be162d524675831"
+    },
+    "Week3JavaScriptandDOM/Day4AdvancedJavaScriptFunctions/Exercises/ExercisesXPNinja": {
+      "id": 22,
+      "week": 3,
+      "title": "Exercises XP Ninja",
+      "entry": "index.js",
+      "pages": [
+        "index.js"
+      ],
+      "mode": "console",
+      "files": [
+        "index.js"
+      ],
+      "media": "",
+      "answers": [],
+      "sample": false,
+      "sha256": "4c6d8888d93e408ab465511286e0ebaec5c6628eff95b6ac1d6884a2fb928722"
+    },
+    "Week3JavaScriptandDOM/Day4AdvancedJavaScriptFunctions/DailyChallenge/Groceries": {
+      "id": 23,
+      "week": 3,
+      "title": "Groceries",
+      "entry": "index.html",
+      "pages": [
+        "index.html"
+      ],
+      "mode": "page",
+      "files": [
+        "groceries.js",
+        "index.html"
+      ],
+      "media": "",
+      "answers": [],
+      "sample": false,
+      "sha256": "db109802cb1218d6a3c788cc89b7ecd01973036784357f0d845d35a74afe98b7"
+    },
+    "Week3JavaScriptandDOM/Day5MiniProject/DailyChallenge/TodoList": {
+      "id": 24,
+      "week": 3,
+      "title": "Todo List",
+      "entry": "todo_list.html",
+      "pages": [
+        "todo_list.html"
+      ],
+      "mode": "page",
+      "files": [
+        "todo_list.html"
+      ],
+      "media": "",
+      "answers": [],
+      "sample": false,
+      "sha256": "eae3ca163242218a8030dee733777e3b0c6ee3eac33042ff69f8b971f6eb0d8b"
+    },
+    "Week3JavaScriptandDOM/Day5MiniProject/Exercises/drumset-mini": {
+      "id": 25,
+      "week": 3,
+      "title": "Drum Set",
+      "entry": "index.html",
+      "pages": [
+        "index.html"
+      ],
+      "mode": "page",
+      "files": [
+        "css/styles.css",
+        "index.html",
+        "js/app.js"
+      ],
+      "media": "media-25.json",
+      "answers": [],
+      "sample": false,
+      "sha256": "844e4eb1cc0b6f1f456b2688d374809964ce35522b6346071727f90ad370d2cd"
+    },
+    "Week3JavaScriptandDOM/Day5MiniProject/Exercises/MiniProjectColoringGame": {
+      "id": 26,
+      "week": 3,
+      "title": "Coloring Game",
+      "entry": "index.html",
+      "pages": [
+        "index.html"
+      ],
+      "mode": "page",
+      "files": [
+        "index.html",
+        "script.js",
+        "styles.css"
+      ],
+      "media": "",
+      "answers": [],
+      "sample": false,
+      "sha256": "0c1ff7983f04044ab172f0a9182ff11c2f5c6831f41fcd23442c3ec3638ed4a9"
+    },
+    "Week3JavaScriptandDOM/RemoteLearningJSAndDOM/Exercises/OptionalJSExercises": {
+      "id": 27,
+      "week": 3,
+      "title": "Optional JS Exercises",
+      "entry": "index.html",
+      "pages": [
+        "index.html"
+      ],
+      "mode": "page",
+      "files": [
+        "css/style.css",
+        "index.html",
+        "js/app.js",
+        "js/demo.js",
+        "js/exercises.js"
+      ],
+      "media": "",
+      "answers": [],
+      "sample": false,
+      "sha256": "0138e52ba36f75668e8480a937e773ea966885407259c25d5f9200a077834e31"
+    },
+    "Week3JavaScriptandDOM/RemoteLearningJSAndDOM/Exercises/ExercisesXP1/exercise1_todo": {
+      "id": 28,
+      "week": 3,
+      "title": "Todo List",
+      "entry": "index.html",
+      "pages": [
+        "index.html"
+      ],
+      "mode": "page",
+      "files": [
+        "css/styles.css",
+        "index.html",
+        "js/app.js"
+      ],
+      "media": "",
+      "answers": [],
+      "sample": false,
+      "sha256": "d07b072bcbcab76aba19af8b16b79c8f71b3903f6d167040fdbafa8468df72ad"
+    },
+    "Week3JavaScriptandDOM/RemoteLearningJSAndDOM/Exercises/ExercisesXP1/exercise2_color_guess": {
+      "id": 29,
+      "week": 3,
+      "title": "Color Guess",
+      "entry": "index.html",
+      "pages": [
+        "index.html"
+      ],
+      "mode": "page",
+      "files": [
+        "css/styles.css",
+        "index.html",
+        "js/app.js"
+      ],
+      "media": "",
+      "answers": [],
+      "sample": false,
+      "sha256": "5f65687e347ddb510b68757c27c9daa77e1c9cdddb6fd77370a2c49bc1ad8b1b"
+    },
+    "Week3JavaScriptandDOM/RemoteLearningJSAndDOM/Exercises/ExercisesXP1/exercise3_calculator": {
+      "id": 30,
+      "week": 3,
+      "title": "Calculator",
+      "entry": "index.html",
+      "pages": [
+        "index.html"
+      ],
+      "mode": "page",
+      "files": [
+        "css/styles.css",
+        "index.html",
+        "js/app.js"
+      ],
+      "media": "",
+      "answers": [],
+      "sample": false,
+      "sha256": "364a8bfc0ae49ddd4e74140cacc29041a932442412a46181a67020ca0ef9fa89"
+    },
+    "Week3JavaScriptandDOM/RemoteLearningJSAndDOM/Exercises/ExercisesXP1/exercise4_whack_a_mole": {
+      "id": 31,
+      "week": 3,
+      "title": "Whack-a-Mole",
+      "entry": "index.html",
+      "pages": [
+        "index.html"
+      ],
+      "mode": "page",
+      "files": [
+        "css/styles.css",
+        "index.html",
+        "js/app.js"
+      ],
+      "media": "",
+      "answers": [
+        "Player"
+      ],
+      "sample": false,
+      "sha256": "e7c32da8305e50f81ec2141e49358edb8f18fb39d411c5eec2e48863d88b8cb5"
+    },
+    "Week3JavaScriptandDOM/RemoteLearningJSAndDOM/Exercises/ExercisesXP2/exercise1_timer": {
+      "id": 32,
+      "week": 3,
+      "title": "Timer",
+      "entry": "index.html",
+      "pages": [
+        "index.html"
+      ],
+      "mode": "page",
+      "files": [
+        "index.html",
+        "js/app.js"
+      ],
+      "media": "",
+      "answers": [],
+      "sample": false,
+      "sha256": "8e2faa4ec15ea10b5951a8598b25e80505cd69b65f43c587671cb1f2b2180126"
+    },
+    "Week3JavaScriptandDOM/RemoteLearningJSAndDOM/Exercises/ExercisesXP2/exercise2_move_box": {
+      "id": 33,
+      "week": 3,
+      "title": "Move the Box",
+      "entry": "index.html",
+      "pages": [
+        "index.html"
+      ],
+      "mode": "page",
+      "files": [
+        "index.html",
+        "js/app.js"
+      ],
+      "media": "",
+      "answers": [],
+      "sample": false,
+      "sha256": "b555a70768fdfa16d01b04524e0ff2c6b26178b92887ff170a9509e43047a8c6"
+    },
+    "Week3JavaScriptandDOM/RemoteLearningJSAndDOM/Exercises/ExercisesXP2/exercise3_drag_drop": {
+      "id": 34,
+      "week": 3,
+      "title": "Drag and Drop",
+      "entry": "index.html",
+      "pages": [
+        "index.html"
+      ],
+      "mode": "page",
+      "files": [
+        "index.html",
+        "js/app.js"
+      ],
+      "media": "",
+      "answers": [],
+      "sample": false,
+      "sha256": "7bcfdba649252eabd38a54dbb318e56d5827f9df86d7cc14f336e7bd8ccf463e"
+    },
+    "Week4AdvAsynchronousJavaScript/Day1AdvancedArrayMethods/Exercises/ExercisesXP": {
+      "id": 35,
+      "week": 4,
+      "title": "Exercises XP",
+      "entry": "http_forms_json_exercises.html",
+      "pages": [
+        "http_forms_json_exercises.html"
+      ],
+      "mode": "page",
+      "files": [
+        "http_forms_json_exercises.html"
+      ],
+      "media": "",
+      "answers": [],
+      "sample": true,
+      "sha256": "f7e7ac50b7f596bb78308e29ae98ec2cf70c91637d136bb87606c407ee05eba9"
+    },
+    "Week4AdvAsynchronousJavaScript/Day1AdvancedArrayMethods/Exercises/ExercisesXPNinja": {
+      "id": 36,
+      "week": 4,
+      "title": "Exercises XP Ninja",
+      "entry": "arrayMethodsNinja.js",
+      "pages": [
+        "arrayMethodsNinja.js",
+        "arrayReports.js"
+      ],
+      "mode": "console",
+      "files": [
+        "arrayMethodsNinja.js",
+        "arrayReports.js"
+      ],
+      "media": "",
+      "answers": [],
+      "sample": false,
+      "sha256": "59658752f9981ecc231efcae80dcb83a988ea5562d26abe95ee08a7605ffa077"
+    },
+    "Week4AdvAsynchronousJavaScript/Day1AdvancedArrayMethods/Exercises/ExercisesXPNinja2": {
+      "id": 37,
+      "week": 4,
+      "title": "Exercises XP Ninja 2",
+      "entry": "arrayMethodsNinja2.js",
+      "pages": [
+        "arrayMethodsNinja2.js",
+        "menuAndStrings.js"
+      ],
+      "mode": "console",
+      "files": [
+        "arrayMethodsNinja2.js",
+        "menuAndStrings.js"
+      ],
+      "media": "",
+      "answers": [],
+      "sample": false,
+      "sha256": "96764fc6cbf989600378db8fef5d75052a3e9eaf7bff949bdb8b485546b977b3"
+    },
+    "Week4AdvAsynchronousJavaScript/Day1AdvancedArrayMethods/DailyChallenge/CarInventory": {
+      "id": 38,
+      "week": 4,
+      "title": "Car Inventory",
+      "entry": "index.html",
+      "pages": [
+        "index.html"
+      ],
+      "mode": "page",
+      "files": [
+        "index.html",
+        "js/app.js"
+      ],
+      "media": "",
+      "answers": [],
+      "sample": false,
+      "sha256": "bdb3b662116c5479693daa511df12070d2220578570eb26d4461e3e40591f08a"
+    },
+    "Week4AdvAsynchronousJavaScript/Day2AdvancedObjectMethods/Exercises/ExercisesXPGold": {
+      "id": 39,
+      "week": 4,
+      "title": "Exercises XP Gold",
+      "entry": "objectMethodsGold.js",
+      "pages": [
+        "objectMethodsGold.js",
+        "objectReports.js"
+      ],
+      "mode": "console",
+      "files": [
+        "objectMethodsGold.js",
+        "objectReports.js"
+      ],
+      "media": "",
+      "answers": [],
+      "sample": false,
+      "sha256": "c9bbaf3cf696f0a20f8c897f694217bdb72b4d7e56a7f5db36c9fc43e48b292b"
+    },
+    "Week4AdvAsynchronousJavaScript/Day2AdvancedObjectMethods/Exercises/ExercisesXPNinja": {
+      "id": 40,
+      "week": 4,
+      "title": "Exercises XP Ninja",
+      "entry": "birdConstructors.js",
+      "pages": [
+        "birdConstructors.js",
+        "objectMethodsNinja.js"
+      ],
+      "mode": "console",
+      "files": [
+        "birdConstructors.js",
+        "objectMethodsNinja.js"
+      ],
+      "media": "",
+      "answers": [],
+      "sample": false,
+      "sha256": "7d4f59c824b616a0746f9c48e17e5d4937c53458815fc6fc68d8f38a03fe1ba1"
+    },
+    "Week4AdvAsynchronousJavaScript/Day3HTTPAndFormMethodGETAndPOST/Exercises/ExercisesXP": {
+      "id": 41,
+      "week": 4,
+      "title": "Exercises XP",
+      "entry": "index.html",
+      "pages": [
+        "index.html"
+      ],
+      "mode": "page",
+      "files": [
+        "app.js",
+        "index.html",
+        "style.css"
+      ],
+      "media": "",
+      "answers": [],
+      "sample": true,
+      "sha256": "1999b07b3a54d3be8904517935b8467e716290ebfc9bc1fc7e6ffaf27f2b77f6"
+    },
+    "Week4AdvAsynchronousJavaScript/Day3HTTPAndFormMethodGETAndPOST/Exercises/ExercisesXPGold": {
+      "id": 42,
+      "week": 4,
+      "title": "Exercises XP Gold",
+      "entry": "index.html",
+      "pages": [
+        "index.html",
+        "result.html"
+      ],
+      "mode": "page",
+      "files": [
+        "index.html",
+        "result.html"
+      ],
+      "media": "",
+      "answers": [],
+      "sample": true,
+      "sha256": "92dcce265917f75da9c21fa5661511b8db649468eece92070454aaca731d06c3"
+    },
+    "Week4AdvAsynchronousJavaScript/Day3HTTPAndFormMethodGETAndPOST/DailyChallenge/HTMLForm": {
+      "id": 43,
+      "week": 4,
+      "title": "HTML Form",
+      "entry": "index.html",
+      "pages": [
+        "index.html"
+      ],
+      "mode": "page",
+      "files": [
+        "css/styles.css",
+        "index.html",
+        "js/app.js"
+      ],
+      "media": "",
+      "answers": [],
+      "sample": false,
+      "sha256": "ab11c11b259240640d380d60ee5f615d9ac420514d67bd3b528b5974bb2d4fcf"
+    },
+    "Week4AdvAsynchronousJavaScript/Day3HTTPAndFormMethodGETAndPOST/DailyChallenge/TrueOrFalse": {
+      "id": 44,
+      "week": 4,
+      "title": "True or False",
+      "entry": "index.html",
+      "pages": [
+        "index.html"
+      ],
+      "mode": "page",
+      "files": [
+        "app.js",
+        "index.html",
+        "style.css"
+      ],
+      "media": "",
+      "answers": [],
+      "sample": false,
+      "sha256": "1e9dd1174b0beae72775e57169eb98a669c44aace6e4a2f90849a1f3a4df4f0c"
+    },
+    "Week4AdvAsynchronousJavaScript/Day3HTTPAndFormMethodGETAndPOST/Exercises/RandomQuoteGenerator": {
+      "id": 45,
+      "week": 4,
+      "title": "Random Quote Generator",
+      "entry": "index.html",
+      "pages": [
+        "index.html"
+      ],
+      "mode": "page",
+      "files": [
+        "css/styles.css",
+        "index.html",
+        "js/app.js"
+      ],
+      "media": "",
+      "answers": [],
+      "sample": false,
+      "sha256": "10dde8d75462d86c3c456e6b4c62109e4059fcd0fcd02b864728800f3bcbd580"
+    },
+    "Week4AdvAsynchronousJavaScript/Day4AsynchronousJavaScript/Exercises/ExercisesXP": {
+      "id": 46,
+      "week": 4,
+      "title": "Exercises XP",
+      "entry": "index_promises.html",
+      "pages": [
+        "index_promises.html"
+      ],
+      "mode": "page",
+      "files": [
+        "index_promises.html",
+        "promises.js"
+      ],
+      "media": "",
+      "answers": [],
+      "sample": false,
+      "sha256": "cf7eaa4450a657fd5b659c7e3551d2cb3add18bbdccd992fbf54fca694e8687b"
+    },
+    "Week4AdvAsynchronousJavaScript/Day4AsynchronousJavaScript/Exercises/ExercisesXPGold": {
+      "id": 47,
+      "week": 4,
+      "title": "Exercises XP Gold",
+      "entry": "asyncGold.js",
+      "pages": [
+        "asyncGold.js",
+        "promiseReports.js"
+      ],
+      "mode": "console",
+      "files": [
+        "asyncGold.js",
+        "promiseReports.js"
+      ],
+      "media": "",
+      "answers": [],
+      "sample": false,
+      "sha256": "8df1c150a1ef39597de3ed1a7f2889e98e0b6eaabbffe1f15da6fcb107936c84"
+    },
+    "Week4AdvAsynchronousJavaScript/Day4AsynchronousJavaScript/DailyChallenge/PlayWithWords": {
+      "id": 48,
+      "week": 4,
+      "title": "Play With Words",
+      "entry": "index_daily_challenges.html",
+      "pages": [
+        "index_daily_challenges.html"
+      ],
+      "mode": "page",
+      "files": [
+        "daily_promises_morse.js",
+        "index_daily_challenges.html"
+      ],
+      "media": "",
+      "answers": [
+        "hello"
+      ],
+      "sample": false,
+      "sha256": "a6f58bb12414d86626dc84ca6ad7d01624ba287ddb2d127764fdf8b5304171cc"
+    },
+    "Week4AdvAsynchronousJavaScript/Day5FetchAndAsyncAwait/Exercises/ExercisesXP": {
+      "id": 49,
+      "week": 4,
+      "title": "Exercises XP",
+      "entry": "index.html",
+      "pages": [
+        "index.html"
+      ],
+      "mode": "page",
+      "files": [
+        "css/styles.css",
+        "index.html",
+        "js/app.js"
+      ],
+      "media": "",
+      "answers": [],
+      "sample": true,
+      "sha256": "00e6eacbf4e9dfe72f48c54f064f48b883f99ee2426f94f645b7432d7e496d5f"
+    },
+    "Week4AdvAsynchronousJavaScript/Day5FetchAndAsyncAwait/Exercises/ExercisesXPGold": {
+      "id": 50,
+      "week": 4,
+      "title": "Exercises XP Gold",
+      "entry": "fetchGold.js",
+      "pages": [
+        "fetchGold.js",
+        "fetchTimings.js"
+      ],
+      "mode": "console",
+      "files": [
+        "fetchGold.js",
+        "fetchTimings.js"
+      ],
+      "media": "",
+      "answers": [],
+      "sample": true,
+      "sha256": "0eed0b7d5c89aa2625491addc9962e7eaa3809c36badcdaab8c6f9157418f137"
+    },
+    "Week4AdvAsynchronousJavaScript/Day5FetchAndAsyncAwait/Exercises/ExercisesXPNinja": {
+      "id": 51,
+      "week": 4,
+      "title": "Exercises XP Ninja",
+      "entry": "fetchNinja.js",
+      "pages": [
+        "fetchNinja.js",
+        "parallelResults.js"
+      ],
+      "mode": "console",
+      "files": [
+        "fetchNinja.js",
+        "parallelResults.js"
+      ],
+      "media": "",
+      "answers": [],
+      "sample": true,
+      "sha256": "8db09a796b429c86a8b25622abcd0b02a3451e19131edb53f273b6db50a92428"
+    },
+    "Week4AdvAsynchronousJavaScript/Day5FetchAndAsyncAwait/DailyChallenge/GifsReference": {
+      "id": 52,
+      "week": 4,
+      "title": "Gifs",
+      "entry": "index.html",
+      "pages": [
+        "index.html"
+      ],
+      "mode": "page",
+      "files": [
+        "css/styles.css",
+        "index.html",
+        "js/app.js"
+      ],
+      "media": "",
+      "answers": [],
+      "sample": true,
+      "sha256": "6996e5c305cfd7f0913648a55fac4527117097ee006f778a05d78736b55fb417"
+    },
+    "Week4AdvAsynchronousJavaScript/Day5FetchAndAsyncAwait/DailyChallenge/PromiseAll": {
+      "id": 53,
+      "week": 4,
+      "title": "Promise.all()",
+      "entry": "index.html",
+      "pages": [
+        "index.html"
+      ],
+      "mode": "page",
+      "files": [
+        "app.js",
+        "index.html",
+        "styles.css"
+      ],
+      "media": "",
+      "answers": [],
+      "sample": true,
+      "sha256": "e978100ec72d8f20ce947e26b45254a9377d6f50a90d27ebb8eeea5d6aa17acc"
+    },
+    "Week5MiniProjectAndTypeScript/Day1MiniProject/DailyChallenge/CurrencyConverter": {
+      "id": 54,
+      "week": 5,
+      "title": "Currency Converter",
+      "entry": "index.html",
+      "pages": [
+        "index.html"
+      ],
+      "mode": "page",
+      "files": [
+        "index.html"
+      ],
+      "media": "",
+      "answers": [],
+      "sample": true,
+      "sha256": "1983b4895eeb5005f4c3592c75729bcec68fbc98bfca1dfb9f214e06bbdc53c0"
+    },
+    "Week5MiniProjectAndTypeScript/Day1MiniProject/Exercises/Pokedex": {
+      "id": 55,
+      "week": 5,
+      "title": "Pokédex",
+      "entry": "index.html",
+      "pages": [
+        "index.html"
+      ],
+      "mode": "page",
+      "files": [
+        "index.html"
+      ],
+      "media": "",
+      "answers": [],
+      "sample": true,
+      "sha256": "4972036e9bdb73de7c71bd9b58a2657bd1e4423ebf8af23a6ba7d9f8ed7f0673"
+    },
+    "Week5MiniProjectAndTypeScript/Day1MiniProject/StarWarsWebApp": {
+      "id": 56,
+      "week": 5,
+      "title": "Star Wars Character Finder",
+      "entry": "index.html",
+      "pages": [
+        "index.html"
+      ],
+      "mode": "page",
+      "files": [
+        "index.html"
+      ],
+      "media": "",
+      "answers": [],
+      "sample": true,
+      "sha256": "92c9ca4f811053cd54767a6ac72d18b91b9300a2e4212773e1a22b9731b7c44e"
+    },
+    "Week13WebDevelopmentBasics/Day1HTMLAndCSS/Exercises/LandingPage": {
+      "id": 57,
+      "week": 13,
+      "title": "Landing Page",
+      "entry": "index.html",
+      "pages": [
+        "index.html"
+      ],
+      "mode": "page",
+      "files": [
+        "index.html",
+        "style.css"
+      ],
+      "media": "media-57.json",
+      "answers": [],
+      "sample": false,
+      "sha256": "e6f3f85780ce79c4ee314648f886b260f05c99054504ce33b42b30b7e2e06c7b"
+    },
+    "Week13WebDevelopmentBasics/Day1HTMLAndCSS/DailyChallenge/Avengers": {
+      "id": 58,
+      "week": 13,
+      "title": "Avengers",
+      "entry": "index.html",
+      "pages": [
+        "index.html"
+      ],
+      "mode": "page",
+      "files": [
+        "index.html",
+        "style.css"
+      ],
+      "media": "",
+      "answers": [],
+      "sample": false,
+      "sha256": "550463642642d0496df634b07e9e85cef73d7337d699e29cd199a313a02b662c"
+    },
+    "Week13WebDevelopmentBasics/Day2GitAndGitHub/Exercises/LoginPage": {
+      "id": 59,
+      "week": 13,
+      "title": "Login Page",
+      "entry": "index.html",
+      "pages": [
+        "index.html"
+      ],
+      "mode": "page",
+      "files": [
+        "app.js",
+        "index.html",
+        "style.css"
+      ],
+      "media": "media-59.json",
+      "answers": [],
+      "sample": false,
+      "sha256": "d723fb47adb995b39f25ea08edc48cd2cd52f7cca3c7b630b16dfceb22cc7cd0"
+    },
+    "Week13WebDevelopmentBasics/Day2GitAndGitHub/DailyChallenge/CommandLine": {
+      "id": 60,
+      "week": 13,
+      "title": "Command Line",
+      "entry": "index.html",
+      "pages": [
+        "index.html"
+      ],
+      "mode": "page",
+      "files": [
+        "index.html",
+        "style.css"
+      ],
+      "media": "",
+      "answers": [],
+      "sample": false,
+      "sha256": "dc3a811a5900c1a4a33cbb9bc559f0b29f16ae7bcfa50dc2d16c33d122600be3"
+    },
+    "Week13WebDevelopmentBasics/Day2GitAndGitHub/DailyChallenge/MediaQueries": {
+      "id": 61,
+      "week": 13,
+      "title": "Media Queries",
+      "entry": "index.html",
+      "pages": [
+        "index.html",
+        "travel-notes.html"
+      ],
+      "mode": "page",
+      "files": [
+        "index.html",
+        "style.css",
+        "travel-notes.css",
+        "travel-notes.html",
+        "/Week13WebDevelopmentBasics/Day1HTMLAndCSS/DailyChallenge/Avengers/style.css"
+      ],
+      "media": "",
+      "answers": [],
+      "sample": false,
+      "sha256": "583069aa99e474a41a45696b7661c511c7d24683c8917e3cc8c1e3bc920fe0d0"
+    },
+    "Week13WebDevelopmentBasics/Day2GitAndGitHub/Exercises/ShoppingWebsite": {
+      "id": 62,
+      "week": 13,
+      "title": "Shopping Website",
+      "entry": "index.html",
+      "pages": [
+        "index.html",
+        "login.html",
+        "products.html",
+        "signup.html"
+      ],
+      "mode": "page",
+      "files": [
+        "account-demo.js",
+        "app.js",
+        "index.html",
+        "login-signup.css",
+        "login.html",
+        "products.css",
+        "products.html",
+        "signup.html",
+        "style.css"
+      ],
+      "media": "media-62.json",
+      "answers": [],
+      "sample": false,
+      "sha256": "a5b9cd6c6e8573be3096bd70909af7c6103b6990d94f3637d7e3005dba124cbc"
+    },
+    "Week13WebDevelopmentBasics/Day3CSSGridAndLayout/DailyChallenge/CSSPatternNinja": {
+      "id": 63,
+      "week": 13,
+      "title": "CSS Pattern",
+      "entry": "index.html",
+      "pages": [
+        "index.html"
+      ],
+      "mode": "page",
+      "files": [
+        "index.html",
+        "style.css"
+      ],
+      "media": "",
+      "answers": [],
+      "sample": false,
+      "sha256": "00a7c8eef22ef8d8704172b1e889ca97f3527184ebe1244fec80fed242139536"
+    },
+    "Week13WebDevelopmentBasics/Day3CSSGridAndLayout/Exercises/MyCV": {
+      "id": 64,
+      "week": 13,
+      "title": "My CV",
+      "entry": "index.html",
+      "pages": [
+        "index.html"
+      ],
+      "mode": "page",
+      "files": [
+        "contact.js",
+        "index.html",
+        "style.css"
+      ],
+      "media": "media-64.json",
+      "answers": [],
+      "sample": false,
+      "sha256": "4d17cc61709e64b7d6417e93055a5b5707bd5c553a1c5880f2c5d0325d0b4580"
+    },
+    "Week13WebDevelopmentBasics/Day3CSSGridAndLayout/Exercises/ThreeLandingPages": {
+      "id": 65,
+      "week": 13,
+      "title": "Three Landing Pages",
+      "entry": "index.html",
+      "pages": [
+        "index.html",
+        "bakery.html",
+        "fitness.html",
+        "travel.html"
+      ],
+      "mode": "page",
+      "files": [
+        "bakery.html",
+        "fitness.html",
+        "index.html",
+        "style.css",
+        "travel.html"
+      ],
+      "media": "",
+      "answers": [],
+      "sample": false,
+      "sha256": "9b0effccb37ab421a8e86797af801726a76edd303d59adcac25f56d0869e02dc"
+    },
+    "Week13WebDevelopmentBasics/Day3CSSGridAndLayout/DailyChallenge/CSSPattern": {
+      "id": 66,
+      "week": 13,
+      "title": "CSS Pattern",
+      "entry": "index.html",
+      "pages": [
+        "index.html"
+      ],
+      "mode": "page",
+      "files": [
+        "index.html",
+        "style.css"
+      ],
+      "media": "",
+      "answers": [],
+      "sample": false,
+      "sha256": "d8c699a9bc9975ef46fe2a08245896675f4a421f013a7a540e85d4212754b04d"
+    },
+    "Week13WebDevelopmentBasics/Day3CSSGridAndLayout/Exercises/CSSLayout": {
+      "id": 67,
+      "week": 13,
+      "title": "CSS Layout",
+      "entry": "index.html",
+      "pages": [
+        "index.html"
+      ],
+      "mode": "page",
+      "files": [
+        "index.html",
+        "style.css"
+      ],
+      "media": "",
+      "answers": [],
+      "sample": false,
+      "sha256": "38c810fe311adf2137b39167b787e0ab9c6adeed84993e4545b9057f830c6af2"
+    },
+    "Week13WebDevelopmentBasics/Day4Bootstrap/Exercises/RecreateLandingPage": {
+      "id": 68,
+      "week": 13,
+      "title": "Recreate a Landing Page",
+      "entry": "index.html",
+      "pages": [
+        "index.html"
+      ],
+      "mode": "page",
+      "files": [
+        "index.html",
+        "style.css",
+        "/Week13WebDevelopmentBasics/Day4Bootstrap/Exercises/Components/vendor/bootstrap.min.css"
+      ],
+      "media": "",
+      "answers": [],
+      "sample": false,
+      "sha256": "abf9d3ada05160ec01ce87195192ba66de83c1e3ac222ff99b76467121870c41"
+    },
+    "Week13WebDevelopmentBasics/Day4Bootstrap/Exercises/RecreateLandingPage2": {
+      "id": 69,
+      "week": 13,
+      "title": "Recreate a Landing Page 2",
+      "entry": "index.html",
+      "pages": [
+        "index.html"
+      ],
+      "mode": "page",
+      "files": [
+        "index.html",
+        "style.css",
+        "/Week13WebDevelopmentBasics/Day4Bootstrap/Exercises/Components/vendor/bootstrap.min.css"
+      ],
+      "media": "",
+      "answers": [],
+      "sample": false,
+      "sha256": "c811821f685ecd92c169483e935709a86ae0ee7eddd470f9ce56c4aa51547730"
+    },
+    "Week13WebDevelopmentBasics/Day4Bootstrap/DailyChallenge/WildAndWackyVegetables": {
+      "id": 70,
+      "week": 13,
+      "title": "Wild and Wacky Vegetables",
+      "entry": "index.html",
+      "pages": [
+        "index.html",
+        "extras.html"
+      ],
+      "mode": "page",
+      "files": [
+        "app.js",
+        "extras.html",
+        "index.html",
+        "style.css",
+        "/Week13WebDevelopmentBasics/Day4Bootstrap/Exercises/Components/vendor/bootstrap.min.css"
+      ],
+      "media": "",
+      "answers": [],
+      "sample": false,
+      "sha256": "fdbfd071d5f855816fcabd30b73a6f5711c240a072a85f11c659f02393449e1f"
+    },
+    "Week13WebDevelopmentBasics/Day4Bootstrap/Exercises/StartupLandingPage": {
+      "id": 71,
+      "week": 13,
+      "title": "Startup Landing Page",
+      "entry": "index.html",
+      "pages": [
+        "index.html"
+      ],
+      "mode": "page",
+      "files": [
+        "app.js",
+        "index.html",
+        "signup-config.js",
+        "style.css"
+      ],
+      "media": "media-71.json",
+      "answers": [],
+      "sample": false,
+      "sha256": "2048c66c393327ba19db6b2ef720432be3ab0f692b4c5d00cc73602145ba2d96"
+    },
+    "Week13WebDevelopmentBasics/Day5CodingDay/Exercises/PortfolioProject": {
+      "id": 72,
+      "week": 13,
+      "title": "Portfolio Project",
+      "entry": "index.html",
+      "pages": [
+        "index.html"
+      ],
+      "mode": "page",
+      "files": [
+        "app.js",
+        "index.html",
+        "style.css"
+      ],
+      "media": "",
+      "answers": [],
+      "sample": false,
+      "sha256": "61343bcbc5db974612eff72a6f855e5862f13a652e0fe36d8b7b81c17aed766f"
+    },
+    "Week13WebDevelopmentBasics/Day5CodingDay/DailyChallenge/CSSAnimation": {
+      "id": 73,
+      "week": 13,
+      "title": "CSS Animation",
+      "entry": "index.html",
+      "pages": [
+        "index.html",
+        "extras.html"
+      ],
+      "mode": "page",
+      "files": [
+        "extras.html",
+        "index.html",
+        "style.css"
+      ],
+      "media": "",
+      "answers": [],
+      "sample": false,
+      "sha256": "d13e29b295267a95f9908fce006198812ea2c544265d3a19ac967d3ff590753c"
+    },
+    "Week13WebDevelopmentBasics/Day5CodingDay/Exercises/RobotAnimation": {
+      "id": 74,
+      "week": 13,
+      "title": "Robot Animation",
+      "entry": "index.html",
+      "pages": [
+        "index.html"
+      ],
+      "mode": "page",
+      "files": [
+        "index.html",
+        "style.css"
+      ],
+      "media": "",
+      "answers": [],
+      "sample": false,
+      "sha256": "653903e4d6ab9e9ecc8d0afbca4fb34ae56de87f72da544325edcb30dabf6ab2"
+    }
+  }
+}

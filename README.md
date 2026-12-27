@@ -34,7 +34,7 @@
 | | |
 |---|---|
 | **What it is** | My code from the Developers Institute full-stack course: fourteen weeks, from Python to React and Redux. |
-| **Try it** | [Exercise showcase](https://kevincusnir.netlify.app) · [Weather app](https://fullstack2026-herolo.onrender.com/) · [Storytelling app](https://fullstack2026-storytelling.onrender.com/) |
+| **Try it** | [277 interactive demos](https://kevincusnir.netlify.app/code.html?demos=1) · [Exercise showcase](https://kevincusnir.netlify.app) · [Weather app](https://fullstack2026-herolo.onrender.com/) · [Storytelling app](https://fullstack2026-storytelling.onrender.com/) |
 | **My part** | The exercise solutions, mini-projects and their tests. |
 | **Built with** | Python, JavaScript, TypeScript, React, Redux Toolkit, Node.js, Express and PostgreSQL. |
 | **Checks** | More than 100 test files, linting, type checks and a repository audit in GitHub Actions. |
@@ -230,7 +230,24 @@ Captured on 21 December 2026 from the public Render frontends. The forecast refl
 
 Run `npm run dev` to build the index from the current Git commit and serve the site locally. Run `npm run lessons:check` to validate the source list and the reviewed examples. After changing a preview, review the updated HTML and dependencies before refreshing its SHA-256 in `assets/course/examples.json`.
 
-In the [exercise showcase](https://kevincusnir.netlify.app), choose **React** or **Redux** and type a project name to narrow the list. Each card links to the exercise on GitHub. Static browser exercises also have an **Open demo** button.
+In the [exercise showcase](https://kevincusnir.netlify.app), choose **React** or **Redux** and type a project name to narrow the list. Every card has **Open demo**, **Browse files**, source and instructions. Original HTML pages remain available separately.
+
+### Choose an exercise and change the result
+
+The [demo index](https://kevincusnir.netlify.app/code.html?demos=1) covers all 277 exercise folders. A demo is one interactive entry point per folder. Some folders have several programs. Each lab identifies what runs locally.
+
+| Exercises | What to try |
+|---|---|
+| 65 Python | Run 69 programs in a Python WebAssembly worker. Change the length in Fibonacci or play a turn in a terminal game. Django uses an in-memory database. |
+| 75 JavaScript and HTML | Choose among 93 pages and scripts. Submit a form, change an input or step through API results. Remote responses use labelled samples. |
+| 70 React and 18 TypeScript | Explore the built clients and edit TypeScript in a worker. Some clients use local API adapters. The advanced authentication lab runs validation and the user store. Its complete HTTP service requires the original server. |
+| 49 database, Node and capstone labs | Edit PostgreSQL statements, send requests to course handlers, play Territory or rehearse the eight-slide talk. The SQL labs include a compact DVD store dataset. |
+
+The browser labs use temporary accounts, in-memory stores, local request dispatch and example data. Use invented inputs. An S3 exercise uses temporary object links, chat uses tabs in the same browser, and the project scope includes a working review prototype. The individual READMEs explain the original servers, sockets, databases and cloud credentials. A working demo does not establish course submission or assessment.
+
+| [Run Fibonacci in Python](https://kevincusnir.netlify.app/python-demo/index.html?exercise=Week1Python%2FRemoteLearningPython%2FExercises%2FFibonacci) | [Calculate order totals in PostgreSQL](https://kevincusnir.netlify.app/lab.html?folder=Week6DatabasesAndNodejs%2FDay3DatabaseConcepts2%2FDailyChallenge%2FItemsAndOrders) |
+|---|---|
+| ![Fibonacci with seven inputs and a computed list ending in eight](assets/readme/screens/python-lab.jpg) | ![The editable SQL script and its six order result sets](assets/readme/screens/orders-lab.jpg) |
 
 | Project | Technologies | What I practiced |
 |---|---|---|
@@ -285,12 +302,14 @@ npm ci
 # Run a Python project
 python .\Week1Python\Day5MiniProject\Exercises\TicTacToe\tictactoe.py
 
-# Serve the browser exercises at http://localhost:8000
+# Build the labs and serve every exercise at http://localhost:8000
 npm run dev
 
 # PostgreSQL example
 psql -d dvdrental -f .\Week6DatabasesAndNodejs\Day3DatabaseConcepts2\Exercises\ExercisesXP\xp_dvdrental_relationships.sql
 ```
+
+The first build needs internet access for the locked client packages and pinned Python archives. Run `npm run demos:build` to generate the same static site without starting a server. Run `python tools/verify_demos.py --built` to check folder coverage, the reader, all generated entry points and runtime files. To add a card, register its exact folder in the matching lab manifest and regenerate the showcase with `npm run showcase:build`.
 
 To log the next exercise in my own words, I use the small intake tool (`npm run intake -- add`, or `npm run intake -- next` to see what is queued). It never copies course material. See the [intake guide](.learning/intake/README.md).
 

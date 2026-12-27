@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self'; connect-src 'self'; img-src 'self' data:; style-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Python lab · Fullstack 2026</title>
+<link rel="icon" href="mark.svg">
+<link rel="stylesheet" href="lab.css">
+<script type="module" src="lab.mjs"></script>
+</head>
+<body>
+<header><a class="home" href="../index.html"><img src="mark.svg" width="38" height="38" alt="">Fullstack 2026</a><span><i></i> Python lab</span></header>
+<main>
+<nav><a href="../index.html">← Exercise showcase</a><a id="library" href="../code.html">Source library ↗</a></nav>
+<section id="choice">
+<label>Exercise<select id="exercises"></select></label>
+<label id="programBox" hidden>Program<select id="program"></select></label>
+</section>
+<section class="heading">
+<div class="eyebrow"><span id="week"></span><em id="mode"></em></div>
+<h1 id="title">Python lab</h1>
+<p id="notice">Loading the course index…</p>
+</section>
+<div class="panels">
+<section class="glass input">
+<div class="row"><h2 id="inputs">Input</h2><button id="example" class="light" type="button">Reset example</button></div>
+<p id="hint"></p>
+<textarea id="answers" aria-labelledby="inputs" aria-describedby="hint" maxlength="3000" rows="6" spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" placeholder="Enter one answer per line"></textarea>
+<p class="minor" id="inputRule">One answer per line. Use fictional values.</p>
+<button id="run" class="primary" type="button" disabled>▶ Run Python</button>
+<small id="local">The first run loads Python locally. Each run starts with fresh files.</small>
+</section>
+<section class="glass terminal">
+<div class="row"><h2>Output</h2><span id="state">Ready</span></div>
+<div class="screen" tabindex="0" aria-label="Terminal output"><pre id="output">Choose Run Python to start.</pre><div id="chart"></div></div>
+<div class="row below"><span id="status" role="status">No program is running.</span><button id="stop" class="light" type="button" disabled>Stop</button></div>
+</section>
+</div>
+<details class="glass">
+<summary>Read the original source <span id="count"></span></summary>
+<label>File<select id="files"></select></label>
+<pre id="source" tabindex="0"></pre>
+</details>
+<footer><span>CPython 3.14 · WebAssembly</span><a href="licenses.html">Runtime licenses</a></footer>
+</main>
+</body>
+</html>

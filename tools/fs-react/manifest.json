@@ -1,0 +1,530 @@
+{
+  "Week4AdvAsynchronousJavaScript/Day1AdvancedArrayMethods/Exercises/ExercisesXPGold": {
+    "demo": "react/lab-01/index.html",
+    "kind": "typescript",
+    "mode": "local",
+    "note": "Edit and run the original TypeScript examples in a browser worker."
+  },
+  "Week4AdvAsynchronousJavaScript/Day1AdvancedArrayMethods/Exercises/ExercisesXPGold2": {
+    "demo": "react/lab-02/index.html",
+    "kind": "typescript",
+    "mode": "local",
+    "note": "Edit and run the original TypeScript examples in a browser worker."
+  },
+  "Week4AdvAsynchronousJavaScript/Day1AdvancedArrayMethods/DailyChallenge/GoWildcats": {
+    "demo": "react/lab-03/index.html",
+    "kind": "typescript",
+    "mode": "local",
+    "note": "Edit and run the original TypeScript examples in a browser worker."
+  },
+  "Week4AdvAsynchronousJavaScript/Day2AdvancedObjectMethods/Exercises/ExercisesXP": {
+    "demo": "react/lab-04/index.html",
+    "kind": "typescript",
+    "mode": "local",
+    "note": "Edit and run the original TypeScript examples in a browser worker."
+  },
+  "Week4AdvAsynchronousJavaScript/Day2AdvancedObjectMethods/DailyChallenge": {
+    "demo": "react/lab-05/index.html",
+    "kind": "typescript",
+    "mode": "local",
+    "note": "Edit and run the original TypeScript examples in a browser worker."
+  },
+  "Week5MiniProjectAndTypeScript/Day2IntroductionToTypeScriptAndKeyConcepts/Exercises/ExercisesXP": {
+    "demo": "react/lab-06/index.html",
+    "kind": "typescript",
+    "mode": "local",
+    "note": "Edit and run the original TypeScript examples in a browser worker."
+  },
+  "Week5MiniProjectAndTypeScript/Day2IntroductionToTypeScriptAndKeyConcepts/Exercises/ExercisesXPGold": {
+    "demo": "react/lab-07/index.html",
+    "kind": "typescript",
+    "mode": "local",
+    "note": "Edit and run the original TypeScript examples in a browser worker."
+  },
+  "Week5MiniProjectAndTypeScript/Day2IntroductionToTypeScriptAndKeyConcepts/Exercises/ExercisesXPNinja": {
+    "demo": "react/lab-08/index.html",
+    "kind": "typescript",
+    "mode": "local",
+    "note": "Edit and run the original TypeScript examples in a browser worker."
+  },
+  "Week5MiniProjectAndTypeScript/Day2IntroductionToTypeScriptAndKeyConcepts/DailyChallenge/UnionTypeValidator": {
+    "demo": "react/lab-09/index.html",
+    "kind": "typescript",
+    "mode": "local",
+    "note": "Edit and run the original TypeScript examples in a browser worker."
+  },
+  "Week5MiniProjectAndTypeScript/Day3AdvancedTypeScriptConceptsAndApplications/Exercises/ExercisesXP": {
+    "demo": "react/lab-10/index.html",
+    "kind": "typescript",
+    "mode": "local",
+    "note": "Edit and run the original TypeScript examples in a browser worker."
+  },
+  "Week5MiniProjectAndTypeScript/Day3AdvancedTypeScriptConceptsAndApplications/Exercises/ExercisesXPGold": {
+    "demo": "react/lab-11/index.html",
+    "kind": "typescript",
+    "mode": "local",
+    "note": "Edit and run the original TypeScript examples in a browser worker."
+  },
+  "Week5MiniProjectAndTypeScript/Day3AdvancedTypeScriptConceptsAndApplications/Exercises/ExercisesXPNinja": {
+    "demo": "react/lab-12/index.html",
+    "kind": "typescript",
+    "mode": "local",
+    "note": "Edit and run the original TypeScript examples in a browser worker."
+  },
+  "Week5MiniProjectAndTypeScript/Day3AdvancedTypeScriptConceptsAndApplications/DailyChallenge": {
+    "demo": "react/lab-13/index.html",
+    "kind": "typescript",
+    "mode": "local",
+    "note": "Edit and run the original TypeScript examples in a browser worker."
+  },
+  "Week5MiniProjectAndTypeScript/Day4AdvancedTypeScriptConceptsAndApplications/Exercises/ExercisesXP": {
+    "demo": "react/lab-14/index.html",
+    "kind": "typescript",
+    "mode": "local",
+    "note": "Edit and run the original TypeScript examples in a browser worker."
+  },
+  "Week5MiniProjectAndTypeScript/Day4AdvancedTypeScriptConceptsAndApplications/Exercises/ExercisesXPGold": {
+    "demo": "react/lab-15/index.html",
+    "kind": "typescript",
+    "mode": "local",
+    "note": "Edit and run the original TypeScript examples in a browser worker."
+  },
+  "Week5MiniProjectAndTypeScript/Day4AdvancedTypeScriptConceptsAndApplications/Exercises/ExercisesXPNinja": {
+    "demo": "react/lab-16/index.html",
+    "kind": "typescript",
+    "mode": "local",
+    "note": "Edit and run the original TypeScript examples in a browser worker."
+  },
+  "Week5MiniProjectAndTypeScript/Day4AdvancedTypeScriptConceptsAndApplications/DailyChallenge": {
+    "demo": "react/lab-17/index.html",
+    "kind": "typescript",
+    "mode": "local",
+    "note": "Edit and run the original TypeScript examples in a browser worker."
+  },
+  "Week5MiniProjectAndTypeScript/RemoteLearningTypeScript/Exercises/ExercisesXP": {
+    "demo": "react/lab-18/index.html",
+    "kind": "react",
+    "mode": "local",
+    "note": "Original client compiled for the browser."
+  },
+  "Week5MiniProjectAndTypeScript/RemoteLearningTypeScript/Exercises/RecipeFinder": {
+    "demo": "react/lab-19/index.html",
+    "kind": "react",
+    "mode": "local",
+    "note": "Original client compiled for the browser."
+  },
+  "Week7NodejsAndReact/Day4IntroductionToReact/Exercises/ExercisesXP": {
+    "demo": "react/lab-20/index.html",
+    "kind": "react",
+    "mode": "local",
+    "note": "Original client compiled for the browser."
+  },
+  "Week7NodejsAndReact/Day4IntroductionToReact/Exercises/ExercisesXPGold": {
+    "demo": "react/lab-21/index.html",
+    "kind": "react",
+    "mode": "local",
+    "note": "Original client compiled for the browser."
+  },
+  "Week7NodejsAndReact/Day4IntroductionToReact/DailyChallenge/ReactCarousel": {
+    "demo": "react/lab-22/index.html",
+    "kind": "react",
+    "mode": "local",
+    "note": "Original client compiled for the browser."
+  },
+  "Week7NodejsAndReact/Day4IntroductionToReact/Exercises/LandingPageUsingReact": {
+    "demo": "react/lab-23/index.html",
+    "kind": "react",
+    "mode": "local",
+    "note": "Original client compiled for the browser."
+  },
+  "Week7NodejsAndReact/Day5ReactComponentsAndState/Exercises/ExercisesXP": {
+    "demo": "react/lab-24/index.html",
+    "kind": "react",
+    "mode": "local",
+    "note": "Original client compiled for the browser."
+  },
+  "Week7NodejsAndReact/Day5ReactComponentsAndState/Exercises/ExercisesXPGold": {
+    "demo": "react/lab-25/index.html",
+    "kind": "react",
+    "mode": "local",
+    "note": "Original client compiled for the browser."
+  },
+  "Week7NodejsAndReact/Day5ReactComponentsAndState/Exercises/ExercisesXPGold2": {
+    "demo": "react/lab-26/index.html",
+    "kind": "react",
+    "mode": "local",
+    "note": "Original client compiled for the browser."
+  },
+  "Week7NodejsAndReact/Day5ReactComponentsAndState/Exercises/ExercisesXPNinja": {
+    "demo": "react/lab-27/index.html",
+    "kind": "react",
+    "mode": "local",
+    "note": "Original client compiled for the browser."
+  },
+  "Week7NodejsAndReact/Day5ReactComponentsAndState/DailyChallenge/VotingApp": {
+    "demo": "react/lab-28/index.html",
+    "kind": "react",
+    "mode": "local",
+    "note": "Original client compiled for the browser."
+  },
+  "Week8React/Day1MultipleComponentsAndEvents/Exercises/ExercisesXP": {
+    "demo": "react/lab-29/index.html",
+    "kind": "react",
+    "mode": "local",
+    "note": "Original client compiled for the browser."
+  },
+  "Week8React/Day1MultipleComponentsAndEvents/Exercises/ExercisesXPGold": {
+    "demo": "react/lab-30/index.html",
+    "kind": "react",
+    "mode": "local",
+    "note": "Original client compiled for the browser."
+  },
+  "Week8React/Day1MultipleComponentsAndEvents/Exercises/ExercisesXPNinja": {
+    "demo": "react/lab-31/index.html",
+    "kind": "react",
+    "mode": "local",
+    "note": "Original client compiled for the browser."
+  },
+  "Week8React/Day1MultipleComponentsAndEvents/DailyChallenge/FormContainer": {
+    "demo": "react/lab-32/index.html",
+    "kind": "react",
+    "mode": "local",
+    "note": "Original client compiled for the browser."
+  },
+  "Week8React/Day1MultipleComponentsAndEvents/Exercises/ErrorBoundary": {
+    "demo": "react/lab-33/index.html",
+    "kind": "react",
+    "mode": "fixture",
+    "note": "Original client with local examples and simulated API responses. Use sample values only."
+  },
+  "Week8React/Day2AdvancedReact/Exercises/ExercisesXP": {
+    "demo": "react/lab-34/index.html",
+    "kind": "react",
+    "mode": "fixture",
+    "note": "Original client with local examples and simulated API responses. Use sample values only."
+  },
+  "Week8React/Day2AdvancedReact/Exercises/ExercisesXPGold": {
+    "demo": "react/lab-35/index.html",
+    "kind": "react",
+    "mode": "local",
+    "note": "Original client compiled for the browser."
+  },
+  "Week8React/Day2AdvancedReact/Exercises/ExercisesXPNinja": {
+    "demo": "react/lab-36/index.html",
+    "kind": "react",
+    "mode": "fixture",
+    "note": "Original client with local examples and simulated API responses. Use sample values only."
+  },
+  "Week8React/Day2AdvancedReact/DailyChallenge/DataAndServer": {
+    "demo": "react/lab-37/index.html",
+    "kind": "react",
+    "mode": "fixture",
+    "note": "Original client with local examples and simulated API responses. Use sample values only."
+  },
+  "Week8React/Day2AdvancedReact/DailyChallenge/Form": {
+    "demo": "react/lab-38/index.html",
+    "kind": "react",
+    "mode": "local",
+    "note": "Original client compiled for the browser."
+  },
+  "Week8React/Day2AdvancedReact/Exercises/UsersAndPosts": {
+    "demo": "react/lab-39/index.html",
+    "kind": "react",
+    "mode": "fixture",
+    "note": "Original client with local examples and simulated API responses. Use sample values only."
+  },
+  "Week8React/Day3ReactAdvancedHooks/Exercises/ExercisesXP": {
+    "demo": "react/lab-40/index.html",
+    "kind": "react",
+    "mode": "local",
+    "note": "Original client compiled for the browser."
+  },
+  "Week8React/Day3ReactAdvancedHooks/Exercises/ExercisesXPGold": {
+    "demo": "react/lab-41/index.html",
+    "kind": "react",
+    "mode": "local",
+    "note": "Original client compiled for the browser."
+  },
+  "Week8React/Day3ReactAdvancedHooks/Exercises/ExercisesXPNinja": {
+    "demo": "react/lab-42/index.html",
+    "kind": "react",
+    "mode": "fixture",
+    "note": "Original client with local examples and simulated API responses. Use sample values only."
+  },
+  "Week8React/Day3ReactAdvancedHooks/DailyChallenge/EnhancedTaskManager": {
+    "demo": "react/lab-43/index.html",
+    "kind": "react",
+    "mode": "local",
+    "note": "Original client compiled for the browser."
+  },
+  "Week8React/Day3ReactAdvancedHooks/Exercises/HeroloAssignment": {
+    "demo": "react/lab-44/index.html",
+    "kind": "react",
+    "mode": "fixture",
+    "note": "Original client with local examples and simulated API responses. Use sample values only."
+  },
+  "Week8React/Day4MiniProject/DailyChallenge/Calculator": {
+    "demo": "react/lab-45/index.html",
+    "kind": "react",
+    "mode": "local",
+    "note": "Original client compiled for the browser."
+  },
+  "Week8React/Day4MiniProject/Exercises/RandomQuoteGenerator": {
+    "demo": "react/lab-46/index.html",
+    "kind": "react",
+    "mode": "local",
+    "note": "Original client compiled for the browser."
+  },
+  "Week8React/Day4MiniProject/Exercises/SnapShot": {
+    "demo": "react/lab-47/index.html",
+    "kind": "react",
+    "mode": "fixture",
+    "note": "Original client with local examples and simulated API responses. Use sample values only."
+  },
+  "Week9Redux/Day2ReduxOverviewAndConcepts/Exercises/ExercisesXP": {
+    "demo": "react/lab-48/index.html",
+    "kind": "react",
+    "mode": "local",
+    "note": "Original client compiled for the browser."
+  },
+  "Week9Redux/Day2ReduxOverviewAndConcepts/Exercises/ExercisesXPGold": {
+    "demo": "react/lab-49/index.html",
+    "kind": "react",
+    "mode": "local",
+    "note": "Original client compiled for the browser."
+  },
+  "Week9Redux/Day2ReduxOverviewAndConcepts/Exercises/ExercisesXPNinja": {
+    "demo": "react/lab-50/index.html",
+    "kind": "react",
+    "mode": "local",
+    "note": "Original client compiled for the browser."
+  },
+  "Week9Redux/Day2ReduxOverviewAndConcepts/DailyChallenge/PlannerApplication": {
+    "demo": "react/lab-51/index.html",
+    "kind": "react",
+    "mode": "local",
+    "note": "Original client compiled for the browser."
+  },
+  "Week9Redux/Day3ReduxToolkitAppStructure/Exercises/ExercisesXP": {
+    "demo": "react/lab-52/index.html",
+    "kind": "react",
+    "mode": "local",
+    "note": "Original client compiled for the browser."
+  },
+  "Week9Redux/Day3ReduxToolkitAppStructure/Exercises/ExercisesXPGold": {
+    "demo": "react/lab-53/index.html",
+    "kind": "react",
+    "mode": "local",
+    "note": "Original client compiled for the browser."
+  },
+  "Week9Redux/Day3ReduxToolkitAppStructure/Exercises/ExercisesXPNinja": {
+    "demo": "react/lab-54/index.html",
+    "kind": "react",
+    "mode": "local",
+    "note": "Original client compiled for the browser."
+  },
+  "Week9Redux/Day3ReduxToolkitAppStructure/DailyChallenge/PlannerApplication": {
+    "demo": "react/lab-55/index.html",
+    "kind": "react",
+    "mode": "local",
+    "note": "Original client compiled for the browser."
+  },
+  "Week9Redux/Day4ReduxToolkitAsync/Exercises/ExercisesXP": {
+    "demo": "react/lab-56/index.html",
+    "kind": "react",
+    "mode": "fixture",
+    "note": "Original client with local examples and simulated API responses. Use sample values only."
+  },
+  "Week9Redux/Day4ReduxToolkitAsync/Exercises/ExercisesXPGold": {
+    "demo": "react/lab-57/index.html",
+    "kind": "react",
+    "mode": "fixture",
+    "note": "Original client with local examples and simulated API responses. Use sample values only."
+  },
+  "Week9Redux/Day4ReduxToolkitAsync/Exercises/ExercisesXPNinja": {
+    "demo": "react/lab-58/index.html",
+    "kind": "react",
+    "mode": "fixture",
+    "note": "Original client with local examples and simulated API responses. Use sample values only."
+  },
+  "Week9Redux/Day4ReduxToolkitAsync/DailyChallenge/AgeTracker": {
+    "demo": "react/lab-59/index.html",
+    "kind": "react",
+    "mode": "local",
+    "note": "Original client compiled for the browser."
+  },
+  "Week9Redux/Day5ReduxMiniProject/Exercises/ExercisesXP": {
+    "demo": "react/lab-60/index.html",
+    "kind": "react",
+    "mode": "local",
+    "note": "Original client compiled for the browser."
+  },
+  "Week9Redux/Day5ReduxMiniProject/Exercises/ExercisesXPGold": {
+    "demo": "react/lab-61/index.html",
+    "kind": "react",
+    "mode": "local",
+    "note": "Original client compiled for the browser."
+  },
+  "Week9Redux/Day5ReduxMiniProject/Exercises/ExercisesXPNinja": {
+    "demo": "react/lab-62/index.html",
+    "kind": "react",
+    "mode": "local",
+    "note": "Original client compiled for the browser."
+  },
+  "Week9Redux/Day5ReduxMiniProject/DailyChallenge/ProductivityTracker": {
+    "demo": "react/lab-63/index.html",
+    "kind": "react",
+    "mode": "local",
+    "note": "Original client compiled for the browser."
+  },
+  "Week9Redux/RemoteLearningRedux/Exercises/EcommerceProductFilter": {
+    "demo": "react/lab-64/index.html",
+    "kind": "react",
+    "mode": "local",
+    "note": "Original client compiled for the browser."
+  },
+  "Week9Redux/RemoteLearningRedux/Exercises/MovieCollectionOrganizer": {
+    "demo": "react/lab-65/index.html",
+    "kind": "react",
+    "mode": "local",
+    "note": "Original client compiled for the browser."
+  },
+  "Week9Redux/RemoteLearningRedux/Exercises/TodoListManager": {
+    "demo": "react/lab-66/index.html",
+    "kind": "react",
+    "mode": "local",
+    "note": "Original client compiled for the browser."
+  },
+  "Week10AdvancedTypeScriptAndAuthentication/Day1UsingTypeScriptWithReact/Exercises/ExercisesXP": {
+    "demo": "react/lab-67/index.html",
+    "kind": "react",
+    "mode": "fixture",
+    "note": "Original client with local examples and simulated API responses. Use sample values only."
+  },
+  "Week10AdvancedTypeScriptAndAuthentication/Day1UsingTypeScriptWithReact/Exercises/ExercisesXPGold": {
+    "demo": "react/lab-68/index.html",
+    "kind": "react",
+    "mode": "local",
+    "note": "Original client compiled for the browser."
+  },
+  "Week10AdvancedTypeScriptAndAuthentication/Day1UsingTypeScriptWithReact/Exercises/ExercisesXPNinja": {
+    "demo": "react/lab-69/index.html",
+    "kind": "react",
+    "mode": "local",
+    "note": "Original client compiled for the browser."
+  },
+  "Week10AdvancedTypeScriptAndAuthentication/Day1UsingTypeScriptWithReact/DailyChallenge/TypeScriptReactTodo": {
+    "demo": "react/lab-70/index.html",
+    "kind": "react",
+    "mode": "local",
+    "note": "Original client compiled for the browser."
+  },
+  "Week10AdvancedTypeScriptAndAuthentication/Day1UsingTypeScriptWithReact/DailyChallenge/BookList": {
+    "demo": "react/lab-71/index.html",
+    "kind": "react",
+    "mode": "local",
+    "note": "Original client compiled for the browser."
+  },
+  "Week10AdvancedTypeScriptAndAuthentication/Day2MiniProject/DailyChallenge/GenericData": {
+    "demo": "react/lab-72/index.html",
+    "kind": "react",
+    "mode": "fixture",
+    "note": "Original client with local examples and simulated API responses. Use sample values only."
+  },
+  "Week10AdvancedTypeScriptAndAuthentication/Day2MiniProject/Exercises/PersonalBook": {
+    "demo": "react/lab-73/index.html",
+    "kind": "react",
+    "mode": "local",
+    "note": "Original client compiled for the browser."
+  },
+  "Week10AdvancedTypeScriptAndAuthentication/Day2MiniProject/Exercises/RecipeBookApp": {
+    "demo": "react/lab-74/index.html",
+    "kind": "react",
+    "mode": "local",
+    "note": "Original client compiled for the browser."
+  },
+  "Week10AdvancedTypeScriptAndAuthentication/Day4TypeScriptAuthenticationProject/Exercises/AdvancedFunctionalities": {
+    "demo": "react/lab-75/index.html",
+    "kind": "typescript",
+    "mode": "partial",
+    "note": "Run the actual validation rules and in-memory user store. HTTP, cookies and JWTs require the server."
+  },
+  "Week10AdvancedTypeScriptAndAuthentication/Day4TypeScriptAuthenticationProject/Exercises/CollaborativeStorytellingApp": {
+    "demo": "react/lab-76/index.html",
+    "kind": "react",
+    "mode": "fixture",
+    "note": "Original client with local examples and simulated API responses. Use sample values only."
+  },
+  "Week10AdvancedTypeScriptAndAuthentication/RemoteLearningAuthAndTypeScript/Exercises/AuthenticationProject": {
+    "demo": "react/lab-77/index.html",
+    "kind": "react",
+    "mode": "fixture",
+    "note": "Original client with local examples and simulated API responses. Use sample values only."
+  },
+  "Week12FinalProject/Day1CapstoneSubmission/CapstoneProject": {
+    "demo": "react/lab-78/index.html",
+    "kind": "react",
+    "mode": "fixture",
+    "note": "Original client with local examples and simulated API responses. Use sample values only."
+  },
+  "Week14MoreTopicsAndInterviews/Day1AWSAndJWT/Exercises/JWTWithPERN": {
+    "demo": "react/lab-79/index.html",
+    "kind": "react",
+    "mode": "fixture",
+    "note": "Original client with local examples and simulated API responses. Use sample values only."
+  },
+  "Week14MoreTopicsAndInterviews/Day2DeployWithRender/Exercises/DeployReactAndNode": {
+    "demo": "react/lab-80/index.html",
+    "kind": "react",
+    "mode": "fixture",
+    "note": "Original client with local examples and simulated API responses. Use sample values only."
+  },
+  "Week14MoreTopicsAndInterviews/Day3FullStackDeployment/Exercises/DeployFullStackApp": {
+    "demo": "react/lab-81/index.html",
+    "kind": "react",
+    "mode": "fixture",
+    "note": "Original client with local examples and simulated API responses. Use sample values only."
+  },
+  "Week14MoreTopicsAndInterviews/Day7MiniProjects/Exercises/MemeGenerator": {
+    "demo": "react/lab-82/index.html",
+    "kind": "react",
+    "mode": "fixture",
+    "note": "Original client with local examples and simulated API responses. Use sample values only."
+  },
+  "Week14MoreTopicsAndInterviews/Day7MiniProjects/Exercises/SearchBookApp": {
+    "demo": "react/lab-83/index.html",
+    "kind": "react",
+    "mode": "fixture",
+    "note": "Original client with local examples and simulated API responses. Use sample values only."
+  },
+  "Week14MoreTopicsAndInterviews/Day7MiniProjects/Exercises/TicTacToe": {
+    "demo": "react/lab-84/index.html",
+    "kind": "react",
+    "mode": "local",
+    "note": "Original client compiled for the browser."
+  },
+  "Week14MoreTopicsAndInterviews/Day7MiniProjects/DailyChallenge/LoginAndRegister": {
+    "demo": "react/lab-85/index.html",
+    "kind": "react",
+    "mode": "fixture",
+    "note": "Original client with local examples and simulated API responses. Use sample values only."
+  },
+  "Week14MoreTopicsAndInterviews/Day7MiniProjects/Exercises/GoogleMap": {
+    "demo": "react/lab-86/index.html",
+    "kind": "react",
+    "mode": "fixture",
+    "note": "Use the original form and validation with a local coordinate grid."
+  },
+  "Week14MoreTopicsAndInterviews/Day8InterviewAssignments/Exercises/BalinkBookstore": {
+    "demo": "react/lab-87/index.html",
+    "kind": "react",
+    "mode": "fixture",
+    "note": "Original client with local examples and simulated API responses. Use sample values only."
+  },
+  "Week14MoreTopicsAndInterviews/Day8InterviewAssignments/Exercises/TikalAssignment": {
+    "demo": "react/lab-88/index.html",
+    "kind": "react",
+    "mode": "fixture",
+    "note": "Original client with local examples and simulated API responses. Use sample values only."
+  }
+}

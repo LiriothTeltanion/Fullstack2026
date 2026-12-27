@@ -1,8 +1,8 @@
 Fullstack2026 canonical Git-index tree
 Regenerated: 2026-12-27
-Base HEAD: 859bc4ddead47a298ad101a27f35388db5692cde
-Source-index SHA-256 (generated outputs excluded): 7ea5d68171a8e0268eac70843d3fcd9eae24aea5cf25a9c9f8c593f6defab794
-Indexed files: 3232
+Base HEAD: 6df6abf7ef796fb40f9f0eb7c0d188a4ada76c4e
+Source-index SHA-256 (generated outputs excluded): 2a8d4d611da20235cdbf4fe378680e41e3e923929be7411b0acff0c73045802e
+Indexed files: 3353
 
 .
 ├── .github
@@ -22,6 +22,29 @@ Indexed files: 3232
 │   └── display-map.json
 ├── assets
 │   ├── course
+│   │   ├── lab
+│   │   │   ├── api.js
+│   │   │   ├── dvd.sql
+│   │   │   ├── interactive.js
+│   │   │   ├── lab.css
+│   │   │   ├── lab.js
+│   │   │   ├── manifest.json
+│   │   │   ├── query.js
+│   │   │   ├── sql.js
+│   │   │   ├── store.js
+│   │   │   └── workshop.js
+│   │   ├── vanilla
+│   │   │   ├── lab.css
+│   │   │   ├── lab.js
+│   │   │   ├── manifest.json
+│   │   │   ├── media-25.json
+│   │   │   ├── media-57.json
+│   │   │   ├── media-59.json
+│   │   │   ├── media-62.json
+│   │   │   ├── media-64.json
+│   │   │   ├── media-71.json
+│   │   │   └── runtime.js
+│   │   ├── demos.json
 │   │   ├── examples.json
 │   │   ├── reader.css
 │   │   └── reader.js
@@ -448,6 +471,8 @@ Indexed files: 3232
 │   │   ├── screens
 │   │   │   ├── drum-pads.jpg
 │   │   │   ├── herolo-weather.jpg
+│   │   │   ├── orders-lab.jpg
+│   │   │   ├── python-lab.jpg
 │   │   │   ├── rocket-grid.jpg
 │   │   │   ├── showcase-demo-still.jpg
 │   │   │   ├── showcase-demo.gif
@@ -461,6 +486,81 @@ Indexed files: 3232
 │   │   ├── stack-pulse.svg
 │   │   └── visual_manifest.json
 │   └── README.md
+├── python-demo
+│   ├── examples
+│   │   ├── 02eaeebe4beb6be5.json
+│   │   ├── 03a24eed4a061001.json
+│   │   ├── 04553021eecd6da9.json
+│   │   ├── 0481c57651786698.json
+│   │   ├── 07e88a49f6b89f37.json
+│   │   ├── 09f91f68189e3af4.json
+│   │   ├── 0de74eae6ca726f3.json
+│   │   ├── 0e11f0862656d125.json
+│   │   ├── 1371bcc545ae226f.json
+│   │   ├── 15c11a533be3bcf4.json
+│   │   ├── 1bdd4bc129b5d808.json
+│   │   ├── 1f0bf56d53d35b4c.json
+│   │   ├── 20822c2133dfce23.json
+│   │   ├── 2bf3594302b35ed5.json
+│   │   ├── 38ec19c98c10de3d.json
+│   │   ├── 3d224f6572236068.json
+│   │   ├── 40d8c261f424aad3.json
+│   │   ├── 44f35cc99ecf8d6a.json
+│   │   ├── 45e056c0d1dc8645.json
+│   │   ├── 48421a4fdd5e01e2.json
+│   │   ├── 4aa5bca85c5c1a14.json
+│   │   ├── 4b63d5f25b7a3f76.json
+│   │   ├── 4fb367bdba84c02d.json
+│   │   ├── 579b272e20f1ed84.json
+│   │   ├── 6cdd58873d9d527b.json
+│   │   ├── 70c58d1ce248a270.json
+│   │   ├── 74e0b2dae1bd3c88.json
+│   │   ├── 7728bb5a546fc9c1.json
+│   │   ├── 7cc7fb5b0f0d29f3.json
+│   │   ├── 7ea25ff9042941e2.json
+│   │   ├── 8658064f6941681d.json
+│   │   ├── 940d831561ffeb47.json
+│   │   ├── 98ea925e1381ddbd.json
+│   │   ├── 9908e5f2db12766f.json
+│   │   ├── 9abea65daf17bd5d.json
+│   │   ├── a21ef50c1448fb98.json
+│   │   ├── a4712f80662b989d.json
+│   │   ├── a4f4427c414ad6db.json
+│   │   ├── adcd5507e8eec94a.json
+│   │   ├── ae856b543bf9e029.json
+│   │   ├── af625b64acc9d08d.json
+│   │   ├── b416fedc3fb90a47.json
+│   │   ├── bc26f715c0c393ac.json
+│   │   ├── bc7be64008fe7475.json
+│   │   ├── c4421efdf7b2bfd1.json
+│   │   ├── c5430724849f29ae.json
+│   │   ├── c56e7b7f0856f253.json
+│   │   ├── c9ef05eb349ee1d5.json
+│   │   ├── cebcf86dbfaa1b76.json
+│   │   ├── d2190a276de52eb0.json
+│   │   ├── d399f0082692708f.json
+│   │   ├── d4948fdd0627f96f.json
+│   │   ├── d6278b3dd1eb768d.json
+│   │   ├── d963cd6c8334a4fa.json
+│   │   ├── e2dab2f5943f2716.json
+│   │   ├── e323e816d639b3ff.json
+│   │   ├── e4190ace26a932a9.json
+│   │   ├── e4862af589062909.json
+│   │   ├── ee69372669fc4e8b.json
+│   │   ├── f1e1b13a45d4c993.json
+│   │   ├── f6221ed14f3a0f93.json
+│   │   ├── f91e90a929b2a021.json
+│   │   ├── fa0f20aecb09293d.json
+│   │   ├── fc906e7c5eb5a1d2.json
+│   │   └── fd0b7b438ecbb66d.json
+│   ├── index.html
+│   ├── lab.css
+│   ├── lab.mjs
+│   ├── licenses.html
+│   ├── manifest.json
+│   ├── mark.svg
+│   ├── session.py
+│   └── worker.mjs
 ├── reports
 │   └── catalog
 │       ├── catalog_manifest.json
@@ -508,6 +608,7 @@ Indexed files: 3232
 │   │   ├── test_advanced_algorithm_cli.py
 │   │   ├── test_circle.py
 │   │   ├── test_course_library.py
+│   │   ├── test_demos.py
 │   │   ├── test_display_titles.py
 │   │   ├── test_hangman.py
 │   │   ├── test_learning_intake.py
@@ -524,9 +625,32 @@ Indexed files: 3232
 │   │   └── test_week1_day4_coffee_shop_menu_manager.py
 │   └── README.md
 ├── tools
+│   ├── fs-react
+│   │   ├── runtime
+│   │   │   ├── accounts.ts
+│   │   │   ├── bridge.js
+│   │   │   ├── editor.css
+│   │   │   ├── editor.html
+│   │   │   ├── editor.js
+│   │   │   ├── lab.css
+│   │   │   └── map.jsx
+│   │   ├── build.cjs
+│   │   ├── manifest.json
+│   │   ├── package-lock.json
+│   │   ├── package.json
+│   │   └── plan.json
+│   ├── lab
+│   │   ├── buffer.js
+│   │   ├── fixtures.js
+│   │   ├── sqlite.js
+│   │   ├── storage.js
+│   │   ├── temporary.js
+│   │   └── transport.js
+│   ├── build_labs.mjs
 │   ├── build_lessons.py
 │   ├── build_showcase.py
 │   ├── check_typescript_syntax.mjs
+│   ├── fetch_python_runtime.py
 │   ├── learning_intake.py
 │   ├── quality_gate.py
 │   ├── README.md
@@ -535,7 +659,9 @@ Indexed files: 3232
 │   ├── validate_display_titles.py
 │   ├── validate_readme_visuals.py
 │   ├── validate_repository_structure.py
-│   └── verify_eslint_baseline.mjs
+│   ├── verify_demos.py
+│   ├── verify_eslint_baseline.mjs
+│   └── verify_python_demos.py
 ├── Week10AdvancedTypeScriptAndAuthentication
 │   ├── Day1UsingTypeScriptWithReact
 │   │   ├── DailyChallenge
@@ -4163,10 +4289,12 @@ Indexed files: 3232
 ├── CONTRIBUTING.md
 ├── eslint.config.js
 ├── index.html
+├── lab.html
 ├── LICENSE
 ├── netlify.toml
 ├── package-lock.json
 ├── package.json
 ├── pyproject.toml
 ├── README.md
-└── SECURITY.md
+├── SECURITY.md
+└── vanilla.html

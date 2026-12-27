@@ -1,0 +1,758 @@
+[
+  {
+    "id": 0,
+    "path": "Week4AdvAsynchronousJavaScript/Day1AdvancedArrayMethods/Exercises/ExercisesXPGold",
+    "entry": "",
+    "kind": "typescript",
+    "sources": [
+      "ArraysDestructuringXPGold.ts"
+    ],
+    "title": "Array transformations and destructuring"
+  },
+  {
+    "id": 1,
+    "path": "Week4AdvAsynchronousJavaScript/Day1AdvancedArrayMethods/Exercises/ExercisesXPGold2",
+    "entry": "",
+    "kind": "typescript",
+    "sources": [
+      "ArraysMethodsXPGold.ts"
+    ],
+    "title": "Array utilities"
+  },
+  {
+    "id": 2,
+    "path": "Week4AdvAsynchronousJavaScript/Day1AdvancedArrayMethods/DailyChallenge/GoWildcats",
+    "entry": "",
+    "kind": "typescript",
+    "sources": [
+      "GoWildcats.ts"
+    ],
+    "title": "Go Wildcats"
+  },
+  {
+    "id": 3,
+    "path": "Week4AdvAsynchronousJavaScript/Day2AdvancedObjectMethods/Exercises/ExercisesXP",
+    "entry": "",
+    "kind": "typescript",
+    "sources": [
+      "ObjectsDestructuringClassesXP.ts"
+    ],
+    "title": "Objects and classes"
+  },
+  {
+    "id": 4,
+    "path": "Week4AdvAsynchronousJavaScript/Day2AdvancedObjectMethods/DailyChallenge",
+    "entry": "",
+    "kind": "typescript",
+    "sources": [
+      "VideoObjects.ts"
+    ],
+    "title": "Creating video objects"
+  },
+  {
+    "id": 5,
+    "path": "Week5MiniProjectAndTypeScript/Day2IntroductionToTypeScriptAndKeyConcepts/Exercises/ExercisesXP",
+    "entry": "",
+    "kind": "typescript",
+    "sources": [
+      "ExercisesXP_Basics.ts"
+    ],
+    "title": "TypeScript fundamentals"
+  },
+  {
+    "id": 6,
+    "path": "Week5MiniProjectAndTypeScript/Day2IntroductionToTypeScriptAndKeyConcepts/Exercises/ExercisesXPGold",
+    "entry": "",
+    "kind": "typescript",
+    "sources": [
+      "ExercisesXPGold.ts",
+      "requiredGold.examples.ts",
+      "requiredGold.ts"
+    ],
+    "title": "Type utilities and generics"
+  },
+  {
+    "id": 7,
+    "path": "Week5MiniProjectAndTypeScript/Day2IntroductionToTypeScriptAndKeyConcepts/Exercises/ExercisesXPNinja",
+    "entry": "",
+    "kind": "typescript",
+    "sources": [
+      "ExercisesXPNinja.ts",
+      "requiredNinja.examples.ts",
+      "requiredNinja.ts"
+    ],
+    "title": "Mapped properties"
+  },
+  {
+    "id": 8,
+    "path": "Week5MiniProjectAndTypeScript/Day2IntroductionToTypeScriptAndKeyConcepts/DailyChallenge/UnionTypeValidator",
+    "entry": "src/index.ts",
+    "kind": "typescript",
+    "sources": [
+      "src/index.ts"
+    ],
+    "title": "Union type validator"
+  },
+  {
+    "id": 9,
+    "path": "Week5MiniProjectAndTypeScript/Day3AdvancedTypeScriptConceptsAndApplications/Exercises/ExercisesXP",
+    "entry": "",
+    "kind": "typescript",
+    "sources": [
+      "ExercisesXP_OOP.ts"
+    ],
+    "title": "Object-oriented TypeScript"
+  },
+  {
+    "id": 10,
+    "path": "Week5MiniProjectAndTypeScript/Day3AdvancedTypeScriptConceptsAndApplications/Exercises/ExercisesXPGold",
+    "entry": "",
+    "kind": "typescript",
+    "sources": [
+      "ClassContracts.ts",
+      "ClassExamples.ts",
+      "CourseClasses.ts",
+      "ExercisesXPGold.ts"
+    ],
+    "title": "Contracts and classes"
+  },
+  {
+    "id": 11,
+    "path": "Week5MiniProjectAndTypeScript/Day3AdvancedTypeScriptConceptsAndApplications/Exercises/ExercisesXPNinja",
+    "entry": "",
+    "kind": "typescript",
+    "sources": [
+      "class-exercises.demo.ts",
+      "class-exercises.ts",
+      "class-exercises.types.ts",
+      "ExercisesXPNinja.ts"
+    ],
+    "title": "Inheritance and shapes"
+  },
+  {
+    "id": 12,
+    "path": "Week5MiniProjectAndTypeScript/Day3AdvancedTypeScriptConceptsAndApplications/DailyChallenge",
+    "entry": "",
+    "kind": "typescript",
+    "sources": [
+      "LibrarySystem.ts"
+    ],
+    "title": "Library system"
+  },
+  {
+    "id": 13,
+    "path": "Week5MiniProjectAndTypeScript/Day4AdvancedTypeScriptConceptsAndApplications/Exercises/ExercisesXP",
+    "entry": "",
+    "kind": "typescript",
+    "sources": [
+      "ExercisesXP.ts"
+    ],
+    "title": "Types and assertions"
+  },
+  {
+    "id": 14,
+    "path": "Week5MiniProjectAndTypeScript/Day4AdvancedTypeScriptConceptsAndApplications/Exercises/ExercisesXPGold",
+    "entry": "",
+    "kind": "typescript",
+    "sources": [
+      "ExercisesXPGold.ts"
+    ],
+    "title": "Advanced object types"
+  },
+  {
+    "id": 15,
+    "path": "Week5MiniProjectAndTypeScript/Day4AdvancedTypeScriptConceptsAndApplications/Exercises/ExercisesXPNinja",
+    "entry": "",
+    "kind": "typescript",
+    "sources": [
+      "ExercisesXPNinja.ts",
+      "genericCollections.examples.ts",
+      "genericCollections.ts"
+    ],
+    "title": "Generic collections"
+  },
+  {
+    "id": 16,
+    "path": "Week5MiniProjectAndTypeScript/Day4AdvancedTypeScriptConceptsAndApplications/DailyChallenge",
+    "entry": "",
+    "kind": "typescript",
+    "sources": [
+      "TypeGuardUnion.ts"
+    ],
+    "title": "Type guards and union types"
+  },
+  {
+    "id": 17,
+    "path": "Week5MiniProjectAndTypeScript/RemoteLearningTypeScript/Exercises/ExercisesXP",
+    "entry": "redux-counter/src/index.tsx",
+    "kind": "react",
+    "sources": [
+      "ExercisesXP.ts"
+    ],
+    "title": "Functions, interfaces and state"
+  },
+  {
+    "id": 18,
+    "path": "Week5MiniProjectAndTypeScript/RemoteLearningTypeScript/Exercises/RecipeFinder",
+    "entry": "src/main.tsx",
+    "kind": "react",
+    "sources": [],
+    "title": "Recipe Finder"
+  },
+  {
+    "id": 19,
+    "path": "Week7NodejsAndReact/Day4IntroductionToReact/Exercises/ExercisesXP",
+    "entry": "src/main.jsx",
+    "kind": "react",
+    "sources": [],
+    "title": "Exercises XP · Day4IntroductionToReact"
+  },
+  {
+    "id": 20,
+    "path": "Week7NodejsAndReact/Day4IntroductionToReact/Exercises/ExercisesXPGold",
+    "entry": "src/main.jsx",
+    "kind": "react",
+    "sources": [],
+    "title": "Exercises XP Gold · Day4IntroductionToReact"
+  },
+  {
+    "id": 21,
+    "path": "Week7NodejsAndReact/Day4IntroductionToReact/DailyChallenge/ReactCarousel",
+    "entry": "src/main.jsx",
+    "kind": "react",
+    "sources": [],
+    "title": "React Carousel"
+  },
+  {
+    "id": 22,
+    "path": "Week7NodejsAndReact/Day4IntroductionToReact/Exercises/LandingPageUsingReact",
+    "entry": "src/main.jsx",
+    "kind": "react",
+    "sources": [],
+    "title": "Landing Page Using React"
+  },
+  {
+    "id": 23,
+    "path": "Week7NodejsAndReact/Day5ReactComponentsAndState/Exercises/ExercisesXP",
+    "entry": "src/main.jsx",
+    "kind": "react",
+    "sources": [],
+    "title": "Exercises XP · Day5ReactComponentsAndState"
+  },
+  {
+    "id": 24,
+    "path": "Week7NodejsAndReact/Day5ReactComponentsAndState/Exercises/ExercisesXPGold",
+    "entry": "src/main.jsx",
+    "kind": "react",
+    "sources": [],
+    "title": "Exercises XP Gold · Day5ReactComponentsAndState"
+  },
+  {
+    "id": 25,
+    "path": "Week7NodejsAndReact/Day5ReactComponentsAndState/Exercises/ExercisesXPGold2",
+    "entry": "src/main.jsx",
+    "kind": "react",
+    "sources": [],
+    "title": "Exercises XP Gold 2 · Day5ReactComponentsAndState"
+  },
+  {
+    "id": 26,
+    "path": "Week7NodejsAndReact/Day5ReactComponentsAndState/Exercises/ExercisesXPNinja",
+    "entry": "src/main.jsx",
+    "kind": "react",
+    "sources": [],
+    "title": "Exercises XP Ninja · Day5ReactComponentsAndState"
+  },
+  {
+    "id": 27,
+    "path": "Week7NodejsAndReact/Day5ReactComponentsAndState/DailyChallenge/VotingApp",
+    "entry": "src/main.jsx",
+    "kind": "react",
+    "sources": [],
+    "title": "Voting App"
+  },
+  {
+    "id": 28,
+    "path": "Week8React/Day1MultipleComponentsAndEvents/Exercises/ExercisesXP",
+    "entry": "src/main.jsx",
+    "kind": "react",
+    "sources": [],
+    "title": "Exercises XP · Day1MultipleComponentsAndEvents"
+  },
+  {
+    "id": 29,
+    "path": "Week8React/Day1MultipleComponentsAndEvents/Exercises/ExercisesXPGold",
+    "entry": "src/main.jsx",
+    "kind": "react",
+    "sources": [],
+    "title": "Exercises XP Gold · Day1MultipleComponentsAndEvents"
+  },
+  {
+    "id": 30,
+    "path": "Week8React/Day1MultipleComponentsAndEvents/Exercises/ExercisesXPNinja",
+    "entry": "src/main.jsx",
+    "kind": "react",
+    "sources": [],
+    "title": "Exercises XP Ninja · Day1MultipleComponentsAndEvents"
+  },
+  {
+    "id": 31,
+    "path": "Week8React/Day1MultipleComponentsAndEvents/DailyChallenge/FormContainer",
+    "entry": "src/main.jsx",
+    "kind": "react",
+    "sources": [],
+    "title": "Form Container"
+  },
+  {
+    "id": 32,
+    "path": "Week8React/Day1MultipleComponentsAndEvents/Exercises/ErrorBoundary",
+    "entry": "src/main.jsx",
+    "kind": "react",
+    "sources": [],
+    "title": "Error Boundary"
+  },
+  {
+    "id": 33,
+    "path": "Week8React/Day2AdvancedReact/Exercises/ExercisesXP",
+    "entry": "src/main.jsx",
+    "kind": "react",
+    "sources": [],
+    "title": "Exercises XP · Day2AdvancedReact"
+  },
+  {
+    "id": 34,
+    "path": "Week8React/Day2AdvancedReact/Exercises/ExercisesXPGold",
+    "entry": "src/main.jsx",
+    "kind": "react",
+    "sources": [],
+    "title": "Exercises XP Gold · Day2AdvancedReact"
+  },
+  {
+    "id": 35,
+    "path": "Week8React/Day2AdvancedReact/Exercises/ExercisesXPNinja",
+    "entry": "src/main.jsx",
+    "kind": "react",
+    "sources": [],
+    "title": "Exercises XP Ninja · Day2AdvancedReact"
+  },
+  {
+    "id": 36,
+    "path": "Week8React/Day2AdvancedReact/DailyChallenge/DataAndServer",
+    "entry": "client/src/main.jsx",
+    "kind": "react",
+    "sources": [],
+    "title": "Data and Server"
+  },
+  {
+    "id": 37,
+    "path": "Week8React/Day2AdvancedReact/DailyChallenge/Form",
+    "entry": "src/main.jsx",
+    "kind": "react",
+    "sources": [],
+    "title": "Form"
+  },
+  {
+    "id": 38,
+    "path": "Week8React/Day2AdvancedReact/Exercises/UsersAndPosts",
+    "entry": "src/main.jsx",
+    "kind": "react",
+    "sources": [],
+    "title": "Users and Posts"
+  },
+  {
+    "id": 39,
+    "path": "Week8React/Day3ReactAdvancedHooks/Exercises/ExercisesXP",
+    "entry": "src/main.jsx",
+    "kind": "react",
+    "sources": [],
+    "title": "Exercises XP · Day3ReactAdvancedHooks"
+  },
+  {
+    "id": 40,
+    "path": "Week8React/Day3ReactAdvancedHooks/Exercises/ExercisesXPGold",
+    "entry": "src/main.jsx",
+    "kind": "react",
+    "sources": [],
+    "title": "Exercises XP Gold · Day3ReactAdvancedHooks"
+  },
+  {
+    "id": 41,
+    "path": "Week8React/Day3ReactAdvancedHooks/Exercises/ExercisesXPNinja",
+    "entry": "src/main.jsx",
+    "kind": "react",
+    "sources": [],
+    "title": "Exercises XP Ninja · Day3ReactAdvancedHooks"
+  },
+  {
+    "id": 42,
+    "path": "Week8React/Day3ReactAdvancedHooks/DailyChallenge/EnhancedTaskManager",
+    "entry": "src/main.jsx",
+    "kind": "react",
+    "sources": [],
+    "title": "Enhanced Task Manager"
+  },
+  {
+    "id": 43,
+    "path": "Week8React/Day3ReactAdvancedHooks/Exercises/HeroloAssignment",
+    "entry": "src/main.jsx",
+    "kind": "react",
+    "sources": [],
+    "title": "Herolo Assignment"
+  },
+  {
+    "id": 44,
+    "path": "Week8React/Day4MiniProject/DailyChallenge/Calculator",
+    "entry": "src/main.jsx",
+    "kind": "react",
+    "sources": [],
+    "title": "Calculator"
+  },
+  {
+    "id": 45,
+    "path": "Week8React/Day4MiniProject/Exercises/RandomQuoteGenerator",
+    "entry": "src/main.jsx",
+    "kind": "react",
+    "sources": [],
+    "title": "Random Quote Generator"
+  },
+  {
+    "id": 46,
+    "path": "Week8React/Day4MiniProject/Exercises/SnapShot",
+    "entry": "src/main.jsx",
+    "kind": "react",
+    "sources": [],
+    "title": "Snap Shot"
+  },
+  {
+    "id": 47,
+    "path": "Week9Redux/Day2ReduxOverviewAndConcepts/Exercises/ExercisesXP",
+    "entry": "src/main.jsx",
+    "kind": "react",
+    "sources": [],
+    "title": "Exercises XP · Day2ReduxOverviewAndConcepts"
+  },
+  {
+    "id": 48,
+    "path": "Week9Redux/Day2ReduxOverviewAndConcepts/Exercises/ExercisesXPGold",
+    "entry": "src/main.jsx",
+    "kind": "react",
+    "sources": [],
+    "title": "Exercises XP Gold · Day2ReduxOverviewAndConcepts"
+  },
+  {
+    "id": 49,
+    "path": "Week9Redux/Day2ReduxOverviewAndConcepts/Exercises/ExercisesXPNinja",
+    "entry": "src/main.jsx",
+    "kind": "react",
+    "sources": [],
+    "title": "Exercises XP Ninja · Day2ReduxOverviewAndConcepts"
+  },
+  {
+    "id": 50,
+    "path": "Week9Redux/Day2ReduxOverviewAndConcepts/DailyChallenge/PlannerApplication",
+    "entry": "src/main.jsx",
+    "kind": "react",
+    "sources": [],
+    "title": "Planner Application"
+  },
+  {
+    "id": 51,
+    "path": "Week9Redux/Day3ReduxToolkitAppStructure/Exercises/ExercisesXP",
+    "entry": "src/main.jsx",
+    "kind": "react",
+    "sources": [],
+    "title": "Exercises XP · Day3ReduxToolkitAppStructure"
+  },
+  {
+    "id": 52,
+    "path": "Week9Redux/Day3ReduxToolkitAppStructure/Exercises/ExercisesXPGold",
+    "entry": "src/main.jsx",
+    "kind": "react",
+    "sources": [],
+    "title": "Exercises XP Gold · Day3ReduxToolkitAppStructure"
+  },
+  {
+    "id": 53,
+    "path": "Week9Redux/Day3ReduxToolkitAppStructure/Exercises/ExercisesXPNinja",
+    "entry": "src/main.jsx",
+    "kind": "react",
+    "sources": [],
+    "title": "Exercises XP Ninja · Day3ReduxToolkitAppStructure"
+  },
+  {
+    "id": 54,
+    "path": "Week9Redux/Day3ReduxToolkitAppStructure/DailyChallenge/PlannerApplication",
+    "entry": "src/main.jsx",
+    "kind": "react",
+    "sources": [],
+    "title": "Planner Application"
+  },
+  {
+    "id": 55,
+    "path": "Week9Redux/Day4ReduxToolkitAsync/Exercises/ExercisesXP",
+    "entry": "src/main.jsx",
+    "kind": "react",
+    "sources": [],
+    "title": "Exercises XP · Day4ReduxToolkitAsync"
+  },
+  {
+    "id": 56,
+    "path": "Week9Redux/Day4ReduxToolkitAsync/Exercises/ExercisesXPGold",
+    "entry": "src/main.jsx",
+    "kind": "react",
+    "sources": [],
+    "title": "Exercises XP Gold · Day4ReduxToolkitAsync"
+  },
+  {
+    "id": 57,
+    "path": "Week9Redux/Day4ReduxToolkitAsync/Exercises/ExercisesXPNinja",
+    "entry": "src/main.jsx",
+    "kind": "react",
+    "sources": [],
+    "title": "Exercises XP Ninja · Day4ReduxToolkitAsync"
+  },
+  {
+    "id": 58,
+    "path": "Week9Redux/Day4ReduxToolkitAsync/DailyChallenge/AgeTracker",
+    "entry": "src/main.jsx",
+    "kind": "react",
+    "sources": [],
+    "title": "Age Tracker"
+  },
+  {
+    "id": 59,
+    "path": "Week9Redux/Day5ReduxMiniProject/Exercises/ExercisesXP",
+    "entry": "src/main.jsx",
+    "kind": "react",
+    "sources": [],
+    "title": "Exercises XP · Day5ReduxMiniProject"
+  },
+  {
+    "id": 60,
+    "path": "Week9Redux/Day5ReduxMiniProject/Exercises/ExercisesXPGold",
+    "entry": "src/main.jsx",
+    "kind": "react",
+    "sources": [],
+    "title": "Exercises XP Gold · Day5ReduxMiniProject"
+  },
+  {
+    "id": 61,
+    "path": "Week9Redux/Day5ReduxMiniProject/Exercises/ExercisesXPNinja",
+    "entry": "src/main.jsx",
+    "kind": "react",
+    "sources": [],
+    "title": "Exercises XP Ninja · Day5ReduxMiniProject"
+  },
+  {
+    "id": 62,
+    "path": "Week9Redux/Day5ReduxMiniProject/DailyChallenge/ProductivityTracker",
+    "entry": "src/main.jsx",
+    "kind": "react",
+    "sources": [],
+    "title": "Productivity Tracker"
+  },
+  {
+    "id": 63,
+    "path": "Week9Redux/RemoteLearningRedux/Exercises/EcommerceProductFilter",
+    "entry": "src/main.jsx",
+    "kind": "react",
+    "sources": [],
+    "title": "E-commerce Product Filter"
+  },
+  {
+    "id": 64,
+    "path": "Week9Redux/RemoteLearningRedux/Exercises/MovieCollectionOrganizer",
+    "entry": "src/main.jsx",
+    "kind": "react",
+    "sources": [],
+    "title": "Movie Collection Organizer"
+  },
+  {
+    "id": 65,
+    "path": "Week9Redux/RemoteLearningRedux/Exercises/TodoListManager",
+    "entry": "src/main.jsx",
+    "kind": "react",
+    "sources": [],
+    "title": "Todo List Manager"
+  },
+  {
+    "id": 66,
+    "path": "Week10AdvancedTypeScriptAndAuthentication/Day1UsingTypeScriptWithReact/Exercises/ExercisesXP",
+    "entry": "src/main.tsx",
+    "kind": "react",
+    "sources": [],
+    "title": "Exercises XP · Day1UsingTypeScriptWithReact"
+  },
+  {
+    "id": 67,
+    "path": "Week10AdvancedTypeScriptAndAuthentication/Day1UsingTypeScriptWithReact/Exercises/ExercisesXPGold",
+    "entry": "src/main.tsx",
+    "kind": "react",
+    "sources": [],
+    "title": "Exercises XP Gold · Day1UsingTypeScriptWithReact"
+  },
+  {
+    "id": 68,
+    "path": "Week10AdvancedTypeScriptAndAuthentication/Day1UsingTypeScriptWithReact/Exercises/ExercisesXPNinja",
+    "entry": "src/main.tsx",
+    "kind": "react",
+    "sources": [],
+    "title": "Exercises XP Ninja · Day1UsingTypeScriptWithReact"
+  },
+  {
+    "id": 69,
+    "path": "Week10AdvancedTypeScriptAndAuthentication/Day1UsingTypeScriptWithReact/DailyChallenge/TypeScriptReactTodo",
+    "entry": "src/main.tsx",
+    "kind": "react",
+    "sources": [],
+    "title": "TypeScript and React Todo"
+  },
+  {
+    "id": 70,
+    "path": "Week10AdvancedTypeScriptAndAuthentication/Day1UsingTypeScriptWithReact/DailyChallenge/BookList",
+    "entry": "src/main.tsx",
+    "kind": "react",
+    "sources": [],
+    "title": "Book List"
+  },
+  {
+    "id": 71,
+    "path": "Week10AdvancedTypeScriptAndAuthentication/Day2MiniProject/DailyChallenge/GenericData",
+    "entry": "src/main.tsx",
+    "kind": "react",
+    "sources": [],
+    "title": "Generic Data"
+  },
+  {
+    "id": 72,
+    "path": "Week10AdvancedTypeScriptAndAuthentication/Day2MiniProject/Exercises/PersonalBook",
+    "entry": "src/main.tsx",
+    "kind": "react",
+    "sources": [],
+    "title": "Personal Book"
+  },
+  {
+    "id": 73,
+    "path": "Week10AdvancedTypeScriptAndAuthentication/Day2MiniProject/Exercises/RecipeBookApp",
+    "entry": "src/main.ts",
+    "kind": "react",
+    "sources": [],
+    "title": "Recipe Book App"
+  },
+  {
+    "id": 74,
+    "path": "Week10AdvancedTypeScriptAndAuthentication/Day4TypeScriptAuthenticationProject/Exercises/AdvancedFunctionalities",
+    "entry": "",
+    "kind": "typescript",
+    "sources": [
+      "src/store.ts",
+      "src/validation.ts",
+      "src/types.ts"
+    ],
+    "title": "Advanced Functionalities"
+  },
+  {
+    "id": 75,
+    "path": "Week10AdvancedTypeScriptAndAuthentication/Day4TypeScriptAuthenticationProject/Exercises/CollaborativeStorytellingApp",
+    "entry": "client/src/main.tsx",
+    "kind": "react",
+    "sources": [],
+    "title": "Collaborative Storytelling App"
+  },
+  {
+    "id": 76,
+    "path": "Week10AdvancedTypeScriptAndAuthentication/RemoteLearningAuthAndTypeScript/Exercises/AuthenticationProject",
+    "entry": "client/src/main.tsx",
+    "kind": "react",
+    "sources": [],
+    "title": "Authentication and TypeScript Project"
+  },
+  {
+    "id": 77,
+    "path": "Week12FinalProject/Day1CapstoneSubmission/CapstoneProject",
+    "entry": "client/src/main.jsx",
+    "kind": "react",
+    "sources": [],
+    "title": "Capstone Project · Day1CapstoneSubmission"
+  },
+  {
+    "id": 78,
+    "path": "Week14MoreTopicsAndInterviews/Day1AWSAndJWT/Exercises/JWTWithPERN",
+    "entry": "client/src/main.jsx",
+    "kind": "react",
+    "sources": [],
+    "title": "JWT with the PERN Stack"
+  },
+  {
+    "id": 79,
+    "path": "Week14MoreTopicsAndInterviews/Day2DeployWithRender/Exercises/DeployReactAndNode",
+    "entry": "client/src/main.jsx",
+    "kind": "react",
+    "sources": [],
+    "title": "Deploy React and Node with Render"
+  },
+  {
+    "id": 80,
+    "path": "Week14MoreTopicsAndInterviews/Day3FullStackDeployment/Exercises/DeployFullStackApp",
+    "entry": "client/src/main.jsx",
+    "kind": "react",
+    "sources": [],
+    "title": "Deploy a Full-stack App"
+  },
+  {
+    "id": 81,
+    "path": "Week14MoreTopicsAndInterviews/Day7MiniProjects/Exercises/MemeGenerator",
+    "entry": "src/main.jsx",
+    "kind": "react",
+    "sources": [],
+    "title": "Meme Generator"
+  },
+  {
+    "id": 82,
+    "path": "Week14MoreTopicsAndInterviews/Day7MiniProjects/Exercises/SearchBookApp",
+    "entry": "src/main.jsx",
+    "kind": "react",
+    "sources": [],
+    "title": "Search Book App"
+  },
+  {
+    "id": 83,
+    "path": "Week14MoreTopicsAndInterviews/Day7MiniProjects/Exercises/TicTacToe",
+    "entry": "src/main.jsx",
+    "kind": "react",
+    "sources": [],
+    "title": "Tic Tac Toe"
+  },
+  {
+    "id": 84,
+    "path": "Week14MoreTopicsAndInterviews/Day7MiniProjects/DailyChallenge/LoginAndRegister",
+    "entry": "client/src/main.jsx",
+    "kind": "react",
+    "sources": [],
+    "title": "Login and Register"
+  },
+  {
+    "id": 85,
+    "path": "Week14MoreTopicsAndInterviews/Day7MiniProjects/Exercises/GoogleMap",
+    "entry": "src/main.jsx",
+    "kind": "react",
+    "sources": [],
+    "title": "Google Map"
+  },
+  {
+    "id": 86,
+    "path": "Week14MoreTopicsAndInterviews/Day8InterviewAssignments/Exercises/BalinkBookstore",
+    "entry": "src/main.jsx",
+    "kind": "react",
+    "sources": [],
+    "title": "Readroom Bookstore"
+  },
+  {
+    "id": 87,
+    "path": "Week14MoreTopicsAndInterviews/Day8InterviewAssignments/Exercises/TikalAssignment",
+    "entry": "src/main.jsx",
+    "kind": "react",
+    "sources": [],
+    "title": "Star Wars Population"
+  }
+]

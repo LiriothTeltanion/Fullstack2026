@@ -10,7 +10,7 @@
     "format": "prettier --write \"Week*/**/*.{js,ts}\" \"eslint.config.js\" \"tools/verify_eslint_baseline.mjs\"",
     "format:check": "prettier --check \"Week*/**/*.{js,ts}\" \"eslint.config.js\" \"tools/verify_eslint_baseline.mjs\"",
     "test": "npm run test:js && npm run test:python",
-    "dev": "python tools/build_lessons.py --write && python -m http.server 8000",
+    "dev": "npm run demos:build && python -m http.server 8000 --bind 127.0.0.1",
     "lessons:build": "python tools/build_lessons.py --write",
     "lessons:check": "python tools/build_lessons.py",
     "build": "python tools/quality_gate.py --repo . --strict",
@@ -28,16 +28,17 @@
     "verify:structure:core": "python tools/validate_repository_structure.py --repo . && npm run verify:visuals && npm run verify:titles",
     "test:python": "python -m unittest discover -s tests/python -p \"test_*.py\" -v",
     "test:js": "node tools/run_node_tests.mjs .",
-    "typecheck:anchor": "tsc -p \"Week5MiniProjectAndTypeScript/Day2IntroductionToTypeScriptAndKeyConcepts/DailyChallenge/UnionTypeValidator/tsconfig.json\" --noEmit"
+    "typecheck:anchor": "tsc -p \"Week5MiniProjectAndTypeScript/Day2IntroductionToTypeScriptAndKeyConcepts/DailyChallenge/UnionTypeValidator/tsconfig.json\" --noEmit",
+    "demos:build": "python tools/build_lessons.py --write && python tools/verify_python_demos.py && python tools/fetch_python_runtime.py && node tools/build_labs.mjs && npm ci --prefix tools/fs-react --ignore-scripts --legacy-peer-deps --no-audit --no-fund && node tools/fs-react/build.cjs --repo . --out . && python tools/build_showcase.py --check && python tools/verify_demos.py --built"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
     "@types/node": "^26.6.11",
+    "@typescript/native": "npm:typescript@^7.0.2",
     "eslint": "^10.15.0",
     "eslint-config-prettier": "^10.1.9",
     "globals": "^17.14.0",
     "prettier": "^3.10.1",
-    "@typescript/native": "npm:typescript@^7.0.2",
     "typescript": "npm:@typescript/typescript6@^6.0.2",
     "typescript-eslint": "^8.74.0"
   },
@@ -46,5 +47,18 @@
   },
   "engines": {
     "node": "^22.13.0 || >=24"
+  },
+  "dependencies": {
+    "@electric-sql/pglite": "0.6.4",
+    "@noble/hashes": "2.5.1",
+    "bcryptjs": "3.0.3",
+    "buffer": "6.0.3",
+    "chalk": "4.1.2",
+    "date-fns": "4.4.0",
+    "date-holidays": "3.40.1",
+    "esbuild": "0.28.2",
+    "jose": "6.3.1",
+    "lodash": "4.18.1",
+    "sql.js": "1.17.0"
   }
 }

@@ -11,6 +11,8 @@ import tseslint from "typescript-eslint";
 const curriculumFiles = ["**/*.{js,ts}"];
 const browserExerciseFiles = [
   "assets/course/**/*.js",
+  "tools/fs-react/runtime/**/*.js",
+  "tools/lab/**/*.js",
   "Week3JavaScriptandDOM/**/*.js",
   "Week4AdvAsynchronousJavaScript/**/*.js",
   "Week5MiniProjectAndTypeScript/**/config.example.js",
@@ -25,6 +27,9 @@ export default defineConfig([
     name: "course/ignores",
     ignores: [
       "node_modules/",
+      "assets/course/lab/runtime/",
+      "python-demo/runtime/",
+      "react/",
       "**/dist/",
       "**/build/",
       "**/.turbo/",
