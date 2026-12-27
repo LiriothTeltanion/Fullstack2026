@@ -10,6 +10,7 @@ import tseslint from "typescript-eslint";
 
 const curriculumFiles = ["**/*.{js,ts}"];
 const browserExerciseFiles = [
+  "assets/course/**/*.js",
   "Week3JavaScriptandDOM/**/*.js",
   "Week4AdvAsynchronousJavaScript/**/*.js",
   "Week5MiniProjectAndTypeScript/**/config.example.js",

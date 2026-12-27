@@ -1,8 +1,8 @@
 Fullstack2026 canonical Git-index tree
 Regenerated: 2026-12-27
-Base HEAD: 672fc197f89cfbb08d918f45b99cfdaa3db7fa24
-Source-index SHA-256 (generated outputs excluded): d882aa818fbe799edae161489067b107b54b92de103f620d46cfa911c9f85f9a
-Indexed files: 3226
+Base HEAD: 43e4cf55c2fef0ce7fcf0affceb9c182a056baa3
+Source-index SHA-256 (generated outputs excluded): 0f90d006f45cf2ad12cc687ac09d8c26cd4befcfea63dcd89c9043a32b8a959b
+Indexed files: 3232
 
 .
 ├── .github
@@ -21,6 +21,10 @@ Indexed files: 3226
 │   ├── course-map.yml
 │   └── display-map.json
 ├── assets
+│   ├── course
+│   │   ├── examples.json
+│   │   ├── reader.css
+│   │   └── reader.js
 │   ├── readme
 │   │   ├── days
 │   │   │   └── week1-day1-python-foundations.svg
@@ -503,6 +507,7 @@ Indexed files: 3226
 │   │   ├── README.md
 │   │   ├── test_advanced_algorithm_cli.py
 │   │   ├── test_circle.py
+│   │   ├── test_course_library.py
 │   │   ├── test_display_titles.py
 │   │   ├── test_hangman.py
 │   │   ├── test_learning_intake.py
@@ -519,6 +524,7 @@ Indexed files: 3226
 │   │   └── test_week1_day4_coffee_shop_menu_manager.py
 │   └── README.md
 ├── tools
+│   ├── build_lessons.py
 │   ├── build_showcase.py
 │   ├── check_typescript_syntax.mjs
 │   ├── learning_intake.py
@@ -4153,6 +4159,7 @@ Indexed files: 3226
 ├── .prettierrc.json
 ├── 404.html
 ├── CHANGELOG.md
+├── code.html
 ├── CONTRIBUTING.md
 ├── eslint.config.js
 ├── index.html
