@@ -1,8 +1,8 @@
 # Static site: the exercise showcase (index.html) plus the browser exercises.
-# No build step; Netlify publishes the repository root as it is.
+# Build the searchable text index from the same tracked revision as the exercises.
 [build]
   publish = "."
-  command = ""
+  command = "python tools/build_lessons.py --write"
 
 [[headers]]
   for = "/*"

@@ -33,7 +33,7 @@ function el(tag, props = {}, ...children) {
   // Add Classic and select it by default
   select.appendChild(el("option", { value: "classic", text: "Classic", selected: "" }));
   function sync() {
-    document.getElementById("selectedGenre").textContent = select.value;
+    output.querySelector("#selectedGenre").textContent = select.value;
   }
   select.addEventListener("change", sync);
   sync();

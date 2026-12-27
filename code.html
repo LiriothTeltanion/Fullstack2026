@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="referrer" content="no-referrer">
+<title>Source library · Fullstack2026</title>
+<meta name="description" content="Search source files and exercise instructions from fourteen weeks of full-stack development. Run reviewed HTML exercises in your browser.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b1029'/%3E%3Ctext x='32' y='42' font-size='28' text-anchor='middle' fill='%2367e8f9' font-family='Segoe UI,Arial' font-weight='800'%3EKC%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/course/reader.css">
+<script defer src="assets/course/reader.js"></script>
+</head>
+<body>
+<a class="skip" href="#q">Skip to search</a>
+<div class="shell">
+<header>
+  <a class="back" href="index.html"><span aria-hidden="true">←</span> Exercise showcase</a>
+  <span class="credit">Kevin Cusnir <b aria-hidden="true">/</b> Fullstack2026</span>
+</header>
+<main>
+  <div class="headline"><div><h1>Source <span>library</span></h1><p>Search 14 weeks of code, instructions and notes.</p></div>
+    <button id="examples" type="button" aria-pressed="false"><span aria-hidden="true">▶</span> Browser exercises <strong id="labs"></strong></button>
+  </div>
+  <div class="filters" role="search">
+    <label class="search"><svg viewBox="0 0 24 24" width="23" height="23" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 7 7"/></svg>
+      <input id="q" type="search" placeholder="Search paths, prompts and code…" aria-label="Search paths, prompts and code" autocomplete="off">
+    </label>
+    <select id="week" aria-label="Week"><option value="">All weeks</option></select>
+    <select id="kind" aria-label="File type"><option value="">All file types</option></select>
+    <button id="reset" type="button">Reset</button>
+  </div>
+  <div class="summary"><p id="total" role="status">Loading the source index…</p>
+    <button type="button" id="scope" hidden></button></div>
+  <div id="failure" hidden><h2>Couldn’t load the source index</h2><p>Check the connection and try again. For a local checkout, run <code>npm run dev</code> first.</p><button id="retry">Try again</button></div>
+  <div id="nothing" hidden><h2>No matching files</h2><p>Try one word or reset the filters to search the entire course.</p><button id="clear">Clear filters</button></div>
+  <div class="workspace" id="workspace" hidden>
+    <aside aria-label="Matching files"><div class="list-head"><b>Files</b><span id="ordinal"></span></div><div id="results"></div></aside>
+    <article aria-labelledby="filename" id="reader" tabindex="-1">
+      <div class="file-head">
+        <div class="nav">
+          <button id="jump" type="button">↑ Files</button>
+          <button id="prev" type="button" aria-label="Previous file">← Previous</button>
+          <button id="next" type="button" aria-label="Next file">Next →</button>
+          <a id="github" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        </div>
+        <div id="directory"></div>
+        <h2 id="filename"></h2>
+        <div class="context">
+          <span id="meta"></span>
+          <button id="siblings" type="button">Same folder</button>
+          <button id="run" type="button" hidden>▶ Run</button>
+        </div>
+      </div>
+      <div id="preview" hidden>
+        <div class="activity"><span id="preview-title"></span><button id="stop" type="button">Close preview</button></div>
+        <div id="frame"></div>
+        <p id="explain">Isolated preview · Local scripts only · No network or shared storage</p>
+      </div>
+      <div id="source" tabindex="0" aria-label="Source file with line numbers" role="region"></div>
+    </article>
+  </div>
+</main>
+<footer>Fullstack2026 &nbsp; / &nbsp; Search runs in this browser. Server-based projects include setup instructions in their repositories.</footer>
+</div>
+</body>
+</html>
