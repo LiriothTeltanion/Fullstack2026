@@ -51,6 +51,17 @@
 
 Recorded on the live site on 27 December 2026.
 
+### Try two exercises on your phone
+
+Start in the library or tap a screenshot to open the corresponding page.
+
+| [1 · Find a demo](https://kevincusnir.netlify.app/code.html?demos=1) | [2 · Run Fibonacci](https://kevincusnir.netlify.app/python-demo/index.html?exercise=Week1Python%2FRemoteLearningPython%2FExercises%2FFibonacci) | [3 · Check an order total](https://kevincusnir.netlify.app/lab.html?folder=Week6DatabasesAndNodejs%2FDay3DatabaseConcepts2%2FDailyChallenge%2FItemsAndOrders) |
+|---|---|---|
+| Choose **All demos**, search for `Fibonacci` and tap **Open**. | Enter `7` and tap **Run Python** once. The seventh number is `8`. | Tap **Run SQL**. Compare the first two totals, `119.90` and `62.00`. |
+| [<img src="assets/readme/screens/mobile-source-library.jpg" width="248" alt="Source library on a phone with All demos selected and 277 results">](https://kevincusnir.netlify.app/code.html?demos=1) | [<img src="assets/readme/screens/mobile-fibonacci.jpg" width="248" alt="Python output for input 7 showing the sequence 0, 1, 1, 2, 3, 5, 8">](https://kevincusnir.netlify.app/python-demo/index.html?exercise=Week1Python%2FRemoteLearningPython%2FExercises%2FFibonacci) | [<img src="assets/readme/screens/mobile-order-totals.jpg" width="248" alt="PostgreSQL results showing order 1 at 119.90 and order 3 at 62.00">](https://kevincusnir.netlify.app/lab.html?folder=Week6DatabasesAndNodejs%2FDay3DatabaseConcepts2%2FDailyChallenge%2FItemsAndOrders) |
+
+The first Python run downloads about 14 MB. To try a different result, change the input to `8` and predict the next number before running again.
+
 ---
 
 ## 🧭 Explore the repository
