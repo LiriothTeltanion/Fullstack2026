@@ -10,7 +10,7 @@
 - `rename_plan.csv` — unapproved later-wave proposals only.
 - `catalog_manifest.json` — generation date, base HEAD, and stable source-index fingerprint.
 
-Generation basis: HEAD `678356cbb5807615b466c58f76facb302f60744a` plus the staged source index fingerprint `sha256:321d8dc183e85c55999788860fd4cc15a6e3e11adca7a91484f58a476c12448b`.
+Generation basis: HEAD `667ad879f8456fb59b8eb9303071c3479ebdc5ee` plus the staged source index fingerprint `sha256:c30ba81acd6ae321e913dc6e82d2d801c69365b2e90b358a3d4d460654806519`.
 
 Regenerate with `python tools/refresh_structure_catalogs.py --repo . --write`; verify drift with `python tools/refresh_structure_catalogs.py --repo . --check`.
 
