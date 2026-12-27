@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/readme/hero/root-banner.svg" width="100%" alt="Fullstack2026 fourteen-week course map: Weeks 1–6 hold my Python, JavaScript, TypeScript, SQL and Node.js work; Weeks 7–14 hold the React, Redux, TypeScript and web projects.">
+<img src="./assets/readme/hero/root-banner.svg" width="100%" alt="Fullstack2026 course map: fourteen of fourteen weeks lit and marked, from Python, OOP and JavaScript to React, Redux, authentication, the capstone and deployment. Each week has its exercises or project in this repository.">
 
 <br>
 
