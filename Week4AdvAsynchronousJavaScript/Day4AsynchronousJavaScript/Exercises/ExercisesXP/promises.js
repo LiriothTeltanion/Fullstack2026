@@ -26,6 +26,8 @@ const delayedSuccess = new Promise(resolve => {
 // --------------------
 const pResolved = Promise.resolve(3); // resolves with value 3
 const pRejected = Promise.reject("Boo!"); // rejects with "Boo!"
+// Handle the rejection immediately. The demo button can still inspect the original promise.
+pRejected.catch(() => {});
 
 // --------------------
 // Demo helpers for the page
