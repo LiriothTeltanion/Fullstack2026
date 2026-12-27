@@ -17,7 +17,7 @@ function profileInput(body, partial = false) {
     }
     input[field] = field === "password" ? value : value.trim();
   }
-  if (input.email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(input.email)) {
+  if (input.email && !/^[^\s@]+@[^\s@.]+(?:\.[^\s@.]+)+$/.test(input.email)) {
     return { error: "Please enter a valid email address" };
   }
   // bcrypt only hashes the first 72 bytes. Reject longer input explicitly.
