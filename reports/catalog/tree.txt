@@ -1,8 +1,8 @@
 Fullstack2026 canonical Git-index tree
 Regenerated: 2026-12-27
-Base HEAD: 364ee053a0d4240ce003e852954f32503717dd8d
-Source-index SHA-256 (generated outputs excluded): ac0c43600e5cfe399098a08e4f0621119c415bb5df24d205466dd545750ad95c
-Indexed files: 3224
+Base HEAD: 672fc197f89cfbb08d918f45b99cfdaa3db7fa24
+Source-index SHA-256 (generated outputs excluded): d882aa818fbe799edae161489067b107b54b92de103f620d46cfa911c9f85f9a
+Indexed files: 3226
 
 .
 ├── .github
@@ -445,6 +445,8 @@ Indexed files: 3224
 │   │   │   ├── drum-pads.jpg
 │   │   │   ├── herolo-weather.jpg
 │   │   │   ├── rocket-grid.jpg
+│   │   │   ├── showcase-demo-still.jpg
+│   │   │   ├── showcase-demo.gif
 │   │   │   └── story-sign-in.jpg
 │   │   ├── cosmic-banner.svg
 │   │   ├── folder-pulse.svg

@@ -40,6 +40,17 @@
 | **Checks** | More than 100 test files, linting, type checks and a repository audit in GitHub Actions. |
 | **Limits** | This is coursework, not one product. The demos run on a free host and can take a minute to wake up. |
 
+## See it in action
+
+<a href="https://kevincusnir.netlify.app">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/readme/screens/showcase-demo-still.jpg">
+    <img src="assets/readme/screens/showcase-demo.gif" width="100%" alt="Ten-second tour of the exercise showcase: searching for Hangman, filtering by React and by live demos, then scrolling through the results">
+  </picture>
+</a>
+
+Recorded on the live site on 27 December 2026.
+
 ---
 
 ## 🧭 Explore the repository
