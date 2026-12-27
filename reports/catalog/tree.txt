@@ -1,8 +1,8 @@
 Fullstack2026 canonical Git-index tree
 Regenerated: 2026-12-27
-Base HEAD: 6df6abf7ef796fb40f9f0eb7c0d188a4ada76c4e
-Source-index SHA-256 (generated outputs excluded): 2a8d4d611da20235cdbf4fe378680e41e3e923929be7411b0acff0c73045802e
-Indexed files: 3353
+Base HEAD: d2ea83d9e64a410a38b0c85c42d26308975bbd55
+Source-index SHA-256 (generated outputs excluded): 0076b5b45986a14b6638f2503d21ef04f86535e6c42081170eb6673596e1cb88
+Indexed files: 3357
 
 .
 ├── .github
@@ -471,6 +471,9 @@ Indexed files: 3353
 │   │   ├── screens
 │   │   │   ├── drum-pads.jpg
 │   │   │   ├── herolo-weather.jpg
+│   │   │   ├── mobile-fibonacci.jpg
+│   │   │   ├── mobile-order-totals.jpg
+│   │   │   ├── mobile-source-library.jpg
 │   │   │   ├── orders-lab.jpg
 │   │   │   ├── python-lab.jpg
 │   │   │   ├── rocket-grid.jpg
@@ -594,6 +597,7 @@ Indexed files: 3353
 │   │   ├── herolo_open_meteo.test.mjs
 │   │   ├── math_helpers.test.mjs
 │   │   ├── optional_facebook.test.mjs
+│   │   ├── python_lab.test.mjs
 │   │   ├── README.md
 │   │   ├── repository_health.test.mjs
 │   │   ├── story_comment_responses.test.mjs

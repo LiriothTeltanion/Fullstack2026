@@ -113,8 +113,8 @@ async function initialize(){
       const day=path.split('/')[1].match(/^Day\d+/)?.[0]||'Remote';
       $('exercises').append(new Option('W'+card.week+' · '+day+' · '+card.title,path));
     }
-    await select(Object.hasOwn(manifest,wanted)?wanted:Object.keys(manifest)[0],params.get('program'));
-    if(wanted&&!Object.hasOwn(manifest,wanted))status('error','Select a program','That exercise is missing. The first example is selected.');
+    // select enables Run before it fetches the optional source preview.
+    // Wire every control first so even the earliest tap reaches the worker.
     $('exercises').onchange=()=>select($('exercises').value);
     $('program').onchange=()=>chooseProgram(true);
     $('files').onchange=showSource;
@@ -123,6 +123,10 @@ async function initialize(){
     $('run').onclick=run;
     $('answers').addEventListener('keydown',e=>{if((e.ctrlKey||e.metaKey)&&e.key==='Enter')run()});
     window.addEventListener('pagehide',stop);
+    const valid=Object.hasOwn(manifest,wanted);
+    const loading=select(valid?wanted:Object.keys(manifest)[0],params.get('program'));
+    if(wanted&&!valid)status('error','Select a program','That exercise is missing. The first example is selected.');
+    await loading;
   }catch{
     $('notice').textContent='Open the course through its website or local app. A file opened directly from disk cannot load Python workers.';
     status('error','Unavailable','Course files could not load.');
