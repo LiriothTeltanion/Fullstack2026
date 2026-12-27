@@ -4,15 +4,20 @@
 
 <br>
 
-[![Repository](https://img.shields.io/badge/GitHub-Fullstack2026-181717?style=for-the-badge&logo=github)](https://github.com/LiriothTeltanion/Fullstack2026)
-[![Quality workflow](https://github.com/LiriothTeltanion/Fullstack2026/actions/workflows/quality.yml/badge.svg)](https://github.com/LiriothTeltanion/Fullstack2026/actions/workflows/quality.yml)
-[![Last commit](https://img.shields.io/github/last-commit/LiriothTeltanion/Fullstack2026?style=for-the-badge&logo=git)](https://github.com/LiriothTeltanion/Fullstack2026/commits/main)
-[![Repo size](https://img.shields.io/github/repo-size/LiriothTeltanion/Fullstack2026?style=for-the-badge&logo=github)](https://github.com/LiriothTeltanion/Fullstack2026)
-[![License](https://img.shields.io/badge/License-MIT-22c55e?style=for-the-badge)](LICENSE)
-[![Course map](https://img.shields.io/badge/Course%20map-14%20weeks-8b5cf6?style=for-the-badge)](.learning/course-map.yml)
-[![Tests](https://img.shields.io/badge/Tests-Python%20%26%20Node-06b6d4?style=for-the-badge)](tests/)
-[![Security](https://img.shields.io/badge/Security-policy-f59e0b?style=for-the-badge)](SECURITY.md)
-[![Live showcase](https://img.shields.io/badge/Live-exercise%20showcase-06b6d4?style=for-the-badge&logo=netlify)](https://kevincusnir.netlify.app)
+[![CI](https://img.shields.io/github/actions/workflow/status/LiriothTeltanion/Fullstack2026/quality.yml?branch=main&label=CI&logo=githubactions&logoColor=white)](https://github.com/LiriothTeltanion/Fullstack2026/actions/workflows/quality.yml)
+[![Live](https://img.shields.io/badge/live-exercise%20showcase-0e7490?logo=googlechrome&logoColor=white)](https://kevincusnir.netlify.app)
+[![Latest release](https://img.shields.io/github/v/release/LiriothTeltanion/Fullstack2026?label=release&logo=github&color=2563eb)](https://github.com/LiriothTeltanion/Fullstack2026/releases/latest)
+[![License: MIT](https://img.shields.io/badge/license-MIT-475569?logo=opensourceinitiative&logoColor=white)](LICENSE)
+[![Repository size](https://img.shields.io/github/repo-size/LiriothTeltanion/Fullstack2026?label=repo%20size&logo=github&color=7c3aed)](https://github.com/LiriothTeltanion/Fullstack2026)
+[![Last commit](https://img.shields.io/github/last-commit/LiriothTeltanion/Fullstack2026?logo=git&logoColor=white&color=ea580c)](https://github.com/LiriothTeltanion/Fullstack2026/commits/main)
+
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
+![Redux](https://img.shields.io/badge/Redux-764ABC?logo=redux&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-5FA04E?logo=nodedotjs&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
 
 ### My full-stack bootcamp: exercises, mini-projects and the tooling that keeps them tidy
 
@@ -21,6 +26,19 @@
 <sub>Repository presentation version <strong>1.2.0</strong></sub>
 
 </div>
+
+---
+
+## At a glance
+
+| | |
+|---|---|
+| **What it is** | My code from the Developers Institute full-stack course: fourteen weeks, from Python to React and Redux. |
+| **Try it** | [Exercise showcase](https://kevincusnir.netlify.app) · [Weather app](https://fullstack2026-herolo.onrender.com/) · [Storytelling app](https://fullstack2026-storytelling.onrender.com/) |
+| **My part** | The exercise solutions, mini-projects and their tests. |
+| **Built with** | Python, JavaScript, TypeScript, React, Redux Toolkit, Node.js, Express and PostgreSQL. |
+| **Checks** | More than 100 test files, linting, type checks and a repository audit in GitHub Actions. |
+| **Limits** | This is coursework, not one product. The demos run on a free host and can take a minute to wake up. |
 
 ---
 
@@ -282,6 +300,14 @@ npm run typecheck:anchor
 npm run quality
 npm test
 ```
+
+---
+
+## What I learned
+
+- Game rules are easier to test when they live outside the input loop. Hangman and Tic-Tac-Toe both separate them.
+- A test for network code should not need the network. The page timer test replaces the HTTP session with a fake one.
+- A lint baseline lets early exercises stay as I wrote them, while any new finding fails the check.
 
 ---
 

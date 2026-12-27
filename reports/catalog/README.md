@@ -1,6 +1,6 @@
 # Structure Reports
 
-## Current catalog (2026-12-22)
+## Current catalog (2026-12-27)
 
 - [Canonical exercise catalog](exercise_catalog.md) — 278 exercise folders indexed from Git; a map of the code, not a test result.
 - `exercise_catalog_metadata.csv` — versioned structural labels and review-entry hints; semantic titles/goals/technologies are derived conservatively and do not prove runtime or assignment correctness.
@@ -10,7 +10,7 @@
 - `rename_plan.csv` — unapproved later-wave proposals only.
 - `catalog_manifest.json` — generation date, base HEAD, and stable source-index fingerprint.
 
-Generation basis: HEAD `f022a86e137ff38c4fe4ec0c4007d114cc656574` plus the staged source index fingerprint `sha256:d1fc641c1e2967cd10d947160c545e8f476a6ecbe4ed7ca12f0aaa6578cf3f09`.
+Generation basis: HEAD `bb8f394645343cfe08e410fa1b5ec5a2b36bb024` plus the staged source index fingerprint `sha256:49728beef1cb0efe8acdc0618e3cade5540f5a333bd0490ec5cefbc4a4088830`.
 
 Regenerate with `python tools/refresh_structure_catalogs.py --repo . --write`; verify drift with `python tools/refresh_structure_catalogs.py --repo . --check`.
 
