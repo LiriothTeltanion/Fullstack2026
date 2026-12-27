@@ -4,9 +4,20 @@
 
 <br>
 
-[![CI](https://github.com/LiriothTeltanion/Fullstack2026/actions/workflows/quality.yml/badge.svg?branch=main)](https://github.com/LiriothTeltanion/Fullstack2026/actions/workflows/quality.yml)
-[![Live](https://img.shields.io/badge/live-open-0e7490)](https://kevincusnir.netlify.app)
-[![License: MIT](https://img.shields.io/badge/license-MIT-475569)](LICENSE)
+[![CI](https://img.shields.io/github/actions/workflow/status/LiriothTeltanion/Fullstack2026/quality.yml?branch=main&label=CI&logo=githubactions&logoColor=white)](https://github.com/LiriothTeltanion/Fullstack2026/actions/workflows/quality.yml)
+[![Live](https://img.shields.io/badge/live-exercise%20showcase-0e7490?logo=googlechrome&logoColor=white)](https://kevincusnir.netlify.app)
+[![Latest release](https://img.shields.io/github/v/release/LiriothTeltanion/Fullstack2026?label=release&logo=github&color=2563eb)](https://github.com/LiriothTeltanion/Fullstack2026/releases/latest)
+[![License: MIT](https://img.shields.io/badge/license-MIT-475569?logo=opensourceinitiative&logoColor=white)](LICENSE)
+[![Repository size](https://img.shields.io/github/repo-size/LiriothTeltanion/Fullstack2026?label=repo%20size&logo=github&color=7c3aed)](https://github.com/LiriothTeltanion/Fullstack2026)
+[![Last commit](https://img.shields.io/github/last-commit/LiriothTeltanion/Fullstack2026?logo=git&logoColor=white&color=ea580c)](https://github.com/LiriothTeltanion/Fullstack2026/commits/main)
+
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
+![Redux](https://img.shields.io/badge/Redux-764ABC?logo=redux&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-5FA04E?logo=nodedotjs&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
 
 ### My full-stack bootcamp: exercises, mini-projects and the tooling that keeps them tidy
 
