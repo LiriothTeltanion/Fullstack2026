@@ -146,7 +146,7 @@ export function createDashboard(databasePath) {
     const email = text(body?.email ?? "", 200);
     const phone = text(body?.phone ?? "", 80);
     const address = text(body?.address ?? "", 300);
-    if (!name || (email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email))) return null;
+    if (!name || (email && !/^[^\s@]+@[^\s@.]+(?:\.[^\s@.]+)+$/.test(email))) return null;
     return [name, email, phone, address];
   }
   app.get("/api/companies", (req, res) =>

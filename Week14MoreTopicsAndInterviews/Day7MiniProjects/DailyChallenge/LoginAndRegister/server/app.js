@@ -6,7 +6,7 @@ import { fileURLToPath } from "node:url";
 
 function credentials(body) {
   const { email, password } = body ?? {};
-  if (typeof email !== "string" || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.trim())) {
+  if (typeof email !== "string" || !/^[^\s@]+@[^\s@.]+(?:\.[^\s@.]+)+$/.test(email.trim())) {
     return { error: "Please enter a valid email." };
   }
   if (email.trim().length > 255) return { error: "Email is too long." };

@@ -1,4 +1,5 @@
 import express from "express";
+import rateLimit from "express-rate-limit";
 import { randomUUID } from "node:crypto";
 import { fileURLToPath } from "node:url";
 import { questions } from "./quiz-questions.js";
@@ -20,6 +21,10 @@ export function createQuizApp({ now = Date.now, ttlMs = 30 * 60_000, maxSessions
   const app = express();
   const sessions = new Map();
   app.disable("x-powered-by");
+  // Generous for one player, but it stops a script from flooding the server.
+  app.use(
+    rateLimit({ windowMs: 60_000, limit: 300, standardHeaders: "draft-7", legacyHeaders: false })
+  );
   app.use((_request, response, next) => {
     response.set(
       "Content-Security-Policy",

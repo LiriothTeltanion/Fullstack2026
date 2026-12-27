@@ -73,7 +73,7 @@ export async function register(req, res) {
     !/^[a-zA-Z0-9_.-]{3,32}$/.test(username.trim()) ||
     !isText(email) ||
     email.trim().length > 254 ||
-    !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.trim()) ||
+    !/^[^\s@]+@[^\s@.]+(?:\.[^\s@.]+)+$/.test(email.trim()) ||
     !isText(password) ||
     password.length < 8 ||
     Buffer.byteLength(password, "utf8") > 72
