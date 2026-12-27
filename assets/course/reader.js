@@ -206,24 +206,34 @@
       const hash = Array.from(new Uint8Array(digest), n => n.toString(16).padStart(2, '0')).join('');
       if (ticket !== generation) return;
       if (hash !== approved) throw new Error('Changed example');
-      let html = sources[0];
-      const folder = path.slice(0,path.lastIndexOf('/')+1);
-      refs.forEach((ref, index) => {
-        if (!ref.startsWith(folder)) throw new Error('Unexpected asset');
-        const relative = ref.slice(folder.length);
-        const css = ref.endsWith('.css');
-        const tag = css ? /<link\b[^>]*>/gi : /<script\b[^>]*>\s*<\/script>/gi;
-        const source = sources[index + 1];
-        html = html.replace(tag, original => original.includes('="' + relative + '"')
-          ? (css ? '<style>' + source + '</style>' : '<script>' + source + '</script>') : original);
-      });
-      const csp = '<meta http-equiv="Content-Security-Policy" content="default-src \'none\'; script-src \'unsafe-inline\'; style-src \'unsafe-inline\'; base-uri \'none\'; form-action \'none\'">';
-      if (!/<head>/i.test(html)) throw new Error('Missing head');
+      // Parse an inert document. Every dependency must match a reviewed local
+      // file, and the isolated frame receives no external references.
+      const doc = new DOMParser().parseFromString(sources[0], 'text/html');
+      const folder = path.slice(0, path.lastIndexOf('/') + 1);
+      if (doc.querySelector('base,iframe,object,embed,script:not([src]),meta[http-equiv]')) {
+        throw new Error('Unexpected document structure');
+      }
+      const pending = new Set(refs);
+      for (const tag of doc.querySelectorAll('script[src],link[href]')) {
+        const css = tag.localName === 'link';
+        const ref = folder + tag.getAttribute(css ? 'href' : 'src');
+        if (!pending.delete(ref) || !ref.endsWith(css ? '.css' : '.js')) {
+          throw new Error('Unexpected dependency');
+        }
+        const inline = doc.createElement(css ? 'style' : 'script');
+        inline.textContent = sources[refs.indexOf(ref) + 1];
+        tag.replaceWith(inline);
+      }
+      if (pending.size) throw new Error('Missing dependency');
+      const csp = doc.createElement('meta');
+      csp.httpEquiv = 'Content-Security-Policy';
+      csp.content = "default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'";
+      doc.head.prepend(csp);
       const frame = document.createElement('iframe');
       frame.title = title;
       frame.setAttribute('sandbox','allow-scripts');
       frame.referrerPolicy = 'no-referrer';
-      frame.srcdoc = html.replace(/<head>/i,'<head>' + csp);
+      frame.srcdoc = '<!doctype html>' + doc.documentElement.outerHTML;
       el('preview-title').textContent = title;
       el('frame').replaceChildren(frame);
     } catch {
