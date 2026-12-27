@@ -3,8 +3,8 @@
 
 Reads every exercise README (the ones with a "How to run" section) plus
 .learning/display-map.json and writes a static, self-contained index.html at
-the repository root. Browser exercises get an "Open demo" link; everything
-else links to its code and README on GitHub.
+the repository root. An exact folder registry links every completed exercise
+to its runnable lab. Original pages and source links remain available.
 
 Usage:
     python tools/build_showcase.py --repo . --write   # regenerate index.html
@@ -109,6 +109,39 @@ def is_bundled_app(index: Path) -> bool:
     return bool(re.search(r"src=\"/?src/main\.(jsx|tsx|ts|js)\"", text))
 
 
+
+def demo_routes(repo: Path) -> dict[str, dict]:
+    """Join the four builders on the canonical coursework folder, without fuzzy matches."""
+    routes: dict[str, dict] = {}
+    for family, source in [
+        ("python", "python-demo/manifest.json"),
+        ("web", "assets/course/vanilla/manifest.json"),
+        ("client", "tools/fs-react/manifest.json"),
+        ("lab", "assets/course/lab/manifest.json"),
+    ]:
+        records = json.loads((repo / source).read_text(encoding="utf-8"))
+        if family == "web":
+            records = records["items"]
+        for folder, meta in records.items():
+            if folder in routes or not folder.startswith("Week") or ".." in folder.split("/"):
+                raise ValueError(f"Invalid or duplicate exercise: {folder}")
+            encoded = quote(folder, safe="")
+            if family == "client":
+                href = meta["demo"]
+                if not re.fullmatch(r"react/lab-[0-9]+/index\.html", href):
+                    raise ValueError(f"Unexpected client page: {href}")
+                label = "TypeScript" if meta["kind"] == "typescript" else "React"
+                if meta["mode"] != "local":
+                    label += " · local data"
+            elif family == "python":
+                href, label = "python-demo/index.html?exercise=" + encoded, "Python"
+            elif family == "web":
+                href, label = "vanilla.html?folder=" + encoded, "Web"
+            else:
+                href, label = "lab.html?folder=" + encoded, meta["mode"]
+            routes[folder] = {"href": href, "label": label}
+    return routes
+
 def collect(repo: Path) -> dict:
     files = tracked_files(repo)
     display = json.loads((repo / ".learning/display-map.json").read_text(encoding="utf-8"))
@@ -119,6 +152,7 @@ def collect(repo: Path) -> dict:
         weeks.append({"number": number, "path": week["path"], "title": week["display_title"], "days": days})
     by_day = {day["path"]: day for week in weeks for day in week["days"]}
     total = demos = todo = 0
+    routes = demo_routes(repo)
     for readme in sorted(f for f in files if f.startswith("Week") and f.endswith("/README.md")):
         text = (repo / readme).read_text(encoding="utf-8")
         is_todo = "**Status:** to do" in text
@@ -159,13 +193,17 @@ def collect(repo: Path) -> dict:
                 {
                     "intro": first_paragraph(text),
                     "tags": technologies(repo, folder, files, has_demo),
-                    "demo": has_demo,
+                    "demo": True,
+                    "original": has_demo,
+                    "lab": routes.pop(folder),
                     "needs_key": any(f.startswith(folder + "/") and f.endswith("config.example.js") for f in files),
                 }
             )
             total += 1
-            demos += has_demo
+            demos += 1
         by_day[day_path]["items"].append(item)
+    if routes:
+        raise ValueError(f"Unmatched demo registrations: {sorted(routes)}")
     for day in by_day.values():
         day["items"].sort(key=lambda entry: (entry["todo"],) + sort_key(entry))
     for week in weeks:
@@ -185,7 +223,10 @@ def render_card(item: dict) -> str:
         filters += " demo"
     links = []
     if item["demo"]:
-        links.append(f'<a class="btn btn-primary" href="{html.escape(item["path"])}/index.html">▶ Open demo</a>')
+        lab = item["lab"]
+        links.append(f'<a class="btn btn-primary" href="{html.escape(lab["href"])}">▶ Open demo</a>')
+        if item["original"]:
+            links.append(f'<a class="btn original" href="{html.escape(item["path"])}/index.html">Original page</a>')
     if item["todo"]:
         links.append(f'<a class="btn" href="{REPO_URL}/tree/main/{html.escape(item["path"])}">Folder</a>')
         level = "required" if item["required"] else "optional"
@@ -194,10 +235,10 @@ def render_card(item: dict) -> str:
     else:
         links.append(f'<a class="btn" href="{REPO_URL}/tree/main/{html.escape(item["path"])}">Code</a>')
         links.append(f'<a class="btn" href="{REPO_URL}/blob/main/{html.escape(item["path"])}/README.md">README</a>')
-        note = '<p class="note">Needs your own API key in config.js</p>' if item["needs_key"] else ""
+        note = '<p class="note">The original page needs your API key. The demo includes local sample data.</p>' if item["needs_key"] else ""
         body = f'<p class="intro">{html.escape(item["intro"])}</p>{note}<ul class="tags" aria-label="Technologies">{tags}</ul>'
     folder = quote(item["path"], safe="/")
-    links.insert(0, f'<a class="btn local-link" href="code.html?folder={folder}">Browse files</a>')
+    links.insert(1, f'<a class="btn local-link" href="code.html?folder={folder}">Browse files</a>')
     css = "card todo-card" if item["todo"] else "card"
     return (
         f'<article class="{css}" data-search="{html.escape(search)}" data-filters="{html.escape(filters)}">'
@@ -255,7 +296,7 @@ TEMPLATE = """<!doctype html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Fullstack2026 · Exercise Showcase</title>
-<meta name="description" content="Every exercise, daily challenge and mini project from my Developers Institute full-stack bootcamp, with live demos for the browser projects.">
+<meta name="description" content="Every exercise, daily challenge and mini project from my Developers Institute full-stack bootcamp, with a working browser demo for each exercise.">
 <meta name="color-scheme" content="dark">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b1029'/%3E%3Ctext x='32' y='42' font-size='28' text-anchor='middle' fill='%2367e8f9' font-family='Segoe UI,Arial' font-weight='800'%3EKC%3C/text%3E%3C/svg%3E">
 <style>
@@ -331,7 +372,11 @@ main { padding: 8px 0 40px; }
 .actions { display: flex; flex-wrap: wrap; gap: 8px; }
 .btn { display: inline-block; padding: 7px 12px; border-radius: 10px; border: 1px solid var(--line); color: var(--text); text-decoration: none; font-size: .88rem; }
 .btn:hover { border-color: var(--cyan-2); }
-.btn-primary { background: linear-gradient(90deg, var(--cyan-2), #4f46e5); border-color: transparent; color: #fff; font-weight: 650; }
+.btn { min-height: 44px; display:inline-flex; align-items:center; }
+.btn-primary { background: linear-gradient(110deg,#75e8ff,#91f5d6); border-color: transparent; color: #08182b; font-weight: 700; }
+.btn-primary:hover { background: #c0fcff; }
+.card { backdrop-filter:blur(14px); }
+@media (prefers-reduced-transparency: reduce) { .card { backdrop-filter:none; background:#121c38; } }
 .todo-card { background: linear-gradient(180deg, rgba(19,27,61,.55), rgba(14,20,48,.55)); border-style: dashed; }
 .todo-card h4 { color: #cfd5f5; }
 .status { margin: 0; font-size: .82rem; font-weight: 600; }
@@ -360,14 +405,14 @@ footer { border-top: 1px solid var(--line); padding: 24px 0 40px; color: var(--m
 <div class="wrap hero">
   <img src="assets/readme/hero/root-banner.svg" alt="Fullstack2026 course map: fourteen of fourteen weeks lit and marked, from Python, OOP and JavaScript to React, Redux, authentication, the capstone and deployment. Each week has its exercises or project in this repository." width="1200" height="420">
   <h1><span>Fullstack2026</span> · Exercise Showcase</h1>
-  <p>Every exercise, daily challenge and mini project from my Developers Institute full-stack bootcamp, all fourteen weeks, day by day. Browser projects open as live demos; Python, Node.js and SQL work links to the code and its README. Dashed cards are the ones I still have to do.</p>
+  <p>Every exercise, daily challenge and mini project from my Developers Institute full-stack bootcamp, all fourteen weeks, day by day. Each card opens a working demo. Try Python, edit a PostgreSQL query or explore a React project. Server exercises use local services and sample data where indicated. Dashed cards are the ones I still have to do.</p>
   <nav class="library" aria-label="Explore the source library">
     <a href="code.html">Search code &amp; instructions <span aria-hidden="true">↗</span></a>
-    <a href="code.html?examples=1">Run browser exercises <span aria-hidden="true">▶</span></a>
+    <a href="code.html?demos=1">Browse runnable exercises <span aria-hidden="true">▶</span></a>
   </nav>
   <ul class="stats">
     <li><strong>{{TOTAL}}</strong> exercises</li>
-    <li><strong>{{DEMOS}}</strong> live demos</li>
+    <li><strong>{{DEMOS}}</strong> interactive demos</li>
     <li><strong>{{WEEKS}}</strong> weeks</li>
     <li><strong>{{TODO}}</strong> still to do</li>
   </ul>
@@ -456,14 +501,18 @@ def main() -> int:
     mode.add_argument("--check", action="store_true")
     args = parser.parse_args()
     repo = Path(args.repo).resolve()
-    page = render(collect(repo))
+    data = collect(repo)
+    page = render(data)
+    demo_index = repo / "assets/course/demos.json"
+    payload = (json.dumps(demo_routes(repo), ensure_ascii=False, indent=2) + "\n").encode("utf-8")
     target = repo / OUTPUT
     if args.write:
         target.write_bytes(page.encode("utf-8"))
+        demo_index.write_bytes(payload)
         print(f"[WRITE] {OUTPUT}")
         return 0
     current = target.read_bytes().decode("utf-8") if target.exists() else ""
-    if current != page:
+    if current != page or not demo_index.exists() or demo_index.read_text("utf-8") != payload.decode("utf-8"):
         print(f"[FAIL] {OUTPUT} is stale. Regenerate with: python tools/build_showcase.py --repo . --write")
         return 1
     print(f"[PASS] {OUTPUT} is current")

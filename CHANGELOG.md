@@ -6,6 +6,12 @@ does not reinterpret early work as production-ready code.
 
 ## [Unreleased]
 
+### Added
+
+- Added a runnable entry point for each of the 277 exercise folders, including 65 Python labs, 75 web labs, 88 React and TypeScript clients, and 49 database, Node and capstone activities.
+- Connected the source reader to the matching demo, including nested files. Preserved original pages and the ten inline previews.
+- Added a build-time coverage check and a test for missing, duplicate or mismatched demo links.
+
 ### Removed
 
 - Stopped publishing local planning notes, review records, generated audit

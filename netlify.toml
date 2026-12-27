@@ -2,7 +2,7 @@
 # Build the searchable text index from the same tracked revision as the exercises.
 [build]
   publish = "."
-  command = "python tools/build_lessons.py --write"
+  command = "npm run demos:build"
 
 [[headers]]
   for = "/*"

@@ -139,3 +139,12 @@ footer { font-size: .88rem; padding: 26px 0; }
   h1 span { color: CanvasText; }
   .file[aria-current=true] { outline: 2px solid Highlight; }
 }
+
+.lab-tabs { display:flex; flex-wrap:wrap; gap:8px; }
+.demo-row { display:grid; grid-template-columns:minmax(0,1fr) auto; align-items:center; gap:6px; }
+.demo-row .file { min-width:0; }
+.quick-demo { display:flex; align-items:center; min-height:44px; border-radius:10px; padding:8px; font-size:.82rem; font-weight:700; color:#91f6ef; background:#144357; }
+#demos, #demo { color:#081528; background:linear-gradient(115deg,#72eafa,#9bf1ce); font-weight:700; }
+#demo { padding:10px 13px; min-height:44px; border-radius:11px; }
+#demos[aria-pressed=true] { box-shadow:0 0 0 2px #080d21,0 0 0 4px var(--cyan); }
+@media(max-width:680px) { .lab-tabs { width:100%; } .lab-tabs button { flex:1 1 auto; } }

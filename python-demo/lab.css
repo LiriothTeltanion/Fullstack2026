@@ -1,0 +1,60 @@
+*{box-sizing:border-box}
+:root{color-scheme:dark;--ink:#eff6ff;--soft:#c5d2e7;--aqua:#79e7ed;--line:#b3cbfd33;--deep:#081121;--warm:#ffda94;font:16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--deep)}
+body{margin:0;min-height:100vh;background:radial-gradient(ellipse 900px 600px at 89% 34%,#4c397344,transparent),radial-gradient(ellipse 770px 490px at 1% 0%,#127e9554,transparent),linear-gradient(166deg,#0b162a,#070e21 74%);background-attachment:fixed}
+header,main{width:min(1120px,92%);margin:auto}
+header,nav,.row,footer,.eyebrow,.home,header span{display:flex;align-items:center;gap:12px}
+header,nav,.row,footer{justify-content:space-between}
+header{padding-block:20px;border-bottom:1px solid var(--line);font-weight:730}
+header a{color:inherit}
+header span{font:600 .85rem ui-monospace,Consolas,monospace;color:var(--soft)}
+i{width:9px;height:9px;background:var(--aqua);border-radius:50%;box-shadow:0 0 14px var(--aqua)}
+a{color:var(--aqua);text-decoration:none}
+a:hover{text-decoration:underline}
+nav{padding:25px 0;font-size:.92rem}
+h1,h2,p,pre{margin:0}
+h1{letter-spacing:-.045em;font-size:clamp(2rem,4vw,3.4rem);line-height:1.12;margin:12px 0;overflow-wrap:anywhere}
+h2{font-size:1.05rem;line-height:1.25}
+p{color:var(--soft)}
+.heading{padding:32px 0 24px}
+.eyebrow{color:var(--aqua);letter-spacing:.14em;text-transform:uppercase;font-weight:750;font-size:.78rem;flex-wrap:wrap}
+em{font-style:normal;letter-spacing:.02em;text-transform:none;color:var(--warm);border-left:1px solid var(--line);padding-left:12px}
+#choice{display:flex;gap:16px}
+label{display:block;font-size:.8rem;letter-spacing:.03em;color:var(--soft);font-weight:640;min-width:0}
+#choice label:first-child{flex:1}
+#programBox{width:30%}
+[hidden]{display:none!important}
+select,button,textarea{font:inherit;min-width:0;color:var(--ink);border:1px solid var(--line);border-radius:12px;background:#0c192f;width:100%}
+select,button{min-height:46px;padding:10px 14px}
+select{display:block;margin-top:6px;font-size:1rem;overflow:hidden;text-overflow:ellipsis}
+button,summary{cursor:pointer}
+button{font-weight:720}
+button:disabled{opacity:.57;cursor:default}
+button:not(:disabled):hover{filter:brightness(1.12)}
+:focus-visible{outline:3px solid var(--warm);outline-offset:3px}
+.panels{display:grid;grid-template-columns:minmax(0, .88fr) minmax(0,1.12fr);gap:20px}
+.glass{padding:22px;min-width:0;background:#102038;border-radius:20px;border:1px solid var(--line);box-shadow:0 13px 44px #03071836,inset 0 1px #ffffff0b}
+@supports(backdrop-filter:blur(12px)){.glass{background:linear-gradient(155deg,#c3ddff0f,#a0b8ed04),#101f37ac;backdrop-filter:blur(12px)}}
+.input,.terminal{display:flex;flex-direction:column;gap:14px}
+.terminal .row{min-height:44px}
+.light{background:transparent;font-size:.84rem;color:var(--aqua);width:auto;min-height:44px;padding:9px 13px}
+.primary{background:linear-gradient(125deg,#6be8ee,#a4d4ff);color:#07172a;min-height:52px;border:0;margin-top:auto}
+textarea,pre{white-space:pre-wrap;overflow-wrap:anywhere;font:15px/1.55 ui-monospace,"Cascadia Mono",Consolas,monospace}
+textarea{border-radius:13px;resize:vertical;padding:15px 16px;background:#071324}
+.minor,small,footer,#status{font-size:.84rem;color:#b8cbe3;line-height:1.5}
+#state{font:600 .85rem ui-monospace,monospace;color:var(--aqua)}
+[data-state=error] #state{color:#ffb2bc}
+[data-state=busy] #state{color:var(--warm)}
+.screen,details pre{background:#060e1d;border:1px solid var(--line);border-radius:14px;padding:18px;max-height:460px;overflow:auto}
+.screen{min-height:215px;flex:1;color:#e6f6f8}
+details{margin-top:18px}
+summary{font-weight:700}
+details[open] summary{padding-bottom:15px}
+details pre{margin-top:14px;white-space:pre;font-size:.87rem}
+#count{color:var(--soft);font-size:.85rem;font-weight:500;margin-left:6px}
+body{background-attachment:scroll}
+.row>*{min-width:0;overflow-wrap:anywhere}
+footer{padding:28px 0 42px}
+#chart{display:grid;gap:9px}
+meter{display:block;width:100%;height:20px}
+@media(max-width:760px){.panels{grid-template-columns:1fr;gap:15px}#choice{display:grid;grid-template-columns:minmax(0,1fr);gap:10px}#programBox{width:100%}.heading{padding:20px 0}.glass{padding:16px}.input,.terminal{gap:11px}.home,header span{gap:8px}header{padding-block:12px}nav{padding:14px 0;font-size:.82rem}header span{font-size:.77rem}footer{flex-wrap:wrap}select,textarea{font-size:16px}.screen{min-height:175px}.home img{width:29px;height:29px}}
+@media(prefers-reduced-transparency:reduce){.glass{background:#102038;backdrop-filter:none}}

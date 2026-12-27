@@ -1,0 +1,343 @@
+{
+  "Week6DatabasesAndNodejs/Day1IntroductionToDatabases/Exercises/ExercisesXP": {
+    "key": "items",
+    "title": "Items & customers",
+    "week": 6,
+    "mode": "PostgreSQL",
+    "files": [
+      "items_customers.sql"
+    ]
+  },
+  "Week6DatabasesAndNodejs/Day1IntroductionToDatabases/Exercises/ExercisesXPPlus": {
+    "key": "students",
+    "title": "Student filters",
+    "week": 6,
+    "mode": "PostgreSQL",
+    "files": [
+      "exercisesxpplus.sql"
+    ]
+  },
+  "Week6DatabasesAndNodejs/Day1IntroductionToDatabases/Exercises/ExercisesXPGold": {
+    "key": "paging",
+    "title": "Paging students",
+    "week": 6,
+    "mode": "PostgreSQL",
+    "files": [
+      "exercisesxpgold.sql"
+    ]
+  },
+  "Week6DatabasesAndNodejs/Day1IntroductionToDatabases/DailyChallenge/Actors": {
+    "key": "actors",
+    "title": "Actor constraints",
+    "week": 6,
+    "mode": "PostgreSQL",
+    "files": [
+      "actors.sql"
+    ]
+  },
+  "Week6DatabasesAndNodejs/Day2DatabaseConcepts1/Exercises/ExercisesXP": {
+    "key": "rental",
+    "title": "DVD rental queries",
+    "week": 6,
+    "mode": "PostgreSQL",
+    "files": [
+      "xp_sql_answers.sql"
+    ],
+    "dvd": true
+  },
+  "Week6DatabasesAndNodejs/Day2DatabaseConcepts1/Exercises/ExercisesXPGold": {
+    "key": "music",
+    "title": "The record store",
+    "week": 6,
+    "mode": "PostgreSQL",
+    "files": [
+      "xp_gold_music_store.sql"
+    ]
+  },
+  "Week6DatabasesAndNodejs/Day2DatabaseConcepts1/Exercises/ExercisesXPNinja": {
+    "key": "payments",
+    "title": "Customers & payments",
+    "week": 6,
+    "mode": "PostgreSQL",
+    "files": [
+      "xp_ninja_dvdrental.sql",
+      "required_customer_joins_demo.sql"
+    ],
+    "dvd": true
+  },
+  "Week6DatabasesAndNodejs/Day2DatabaseConcepts1/DailyChallenge/SQLPuzzle": {
+    "key": "nulls",
+    "title": "NULL or missing?",
+    "week": 6,
+    "mode": "PostgreSQL",
+    "files": [
+      "sql_puzzle.sql"
+    ]
+  },
+  "Week6DatabasesAndNodejs/Day3DatabaseConcepts2/Exercises/ExercisesXP": {
+    "key": "reviews",
+    "title": "Film reviews",
+    "week": 6,
+    "mode": "PostgreSQL",
+    "files": [
+      "xp_dvdrental_relationships.sql"
+    ],
+    "dvd": true
+  },
+  "Week6DatabasesAndNodejs/Day3DatabaseConcepts2/Exercises/ExercisesXPGold": {
+    "key": "halloween",
+    "title": "The Halloween schedule",
+    "week": 6,
+    "mode": "PostgreSQL",
+    "files": [
+      "xp_gold_dvdrental.sql",
+      "required_gold_followup.sql"
+    ],
+    "dvd": true
+  },
+  "Week6DatabasesAndNodejs/Day3DatabaseConcepts2/Exercises/ExercisesXPNinja": {
+    "key": "waitlist",
+    "title": "DVD waiting list",
+    "week": 6,
+    "mode": "PostgreSQL",
+    "files": [
+      "xp_ninja_dvdrental.sql",
+      "required_waiting_list_demo.sql"
+    ],
+    "dvd": true
+  },
+  "Week6DatabasesAndNodejs/Day3DatabaseConcepts2/DailyChallenge/ItemsAndOrders": {
+    "key": "orders",
+    "title": "Order totals",
+    "week": 6,
+    "mode": "PostgreSQL",
+    "files": [
+      "items_and_orders.sql"
+    ]
+  },
+  "Week6DatabasesAndNodejs/Day3DatabaseConcepts2/DailyChallenge/TablesRelationships": {
+    "key": "library",
+    "title": "Library relationships",
+    "week": 6,
+    "mode": "PostgreSQL",
+    "files": [
+      "tables_relationships.sql"
+    ]
+  },
+  "Week6DatabasesAndNodejs/Day4NodejsIntroduction/Exercises/ExercisesXPGold": {
+    "key": "text",
+    "title": "Text & numbers",
+    "week": 6,
+    "mode": "Browser lab"
+  },
+  "Week6DatabasesAndNodejs/Day4NodejsIntroduction/Exercises/ExercisesXPNinja": {
+    "key": "console",
+    "title": "Command console",
+    "week": 6,
+    "mode": "Browser lab"
+  },
+  "Week6DatabasesAndNodejs/Day4NodejsIntroduction/Exercises/MoreNodejsChallenges": {
+    "key": "calendar",
+    "title": "Israeli calendar",
+    "week": 6,
+    "mode": "Browser lab"
+  },
+  "Week6DatabasesAndNodejs/Day4NodejsIntroduction/DailyChallenge/NodejsAppAndNPM/task-1": {
+    "key": "greet",
+    "title": "Hello, modules",
+    "week": 6,
+    "mode": "Browser lab"
+  },
+  "Week6DatabasesAndNodejs/Day4NodejsIntroduction/Exercises/ExercisesXP/exercise-1-commonjs-products": {
+    "key": "shop",
+    "title": "Product finder",
+    "week": 6,
+    "mode": "Browser lab"
+  },
+  "Week6DatabasesAndNodejs/Day4NodejsIntroduction/DailyChallenge/NodejsAppAndNPM/task-2": {
+    "key": "colors",
+    "title": "Terminal colours",
+    "week": 6,
+    "mode": "Browser lab"
+  },
+  "Week6DatabasesAndNodejs/Day4NodejsIntroduction/Exercises/ExercisesXP/exercise-2-esm-average-age": {
+    "key": "ages",
+    "title": "Average age",
+    "week": 6,
+    "mode": "Browser lab"
+  },
+  "Week6DatabasesAndNodejs/Day4NodejsIntroduction/DailyChallenge/NodejsAppAndNPM/task-3": {
+    "key": "read",
+    "title": "Read a file",
+    "week": 6,
+    "mode": "Browser lab"
+  },
+  "Week6DatabasesAndNodejs/Day4NodejsIntroduction/Exercises/ExercisesXP/exercise-3-file-manager-commonjs": {
+    "key": "files",
+    "title": "File manager",
+    "week": 6,
+    "mode": "Browser lab"
+  },
+  "Week6DatabasesAndNodejs/Day4NodejsIntroduction/Exercises/ExercisesXP/exercise-4-esm-todo/todoApp": {
+    "key": "todos",
+    "title": "Daily tasks",
+    "week": 6,
+    "mode": "Browser lab"
+  },
+  "Week6DatabasesAndNodejs/Day4NodejsIntroduction/Exercises/ExercisesXP/exercise-5-math-app/math-app": {
+    "key": "math",
+    "title": "Unique numbers",
+    "week": 6,
+    "mode": "Browser lab"
+  },
+  "Week6DatabasesAndNodejs/Day4NodejsIntroduction/Exercises/ExercisesXP/exercise-6-npm-beginner-chalk/npm-beginner": {
+    "key": "chalk",
+    "title": "Chalk studio",
+    "week": 6,
+    "mode": "Browser lab"
+  },
+  "Week6DatabasesAndNodejs/Day4NodejsIntroduction/Exercises/ExercisesXP/exercise-7-file-explorer/file-explorer": {
+    "key": "copy",
+    "title": "Copy & list",
+    "week": 6,
+    "mode": "Browser lab"
+  },
+  "Week6DatabasesAndNodejs/Day4NodejsIntroduction/DailyChallenge/NodejsAppAndNPM": {
+    "key": "combine",
+    "title": "Three modules together",
+    "week": 6,
+    "mode": "Browser lab"
+  },
+  "Week6DatabasesAndNodejs/Day5NodejsWebServer/Exercises/ExercisesXP": {
+    "key": "blog",
+    "title": "Blog & books",
+    "week": 6,
+    "mode": "Browser lab"
+  },
+  "Week6DatabasesAndNodejs/Day5NodejsWebServer/Exercises/ExercisesXPGold": {
+    "key": "express",
+    "title": "Express practice",
+    "week": 6,
+    "mode": "Browser lab"
+  },
+  "Week6DatabasesAndNodejs/Day5NodejsWebServer/DailyChallenge/EmojiGuessingGame": {
+    "key": "emoji",
+    "title": "Emoji guessing game",
+    "week": 6,
+    "mode": "Browser lab"
+  },
+  "Week7NodejsAndReact/Day1RoutesControllersAndMiddleware/Exercises/ExercisesXP": {
+    "key": "routes",
+    "title": "Books & to-dos",
+    "week": 7,
+    "mode": "Browser lab"
+  },
+  "Week7NodejsAndReact/Day1RoutesControllersAndMiddleware/Exercises/ExercisesXPGold": {
+    "key": "middleware",
+    "title": "Post middleware",
+    "week": 7,
+    "mode": "Browser lab"
+  },
+  "Week7NodejsAndReact/Day1RoutesControllersAndMiddleware/Exercises/ExercisesXPNinja": {
+    "key": "greeting",
+    "title": "Greeting maker",
+    "week": 7,
+    "mode": "Browser lab"
+  },
+  "Week7NodejsAndReact/Day1RoutesControllersAndMiddleware/DailyChallenge/TriviaQuizGame": {
+    "key": "quiz",
+    "title": "Five-question quiz",
+    "week": 7,
+    "mode": "Browser lab"
+  },
+  "Week7NodejsAndReact/Day2SQLQueryBuilder/Exercises/ExercisesXP": {
+    "key": "posts",
+    "title": "Posts in PostgreSQL",
+    "week": 7,
+    "mode": "PostgreSQL"
+  },
+  "Week7NodejsAndReact/Day2SQLQueryBuilder/Exercises/ExercisesXPGold": {
+    "key": "knex",
+    "title": "The Knex store",
+    "week": 7,
+    "mode": "PostgreSQL"
+  },
+  "Week7NodejsAndReact/Day2SQLQueryBuilder/Exercises/ExercisesXPNinja": {
+    "key": "authors",
+    "title": "Authors & books",
+    "week": 7,
+    "mode": "PostgreSQL"
+  },
+  "Week7NodejsAndReact/Day2SQLQueryBuilder/DailyChallenge/RegistrationAndLogin": {
+    "key": "register",
+    "title": "User registration",
+    "week": 7,
+    "mode": "Browser lab"
+  },
+  "Week7NodejsAndReact/Day3MiniProject/DailyChallenge/TaskAPI2": {
+    "key": "taskdesk",
+    "title": "Task desk",
+    "week": 7,
+    "mode": "Browser lab"
+  },
+  "Week7NodejsAndReact/Day3MiniProject/Exercises/MultiplayerStrategy": {
+    "key": "territory",
+    "title": "Territory",
+    "week": 7,
+    "mode": "Browser lab"
+  },
+  "Week7NodejsAndReact/Day3MiniProject/Exercises/NotesApp": {
+    "key": "notes",
+    "title": "Notes",
+    "week": 7,
+    "mode": "Browser lab"
+  },
+  "Week7NodejsAndReact/Day3MiniProject/Exercises/RealTimeChatApp": {
+    "key": "chat",
+    "title": "Chat rooms",
+    "week": 7,
+    "mode": "Browser lab"
+  },
+  "Week7NodejsAndReact/Day3MiniProject/Exercises/TaskManagementAPI": {
+    "key": "tasks",
+    "title": "Task API",
+    "week": 7,
+    "mode": "Browser lab"
+  },
+  "Week7NodejsAndReact/RemoteLearningNodejs/Exercises/RSSFactsFeed": {
+    "key": "rss",
+    "title": "RSS explorer",
+    "week": 7,
+    "mode": "Browser lab"
+  },
+  "Week10AdvancedTypeScriptAndAuthentication/Day3Authentication/Exercises/ExercisesXP": {
+    "key": "session",
+    "title": "Session lifecycle",
+    "week": 10,
+    "mode": "Browser lab"
+  },
+  "Week11FinalProject/Day1FinalProjectScope/ProjectScope": {
+    "key": "scope",
+    "title": "Ivrit Sheli review",
+    "week": 11,
+    "mode": "Workshop"
+  },
+  "Week12FinalProject/Day5DemoDay/DemoDayPresentation": {
+    "key": "talk",
+    "title": "Five-minute rehearsal",
+    "week": 12,
+    "mode": "Workshop"
+  },
+  "Week14MoreTopicsAndInterviews/Day1AWSAndJWT/Exercises/S3UploadsWithExpress": {
+    "key": "storage",
+    "title": "Object storage",
+    "week": 14,
+    "mode": "Browser lab"
+  },
+  "Week14MoreTopicsAndInterviews/Day8InterviewAssignments/Exercises/FSSalesDashboard": {
+    "key": "sales",
+    "title": "Fieldwork sales",
+    "week": 14,
+    "mode": "Browser lab"
+  }
+}

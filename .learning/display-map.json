@@ -35,6 +35,12 @@
       "display_title": "🎨 Visual Assets"
     },
     {
+      "path": "python-demo",
+      "icon": "🐍",
+      "title": "Interactive Python Labs",
+      "display_title": "🐍 Interactive Python Labs"
+    },
+    {
       "path": "reports",
       "icon": "📊",
       "title": "Generated Reports",

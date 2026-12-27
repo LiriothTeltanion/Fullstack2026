@@ -114,3 +114,8 @@ CLAUDE.local.md
 
 # Derived from the public coursework at build time.
 /lessons.json
+
+# Reproducible lab bundles, built locally and on Netlify
+/assets/course/lab/runtime/
+/python-demo/runtime/
+/react/
