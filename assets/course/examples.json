@@ -1,0 +1,84 @@
+[
+  [
+    "Week13WebDevelopmentBasics/Day3CSSGridAndLayout/DailyChallenge/CSSPattern/index.html",
+    "CSS tile pattern",
+    [
+      "Week13WebDevelopmentBasics/Day3CSSGridAndLayout/DailyChallenge/CSSPattern/style.css"
+    ],
+    "d8c699a9bc9975ef46fe2a08245896675f4a421f013a7a540e85d4212754b04d"
+  ],
+  [
+    "Week3JavaScriptandDOM/Day2FunctionsandDOMIntroduction/Exercises/ExercisesXPGold/index.html",
+    "Diagonal table colors",
+    [
+      "Week3JavaScriptandDOM/Day2FunctionsandDOMIntroduction/Exercises/ExercisesXPGold/index.js"
+    ],
+    "d8902a375c7064edcb1af684a67c21a89056ea523c5e5961064584a3ae430014"
+  ],
+  [
+    "Week3JavaScriptandDOM/Day2FunctionsandDOMIntroduction/Exercises/ExercisesXPNinja/index.html",
+    "Calendar builder",
+    [
+      "Week3JavaScriptandDOM/Day2FunctionsandDOMIntroduction/Exercises/ExercisesXPNinja/index.js"
+    ],
+    "44802928f15576e4c59a33e86e895c9afa62e646ded3b9db7e425f1a16337d8a"
+  ],
+  [
+    "Week3JavaScriptandDOM/Day3LearningDOMEvents/DailyChallenge/Letters/index.html",
+    "Letters only",
+    [
+      "Week3JavaScriptandDOM/Day3LearningDOMEvents/DailyChallenge/Letters/main.js"
+    ],
+    "0e147abe778ef9644b34187573b89280aba70a1393851afa903d537b17a22083"
+  ],
+  [
+    "Week3JavaScriptandDOM/Day3LearningDOMEvents/Exercises/ExercisesXPGold/index.html",
+    "DOM controls",
+    [
+      "Week3JavaScriptandDOM/Day3LearningDOMEvents/Exercises/ExercisesXPGold/index.js"
+    ],
+    "840d42f668e68399c8c3e918e2cad43e8f2bc732ead3c932e6a0d2e0221cd618"
+  ],
+  [
+    "Week3JavaScriptandDOM/Day4AdvancedJavaScriptFunctions/DailyChallenge/Groceries/index.html",
+    "Groceries and objects",
+    [
+      "Week3JavaScriptandDOM/Day4AdvancedJavaScriptFunctions/DailyChallenge/Groceries/groceries.js"
+    ],
+    "8dccce088034e7cf3483c9fa6125e802ab08f119db693ecb343da5ddf5845510"
+  ],
+  [
+    "Week3JavaScriptandDOM/RemoteLearningJSAndDOM/Exercises/ExercisesXP1/exercise3_calculator/index.html",
+    "Calculator",
+    [
+      "Week3JavaScriptandDOM/RemoteLearningJSAndDOM/Exercises/ExercisesXP1/exercise3_calculator/css/styles.css",
+      "Week3JavaScriptandDOM/RemoteLearningJSAndDOM/Exercises/ExercisesXP1/exercise3_calculator/js/app.js"
+    ],
+    "8e004ac901fed7b5cab6d0dd6bde2e05911a05404f3a6d837a2699e5bc597942"
+  ],
+  [
+    "Week4AdvAsynchronousJavaScript/Day1AdvancedArrayMethods/DailyChallenge/CarInventory/index.html",
+    "Car inventory",
+    [
+      "Week4AdvAsynchronousJavaScript/Day1AdvancedArrayMethods/DailyChallenge/CarInventory/js/app.js"
+    ],
+    "bdb3b662116c5479693daa511df12070d2220578570eb26d4461e3e40591f08a"
+  ],
+  [
+    "Week4AdvAsynchronousJavaScript/Day3HTTPAndFormMethodGETAndPOST/DailyChallenge/TrueOrFalse/index.html",
+    "True or false",
+    [
+      "Week4AdvAsynchronousJavaScript/Day3HTTPAndFormMethodGETAndPOST/DailyChallenge/TrueOrFalse/style.css",
+      "Week4AdvAsynchronousJavaScript/Day3HTTPAndFormMethodGETAndPOST/DailyChallenge/TrueOrFalse/app.js"
+    ],
+    "264574c5445575bbc3bba6ea4a2deb02888ade74e6b8b815cc8ab7904e3274bf"
+  ],
+  [
+    "Week4AdvAsynchronousJavaScript/Day4AsynchronousJavaScript/Exercises/ExercisesXP/index_promises.html",
+    "Promise timing",
+    [
+      "Week4AdvAsynchronousJavaScript/Day4AsynchronousJavaScript/Exercises/ExercisesXP/promises.js"
+    ],
+    "cf7eaa4450a657fd5b659c7e3551d2cb3add18bbdccd992fbf54fca694e8687b"
+  ]
+]

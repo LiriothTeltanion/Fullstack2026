@@ -222,6 +222,14 @@ Captured on 21 December 2026 from the public Render frontends. The forecast refl
 
 ## 🌟 Project highlights
 
+### Search the source library
+
+[Find code and exercise instructions](https://kevincusnir.netlify.app/code.html) across all fourteen weeks. Filter by week or language, open a sibling file, and jump to the matching line on GitHub. The search runs in your browser after one index download.
+
+[Try a browser exercise](https://kevincusnir.netlify.app/code.html?examples=1) to run a reviewed example in an isolated frame. Choose **Run** to start. Each preview uses the original HTML, local styles and local scripts. The frame has a separate origin, cannot submit forms and has no network access. Projects that require Node.js, Python, a database or API credentials retain their own setup instructions.
+
+Run `npm run dev` to build the index from the current Git commit and serve the site locally. Run `npm run lessons:check` to validate the source list and the reviewed examples. After changing a preview, review the updated HTML and dependencies before refreshing its SHA-256 in `assets/course/examples.json`.
+
 In the [exercise showcase](https://kevincusnir.netlify.app), choose **React** or **Redux** and type a project name to narrow the list. Each card links to the exercise on GitHub. Static browser exercises also have an **Open demo** button.
 
 | Project | Technologies | What I practiced |

@@ -111,3 +111,6 @@ CLAUDE.local.md
 /pyproject.nova.suggested.toml
 /tools/nova_ultimate.py
 /tests/python/test_nova_generator.py
+
+# Derived from the public coursework at build time.
+/lessons.json

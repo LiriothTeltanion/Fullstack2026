@@ -19,6 +19,7 @@ import re
 import subprocess
 import sys
 from pathlib import Path, PurePosixPath
+from urllib.parse import quote
 
 REPO_URL = "https://github.com/LiriothTeltanion/Fullstack2026"
 OUTPUT = "index.html"
@@ -195,6 +196,8 @@ def render_card(item: dict) -> str:
         links.append(f'<a class="btn" href="{REPO_URL}/blob/main/{html.escape(item["path"])}/README.md">README</a>')
         note = '<p class="note">Needs your own API key in config.js</p>' if item["needs_key"] else ""
         body = f'<p class="intro">{html.escape(item["intro"])}</p>{note}<ul class="tags" aria-label="Technologies">{tags}</ul>'
+    folder = quote(item["path"], safe="/")
+    links.insert(0, f'<a class="btn local-link" href="code.html?folder={folder}">Browse files</a>')
     css = "card todo-card" if item["todo"] else "card"
     return (
         f'<article class="{css}" data-search="{html.escape(search)}" data-filters="{html.escape(filters)}">'
@@ -280,6 +283,18 @@ a { color: var(--cyan); }
 .hero h1 { margin: 22px 0 6px; font-size: clamp(1.7rem, 4vw, 2.6rem); letter-spacing: .01em; }
 .hero h1 span { background: linear-gradient(90deg, var(--cyan), var(--violet)); -webkit-background-clip: text; background-clip: text; color: transparent; }
 .hero p { margin: 0 auto; max-width: 720px; color: var(--muted); }
+.library { display:flex; flex-wrap:wrap; justify-content:center; align-items:center; gap:10px; margin:18px auto 10px; }
+.library a, .source-search { display:inline-flex; align-items:center; justify-content:center; gap:10px; padding:11px 17px; min-height:44px; font-weight:650; border:1px solid #67e8f977; border-radius:14px; text-decoration:none; background:#17325799; backdrop-filter:blur(12px); }
+.library a:first-child { background:var(--cyan); color:#061531; }
+.library a:hover, .source-search:hover, .local-link:hover { border-color:var(--cyan); box-shadow:0 0 20px #0daec62a; }
+.source-search { padding:9px 14px; font-size:.94rem; }
+.library a:focus-visible, .source-search:focus-visible { outline:3px solid var(--amber); outline-offset:3px; }
+@media(max-width:600px) {
+  .toolbar .search { min-width:0; flex:1 1 100px; }
+  .toolbar .search input { min-width:0; }
+  .source-search { padding-inline:10px; }
+  .week h2 { flex-wrap:wrap; }
+}
 .stats { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; margin: 20px 0 4px; padding: 0; list-style: none; }
 .stats li { background: var(--panel); border: 1px solid var(--line); border-radius: 999px; padding: 6px 16px; color: var(--muted); }
 .stats strong { color: var(--text); font-size: 1.1rem; margin-right: 4px; }
@@ -346,6 +361,10 @@ footer { border-top: 1px solid var(--line); padding: 24px 0 40px; color: var(--m
   <img src="assets/readme/hero/root-banner.svg" alt="Fullstack2026 course map: fourteen of fourteen weeks lit and marked, from Python, OOP and JavaScript to React, Redux, authentication, the capstone and deployment. Each week has its exercises or project in this repository." width="1200" height="420">
   <h1><span>Fullstack2026</span> · Exercise Showcase</h1>
   <p>Every exercise, daily challenge and mini project from my Developers Institute full-stack bootcamp, all fourteen weeks, day by day. Browser projects open as live demos; Python, Node.js and SQL work links to the code and its README. Dashed cards are the ones I still have to do.</p>
+  <nav class="library" aria-label="Explore the source library">
+    <a href="code.html">Search code &amp; instructions <span aria-hidden="true">↗</span></a>
+    <a href="code.html?examples=1">Run browser exercises <span aria-hidden="true">▶</span></a>
+  </nav>
   <ul class="stats">
     <li><strong>{{TOTAL}}</strong> exercises</li>
     <li><strong>{{DEMOS}}</strong> live demos</li>
@@ -360,6 +379,7 @@ footer { border-top: 1px solid var(--line); padding: 24px 0 40px; color: var(--m
     <label class="search" for="q"><span class="skip">Search exercises</span>
       <input id="q" type="search" placeholder="Search exercises, e.g. hangman, fetch, classes…" autocomplete="off">
     </label>
+    <a id="source-search" class="source-search" href="code.html" aria-label="Search all files for this query">In files ↗</a>
     <div class="chips" role="group" aria-label="Filter by technology">
       <button class="chip" type="button" data-filter="all" aria-pressed="true">All</button>
       <button class="chip" type="button" data-filter="done" aria-pressed="false">✅ Done</button>
@@ -397,6 +417,7 @@ footer { border-top: 1px solid var(--line); padding: 24px 0 40px; color: var(--m
   const empty = document.getElementById("empty");
   let filter = "all";
   function apply() {
+    document.getElementById("source-search").href = "code.html?q=" + encodeURIComponent(input.value.trim());
     const words = input.value.toLowerCase().trim().split(/\\s+/).filter(Boolean);
     let shown = 0;
     for (const card of cards) {
