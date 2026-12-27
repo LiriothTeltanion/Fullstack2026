@@ -45,6 +45,13 @@ class CourseLibraryTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "Review browser exercise"):
             library.verify_examples(ROOT, altered)
 
+    def test_reader_labels_are_utf8(self):
+        for name in ("code.html", "assets/course/reader.js", "index.html"):
+            source = (ROOT / name).read_text(encoding="utf-8")
+            with self.subTest(file=name):
+                self.assertNotRegex(source, r"[\ufffd\u00c2\u00c3]|\u00e2[\u0080-\u00bf\u20ac]")
+                self.assertIn("\u00b7", source)
+
     def test_favicon_and_sandbox(self):
         def favicon(name):
             html = (ROOT / name).read_text(encoding="utf-8")
