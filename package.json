@@ -4,6 +4,9 @@
   "private": true,
   "type": "module",
   "scripts": {
+    "labs:setup": "node tools/live-labs/setup.mjs && python tools/build_lessons.py --write && node tools/build_labs.mjs",
+    "labs:live": "node tools/live-labs/server.mjs",
+    "labs:check": "node tools/live-labs/verify.mjs",
     "lint": "eslint .",
     "lint:baseline": "node tools/verify_eslint_baseline.mjs",
     "lint:fix": "eslint . --fix",

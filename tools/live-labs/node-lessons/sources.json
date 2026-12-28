@@ -1,0 +1,79 @@
+{
+  "greet": {
+    "folder": "Week6DatabasesAndNodejs/Day4NodejsIntroduction/DailyChallenge/NodejsAppAndNPM",
+    "files": {
+      "greeting.js": "8f051a3bb7a7be7ffe3a9b10b105ceb9aa332efb0afe1ac5d01d109047db7ae6"
+    }
+  },
+  "shop": {
+    "folder": "Week6DatabasesAndNodejs/Day4NodejsIntroduction/Exercises/ExercisesXP/exercise-1-commonjs-products",
+    "files": {
+      "products.js": "2f209b813ab26a0f108ae6aa33d28e6d2dcc70094ae8a60dafc3de45124a9cd9",
+      "shop.js": "d14f730aa3291731c0c0fd2186234f63667959513950f0dccdd01b63ff2cce4e"
+    }
+  },
+  "colors": {
+    "folder": "Week6DatabasesAndNodejs/Day4NodejsIntroduction/DailyChallenge/NodejsAppAndNPM",
+    "files": {
+      "colorful-message.js": "58dd7cd0ab1e5859d01089c6453b0be18a3f4a599dc4e91d1b7733423273f702",
+      "task-2/app.js": "c187b094be398eee7ed77a034383519ee791f41343bd6c627b7eaf7d14d63924"
+    }
+  },
+  "ages": {
+    "folder": "Week6DatabasesAndNodejs/Day4NodejsIntroduction/Exercises/ExercisesXP/exercise-2-esm-average-age",
+    "files": {
+      "app.js": "56cf0007f028e7f95e9f3cc58279d1b71a1bdbac36d1044fd308ea2c1991ed5e",
+      "data.js": "70dbaf46f2e6907577729c5e318fd3493af85f4fd0d2f0fced3b0ea04147cea2",
+      "package.json": "2253ad00fc608620248406b851a9671ec3271c48aa8eeb9c5ba61a446b8ed0ec"
+    }
+  },
+  "read": {
+    "folder": "Week6DatabasesAndNodejs/Day4NodejsIntroduction/DailyChallenge/NodejsAppAndNPM",
+    "files": {
+      "read-file.js": "4d247afc8e6d4672a9b448b3cffd55a255f51c6e591217d81ffa0fb965c48ce8",
+      "task-3/app.js": "bd97a9df9c9d0ef53f7fc308748a81edbda38b59c4f5189f9f5cc69e8978d90f"
+    }
+  },
+  "files": {
+    "folder": "Week6DatabasesAndNodejs/Day4NodejsIntroduction/Exercises/ExercisesXP/exercise-3-file-manager-commonjs",
+    "files": {
+      "fileManager.js": "1a9ea01f48c36d1bb7092e9b20872002f20923062c409248a8add2078e844d4b",
+      "Hello World.txt": "f8ceb43055a1d2572495ccb0aa1a8b409ba52f09fbf164223a8b19b809b73746"
+    }
+  },
+  "todos": {
+    "folder": "Week6DatabasesAndNodejs/Day4NodejsIntroduction/Exercises/ExercisesXP/exercise-4-esm-todo/todoApp",
+    "files": {
+      "todo.js": "28ddfe08f157bc58467030413f6e145cd7c538abb8f63e2a432b74da835a7ae4",
+      "package.json": "b42c65d198f03530293b383dd7c17096e2da0bc096909ff7bcfa29709396c01d"
+    }
+  },
+  "math": {
+    "folder": "Week6DatabasesAndNodejs/Day4NodejsIntroduction/Exercises/ExercisesXP/exercise-5-math-app/math-app",
+    "files": {
+      "math.js": "f3a71be46de6fa008f343f8476b498cd0a01c02b3a9d6a543d1d5ee36391aa20"
+    }
+  },
+  "chalk": {
+    "folder": "Week6DatabasesAndNodejs/Day4NodejsIntroduction/Exercises/ExercisesXP/exercise-6-npm-beginner-chalk/npm-beginner",
+    "files": {
+      "app.js": "e38053a63294ca8357394f53d76c227b049db178083ba0bf8c8103f3eed5a384"
+    }
+  },
+  "copy": {
+    "folder": "Week6DatabasesAndNodejs/Day4NodejsIntroduction/Exercises/ExercisesXP/exercise-7-file-explorer/file-explorer",
+    "files": {
+      "copy-file.js": "132de958a8bd7b7e437e0305be106ac477ed17da53eb02b06e485239ec124a12",
+      "read-directory.js": "28f7cb35cb16f1be5726c3ae350d9a3237b4b73330d4aba3959a972c2c01a5f2"
+    }
+  },
+  "combine": {
+    "folder": "Week6DatabasesAndNodejs/Day4NodejsIntroduction/DailyChallenge/NodejsAppAndNPM",
+    "files": {
+      "challenge.js": "229a66c2e224520717c8139f214b90318ecc448dce2eac71a9f6e65df380d422",
+      "greeting.js": "8f051a3bb7a7be7ffe3a9b10b105ceb9aa332efb0afe1ac5d01d109047db7ae6",
+      "colorful-message.js": "58dd7cd0ab1e5859d01089c6453b0be18a3f4a599dc4e91d1b7733423273f702",
+      "read-file.js": "4d247afc8e6d4672a9b448b3cffd55a255f51c6e591217d81ffa0fb965c48ce8"
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "territory": {
+    "folder": "Week7NodejsAndReact/Day3MiniProject/Exercises/MultiplayerStrategy",
+    "files": {
+      "server.js": "c8e3ff0bd35b3736b64ab3f79ca888a858c3f85c918229478440fe4095cec28d",
+      "game/Game.js": "e6fd720c30a8a8656d5b5866749cfcf731e38357603ac92bc26f2c86eb9fccef"
+    }
+  },
+  "chat": {
+    "folder": "Week7NodejsAndReact/Day3MiniProject/Exercises/RealTimeChatApp",
+    "files": {
+      "server.js": "6057e0aab4163f2c77bb62b1ebf09fc4e5165b5f83dafbc7df32fbc74f7918e3"
+    }
+  },
+  "rss": {
+    "folder": "Week7NodejsAndReact/RemoteLearningNodejs/Exercises/RSSFactsFeed",
+    "files": {
+      "routes/feed.js": "6dc4b91401d79ff706d093e79962dab5bbcbb834ecba0a9d955bd440360fb79b",
+      "controllers/feedController.js": "f1e3a45bfb5963764d1f30efc7169e17dcc62ac82d9cd397a240f6160da065ff",
+      "services/feedService.js": "5d704bdae141f81f129577db5f499a5f7e7a83f85e858638cf50676396fb7cfb"
+    }
+  },
+  "session": {
+    "folder": "Week10AdvancedTypeScriptAndAuthentication/Day3Authentication/Exercises/ExercisesXP",
+    "files": {
+      "app.js": "997e7761b50fba2ca4d0d9f41ea508be2b1028e4fe8cba7545e05c255d187b09",
+      "settings.js": "71fe0aa3b54115aef5e7a0b7d29bb75c5d06fcfa902d6224e881c0006aa029c0",
+      "controllers/authController.js": "72567097fe56232f7e9f3a05bd26bd29e9de96a211ed30e570f7ebb39a778aaf",
+      "controllers/usersController.js": "9ad8fb9c8c2af5b25ce3ff4875b1bc914dab96820d9cc012227a160bc8a47edc",
+      "middleware/verifyToken.js": "74ee6a7e6c581c60a69246eabb348aeee0d71f4907d7bd96f9f612182b53e24b",
+      "models/database.js": "9674138f818a9f6ea765010e181f3bc41069ae2b89155095d685cad6a110498f",
+      "models/sessionModel.js": "811a86233ae6b40fe107bf069762cb8d109248217fad3e071aac0281eb76d4e2",
+      "models/userModel.js": "e0642bbe66029cd273c37e8b42b0e4b1b6636936418fb30712ce108a7a70f304",
+      "routes/authRoutes.js": "290169c0d4f87fe1c19dd4c346978e0c455c696377d9b9a653346aac979c50e3",
+      "routes/usersRoutes.js": "dc0166488bb449f5d54bc4dddb218b34743c8baf45dee5c934beecf2d77bcc95"
+    }
+  },
+  "storage": {
+    "folder": "Week14MoreTopicsAndInterviews/Day1AWSAndJWT/Exercises/S3UploadsWithExpress",
+    "files": {
+      "routes/files.js": "a2c7f6247c09cdb2c0a94d37c74f6275d2a036a993161aa3fa499832ff49090a",
+      "middleware/upload.js": "95887466635c4c728756c15afe38f5829908ca50fc1264822a813253078ad3b2",
+      "controllers/filesController.js": "432ca8a3d070d612e779cd81e410cc307534f1b9d31a1fb767e8bea974d3b5d9",
+      "config/s3.js": "05fdbf2463b7e0cb0371cb0e34d2abbb64eabafc35662f184d06570cd16dc3d9"
+    }
+  }
+}
