@@ -247,11 +247,6 @@ function plugin(major) {
         if (id === 33) s = s.replace(/https:\/\/placehold\.co[^"' ]+/g, "../common/scene-1.svg");
         if (id === 73) s = s.replaceAll("â˜…", "★").replaceAll("â˜†", "☆");
         if (id === 81) s = s.replace('"/assets/', '"./assets/');
-        if (id === 46)
-          s = s.replace(
-            'url.protocol === "https:" || url.protocol === "http:"',
-            'url.protocol === "https:" || url.protocol === "http:"'
-          );
         const ext = path.extname(args.path).slice(1);
         return {
           contents: s,
