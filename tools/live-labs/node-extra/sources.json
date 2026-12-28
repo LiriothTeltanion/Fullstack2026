@@ -1,0 +1,26 @@
+{
+  "text": {
+    "folder": "Week6DatabasesAndNodejs/Day4NodejsIntroduction/Exercises/ExercisesXPGold",
+    "files": {
+      "practice.js": "d15b81d0b5331d7c4cb798d4161124386238707af8a6d2482873a4cf56594f70"
+    }
+  },
+  "console": {
+    "folder": "Week6DatabasesAndNodejs/Day4NodejsIntroduction/Exercises/ExercisesXPNinja",
+    "files": {
+      "commands.js": "a70c18fe1a5c4cf2c73a3a37e6d93eb04f891203514d47e2665e27eb327ce080",
+      "fetch-post.js": "166cb1d39c78f7a74419824137afa3a5edad44d586e068097012591d0075c1b0",
+      "greet.js": "b75a3bcb43bf7bbd3464049d283c82329f3f66ea8c18a0d4cc9703f9d0676690",
+      "read-text.js": "88c60070f072e6569caf255f0efaa5b2b3b3faebfbf8dbfb215cf016ecaae96e",
+      "weather-dashboard.js": "e30ca222a100b0935001918cef0e8ff256681ee46016661931ecacc649575738",
+      "weather.js": "2d522b0df576358653cf508d2646b6fe37204a8a697813feea734017e03dc3e8",
+      "sample.txt": "7e4c8820b06155c743d12a05b56826941cf6315f866e96a6a661ca06d13f11d5"
+    }
+  },
+  "calendar": {
+    "folder": "Week6DatabasesAndNodejs/Day4NodejsIntroduction/Exercises/MoreNodejsChallenges",
+    "files": {
+      "calendar.js": "0008e979268555f7b5e64bf1472eb8b178c564327a2ba02951772061e1b7f433"
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "@course/node-extra",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "test": "node --test index.test.mjs"
+  },
+  "dependencies": {
+    "@faker-js/faker": "10.6.0",
+    "axios": "1.22.0",
+    "chalk": "6.0.1",
+    "commander": "15.1.0",
+    "date-fns": "4.4.0",
+    "date-holidays": "3.39.2"
+  }
+}

@@ -36,6 +36,7 @@
 | **What it is** | My code from the Developers Institute full-stack course: fourteen weeks, from Python to React and Redux. |
 | **Try it** | [277 interactive demos](https://kevincusnir.netlify.app/code.html?demos=1) · [Exercise showcase](https://kevincusnir.netlify.app) · [Weather app](https://fullstack2026-herolo.onrender.com/) · [Storytelling app](https://fullstack2026-storytelling.onrender.com/) |
 | **My part** | The exercise solutions, mini-projects and their tests. |
+| **Practice** | [49 hands-on labs](https://kevincusnir.netlify.app/live-labs.html) · [Run 34 Node projects locally](tools/live-labs/) · [See sample results](tools/live-labs/#how-to-inspect-a-result) |
 | **Built with** | Python, JavaScript, TypeScript, React, Redux Toolkit, Node.js, Express and PostgreSQL. |
 | **Checks** | More than 100 test files, linting, type checks and a repository audit in GitHub Actions. |
 | **Limits** | This is coursework, not one product. The demos run on a free host and can take a minute to wake up. |

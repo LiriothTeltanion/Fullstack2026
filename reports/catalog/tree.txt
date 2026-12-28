@@ -1,8 +1,8 @@
 Fullstack2026 canonical Git-index tree
-Regenerated: 2026-12-27
-Base HEAD: d2ea83d9e64a410a38b0c85c42d26308975bbd55
-Source-index SHA-256 (generated outputs excluded): 0076b5b45986a14b6638f2503d21ef04f86535e6c42081170eb6673596e1cb88
-Indexed files: 3357
+Regenerated: 2026-12-28
+Base HEAD: 0d3bbdb4f47bee702a81dc504be13f39e420d99e
+Source-index SHA-256 (generated outputs excluded): 978f5bd9b63a8de8f3b8cf27dc50ef95bdbff61f4aeb3b27898282e02ec8904c
+Indexed files: 3411
 
 .
 ├── .github
@@ -24,10 +24,14 @@ Indexed files: 3357
 │   ├── course
 │   │   ├── lab
 │   │   │   ├── api.js
+│   │   │   ├── capstone.js
+│   │   │   ├── catalog.js
 │   │   │   ├── dvd.sql
 │   │   │   ├── interactive.js
 │   │   │   ├── lab.css
 │   │   │   ├── lab.js
+│   │   │   ├── live.css
+│   │   │   ├── live.js
 │   │   │   ├── manifest.json
 │   │   │   ├── query.js
 │   │   │   ├── sql.js
@@ -485,6 +489,10 @@ Indexed files: 3357
 │   │   ├── fullstack-banner.svg
 │   │   ├── health-center.svg
 │   │   ├── learning-orbit.svg
+│   │   ├── live-chat.jpg
+│   │   ├── live-directory.jpg
+│   │   ├── live-scope.jpg
+│   │   ├── live-talk.jpg
 │   │   ├── README.md
 │   │   ├── stack-pulse.svg
 │   │   └── visual_manifest.json
@@ -650,6 +658,56 @@ Indexed files: 3357
 │   │   ├── storage.js
 │   │   ├── temporary.js
 │   │   └── transport.js
+│   ├── live-labs
+│   │   ├── node-extra
+│   │   │   ├── fixtures.mjs
+│   │   │   ├── index.mjs
+│   │   │   ├── index.test.mjs
+│   │   │   ├── package-lock.json
+│   │   │   ├── package.json
+│   │   │   ├── README.md
+│   │   │   ├── sources.json
+│   │   │   └── worker.mjs
+│   │   ├── node-lessons
+│   │   │   ├── index.mjs
+│   │   │   ├── lessons.test.mjs
+│   │   │   ├── package-lock.json
+│   │   │   ├── package.json
+│   │   │   ├── README.md
+│   │   │   ├── sources.json
+│   │   │   └── worker.mjs
+│   │   ├── services
+│   │   │   ├── index.mjs
+│   │   │   ├── loopback.mjs
+│   │   │   ├── package-lock.json
+│   │   │   ├── package.json
+│   │   │   ├── README.md
+│   │   │   ├── rss.mjs
+│   │   │   ├── service-worker.mjs
+│   │   │   ├── services.test.mjs
+│   │   │   ├── session.mjs
+│   │   │   ├── sockets.mjs
+│   │   │   ├── sources.json
+│   │   │   └── storage.mjs
+│   │   ├── sql-apps
+│   │   │   ├── connection.mjs
+│   │   │   ├── http.mjs
+│   │   │   ├── index.mjs
+│   │   │   ├── index.test.mjs
+│   │   │   ├── limiter.mjs
+│   │   │   ├── package-lock.json
+│   │   │   ├── package.json
+│   │   │   ├── postgres.mjs
+│   │   │   ├── README.md
+│   │   │   └── runner.mjs
+│   │   ├── .gitignore
+│   │   ├── http.mjs
+│   │   ├── package-lock.json
+│   │   ├── package.json
+│   │   ├── README.md
+│   │   ├── server.mjs
+│   │   ├── setup.mjs
+│   │   └── verify.mjs
 │   ├── build_labs.mjs
 │   ├── build_lessons.py
 │   ├── build_showcase.py
@@ -4295,6 +4353,7 @@ Indexed files: 3357
 ├── index.html
 ├── lab.html
 ├── LICENSE
+├── live-labs.html
 ├── netlify.toml
 ├── package-lock.json
 ├── package.json

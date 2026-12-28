@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="referrer" content="no-referrer" />
+    <title>49 practice labs · Fullstack 2026</title>
+    <link rel="stylesheet" href="assets/course/lab/lab.css" />
+    <link rel="stylesheet" href="assets/course/lab/live.css" />
+    <script type="module" src="assets/course/lab/catalog.js"></script>
+  </head>
+  <body id="catalog-page">
+    <main>
+      <nav>
+        <a id="all" href="code.html?demos=1">← All 277 exercises</a
+        ><a href="https://github.com/LiriothTeltanion/Fullstack2026/tree/main/tools/live-labs"
+          >Setup and tests ↗</a
+        >
+      </nav>
+      <header>
+        <div id="label">FULLSTACK 2026 &nbsp; / &nbsp; PRACTICE LABS</div>
+        <h1>From one query to a live conversation.</h1>
+        <p id="intro">
+          Try a query, write an API response or rehearse a five-minute talk. Every lab comes with an
+          editable example and a link to its source.
+        </p>
+      </header>
+      <details class="local-setup" id="setup">
+        <summary>How to run Node projects on your computer</summary>
+        <p>
+          The hosted site runs SQL in WebAssembly and teaches server interactions with browser
+          examples. To run the original programs as well, clone the repository and open it with
+          Node.js 24 or newer, npm and Python 3. Run these commands at the root.
+        </p>
+        <pre>
+npm ci --ignore-scripts
+npm run labs:setup
+npm run labs:live</pre>
+        <p>
+          Open the local address printed by the last command. Service labs use temporary data and
+          local test resources, including a small S3-compatible fixture.
+        </p>
+      </details>
+      <div id="lab-filter">
+        <label
+          >Search labs<input id="search" type="search" placeholder="Try chat, books, week 6…"
+        /></label>
+        <label
+          >Practice area<select id="area">
+            <option value="">All areas</option>
+            <option value="db">PostgreSQL</option>
+            <option value="node">Node modules</option>
+            <option value="http">Express routes</option>
+            <option value="app">Database applications</option>
+            <option value="service">Connected services</option>
+            <option value="work">Capstone workshops</option>
+          </select></label
+        >
+      </div>
+      <p id="total" role="status">Loading the lab index…</p>
+      <div id="catalog"></div>
+      <noscript>Enable JavaScript to use these labs.</noscript>
+    </main>
+  </body>
+</html>

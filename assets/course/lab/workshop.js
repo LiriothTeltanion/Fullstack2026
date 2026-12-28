@@ -1,5 +1,6 @@
 // Browser versions of activities whose deployed originals need a private
 // service, a shared socket, or a live presentation. Each names that boundary.
+import { deckLab, presentLab } from "./capstone.js";
 export async function start(ctx, key) {
   const { field, tools, el, button, table, row, display, lead, status, read, folder } = ctx;
   if (key === "register") {
@@ -270,6 +271,7 @@ export async function start(ctx, key) {
     live.href = "https://ivrit-sheli.onrender.com/";
     tools.append(live);
     draw();
+    deckLab(ctx,word,meaning);
   } else if (key === "talk") {
     lead(
       "Use the eight-slide outline to rehearse a five-minute presentation. Edit the cues and track the current slide."
@@ -358,6 +360,7 @@ export async function start(ctx, key) {
       paint();
     };
     slide.onchange = () => pick(slide.selectedIndex);
+    presentLab(ctx,titles,cues,lengths,slide,pick);
     button("Next slide", () => pick((slide.selectedIndex + 1) % 8), tools, false);
     setInterval(() => {
       if (startAt !== null) paint();

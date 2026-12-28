@@ -2,6 +2,7 @@ import { prepare } from "./sql.js";
 import { start as interactive } from "./interactive.js";
 import { start as api } from "./api.js";
 import { start as workshop } from "./workshop.js";
+import { connect } from "./live.js";
 
 const $ = id => document.getElementById(id);
 const tools = $("tools"),
@@ -288,6 +289,7 @@ async function init() {
   else if (["chat", "rss", "register", "storage", "scope", "talk"].includes(key))
     await workshop(ctx, key);
   else await interactive(ctx, key);
+  await connect(ctx,key);
   document.body.dataset.ready = key;
 }
 init().catch(e => {
