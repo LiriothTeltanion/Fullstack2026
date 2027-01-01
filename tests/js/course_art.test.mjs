@@ -35,6 +35,7 @@ test('every exercise has its own picture with a specific description', () => {
     assert.ok(alt.length >= 50 && alt.length <= 140 && /[.!]$/.test(alt), `${folder}: ${alt}`);
     if (clip) {
       const moving = webp(id + '.clip.webp');
+      checkTimeline(moving, folder);
       assert.ok(moving.includes('ANIM'), `${folder}: the clip does not move`);
       assert.ok(moving.length < 200_000, `${folder}: the clip weighs ${moving.length} bytes`);
     }
@@ -51,3 +52,28 @@ test('there are no leftover pictures from renamed or removed exercises', () => {
   assert.deepEqual(files('icons/').sort(), icons.sort());
   assert.deepEqual(files('previews/').sort(), previews.sort());
 });
+
+
+// Validate the actual RIFF timeline: an animation flag alone says nothing
+// about how long the reader can see the action and its result.
+function checkTimeline(bytes, name) {
+  let frames = 0;
+  let milliseconds = 0;
+  let offset = 12;
+  while (offset + 8 <= bytes.length) {
+    const size = bytes.readUInt32LE(offset + 4);
+    const end = offset + 8 + size;
+    assert.ok(end <= bytes.length, name);
+    if (bytes.toString('ascii', offset, offset + 4) === 'ANMF') {
+      assert.ok(size >= 16, name);
+      const delay = bytes.readUIntLE(offset + 20, 3);
+      assert.ok(delay > 0, name);
+      frames += 1;
+      milliseconds += delay;
+    }
+    offset = end + (size % 2);
+  }
+  assert.equal(offset, bytes.length, name);
+  assert.ok(frames >= 2, name);
+  assert.ok(milliseconds >= 8000, name + ': expected at least 8 seconds');
+}

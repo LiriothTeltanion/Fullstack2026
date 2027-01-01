@@ -109,6 +109,10 @@ const adapters = {
     });
     b.onLoad({ filter: /Week.*\.js$/ }, ({ path }) => {
       let contents = readFileSync(path, "utf8");
+      // The original CommonJS exercise expects Chalk 4's callable export.
+      // The browser bundle uses Chalk 6, which exposes that API as its default.
+      if (path === resolve(folders.combine, "colorful-message.js") || path === resolve(folders.chalk, "app.js"))
+        contents = contents.replace('require("chalk")', 'require("chalk").default');
       if (
         ["routes", "middleware", "notes"].some(key => resolve(folders[key], "server.js") === path)
       )

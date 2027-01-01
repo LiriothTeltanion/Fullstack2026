@@ -7,5 +7,32 @@
   border: 1px solid #ffffff40; transition: opacity .2s;
   background: #061226d9 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M9 6.5v11l9-5.5z' fill='%23eaf5ff'/%3E%3C/svg%3E") center / 22px;
 }
-.preview[data-state="playing"]::after { opacity: 0; }
+/* No extra link or focus stop: the entire image still opens its exercise. */
+.preview[data-state]::after {
+  content: attr(data-caption); position: absolute; inset: auto 8px 9px auto;
+  width: auto; height: auto; padding: 3px 8px; border-radius: 5px;
+  font: 600 11px/1.35 system-ui, sans-serif; font-variant-numeric: tabular-nums;
+  color: #edfbff; background: #051327e8; border: 1px solid #a5eeff5c;
+  pointer-events: none;
+}
+.preview[data-state]::before {
+  content: ""; position: absolute; inset: auto 0 0; height: 3px; z-index: 1;
+  background: linear-gradient(90deg, #639aff, #6bfff0);
+  box-shadow: 0 0 5px #061829; transform-origin: left; pointer-events: none;
+  animation: preview-sweep var(--preview-time) linear infinite;
+}
+.preview[data-state="exploring"] > img {
+  animation: preview-camera var(--preview-time) ease-in-out infinite;
+}
+@keyframes preview-sweep { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+@keyframes preview-camera {
+  0%, 100% { transform: none; }
+  36% { transform: translate(1.5%, 1.5%) scale(1.065); }
+  68% { transform: translate(-1.5%, -1%) scale(1.08); }
+}
 @media (prefers-reduced-motion: reduce) { .preview[data-clip]::after { transition: none; } }
+
+#shot #moving-previews { margin-top: 12px; font-size: .84rem; min-height: 40px; }
+#shot #moving-previews::after { content: ": off"; }
+#shot #moving-previews[aria-pressed="true"] { background: #123a4c; color: #a6f0f8; }
+#shot #moving-previews[aria-pressed="true"]::after { content: ": on"; }

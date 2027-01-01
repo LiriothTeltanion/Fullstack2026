@@ -233,8 +233,16 @@ export default {
       await app.click("#lib-button");
       await frame(1400);
       const story = app.locator("#story");
-      do await app.click("#shuffle");
-      while (!(await story.textContent()).includes("Everyone cheered"));
+      const first = await story.textContent();
+      await app.click("#shuffle");
+      await app.waitForFunction(
+        before => {
+          const next = document.getElementById("story").textContent;
+          return next !== before && next.includes("Maya") && next.includes("Haifa");
+        },
+        first,
+        { timeout: 5000 }
+      );
       await frame(1800);
     },
   },
