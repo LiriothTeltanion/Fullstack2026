@@ -5,7 +5,7 @@
 <br>
 
 [![CI](https://img.shields.io/github/actions/workflow/status/LiriothTeltanion/Fullstack2026/quality.yml?branch=main&label=CI&logo=githubactions&logoColor=white)](https://github.com/LiriothTeltanion/Fullstack2026/actions/workflows/quality.yml)
-[![Live](https://img.shields.io/badge/live-exercise%20showcase-0e7490?logo=googlechrome&logoColor=white)](https://kevincusnir.netlify.app)
+[![Live](https://img.shields.io/badge/live-exercise%20showcase-0e7490?logo=googlechrome&logoColor=white)](https://kevincusnir.com/fullstack2026)
 
 ### Fullstack2026 · Kevin Cusnir
 
@@ -13,7 +13,7 @@ I wrote these exercises, mini-projects and tests during fourteen weeks of full-s
 
 **[Run Python](https://kevincusnir.netlify.app/python-demo/index.html?exercise=Week1Python%2FRemoteLearningPython%2FExercises%2FFibonacci)** · **[Query PostgreSQL](https://kevincusnir.netlify.app/lab.html?folder=Week6DatabasesAndNodejs%2FDay3DatabaseConcepts2%2FDailyChallenge%2FItemsAndOrders)** · **[Try React](https://kevincusnir.netlify.app/react/lab-45/index.html)**
 
-[All 277 demos](https://kevincusnir.netlify.app/code.html?demos=1) · [My portfolio](https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/en/) · [Español](#es) · [עברית](#he)
+[All 277 demos](https://kevincusnir.netlify.app/code.html?demos=1) · [My portfolio](https://kevincusnir.com/en/) · [Español](#es) · [עברית](#he)
 
 </div>
 
@@ -28,7 +28,7 @@ I wrote these exercises, mini-projects and tests during fourteen weeks of full-s
 | Area | What to explore |
 |---|---|
 | **Course** | [Fourteen weeks of code](#-the-course-journey), from Python to React and Redux. |
-| **Try it** | [277 interactive demos](https://kevincusnir.netlify.app/code.html?demos=1) · [Exercise showcase](https://kevincusnir.netlify.app) · [Weather app](https://fullstack2026-herolo.onrender.com/) · [Storytelling app](https://fullstack2026-storytelling.onrender.com/) |
+| **Try it** | [277 interactive demos](https://kevincusnir.netlify.app/code.html?demos=1) · [Exercise showcase](https://kevincusnir.com/fullstack2026) · [Weather app](https://fullstack2026-herolo.onrender.com/) · [Storytelling app](https://fullstack2026-storytelling.onrender.com/) |
 | **Practice** | [49 hands-on labs](https://kevincusnir.netlify.app/live-labs.html) · [Run 34 Node projects locally](tools/live-labs/) · [See sample results](tools/live-labs/#how-to-inspect-a-result) |
 | **Built with** | Python, JavaScript, TypeScript, React, Redux Toolkit, Node.js, Express and PostgreSQL. |
 | **Checks** | More than 100 test files, linting, type checks and a repository audit in GitHub Actions. |
@@ -36,7 +36,7 @@ I wrote these exercises, mini-projects and tests during fourteen weeks of full-s
 
 ## See it in action
 
-<a href="https://kevincusnir.netlify.app">
+<a href="https://kevincusnir.com/fullstack2026">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/readme/screens/showcase-demo-still.jpg">
     <img src="assets/readme/screens/showcase-demo.gif" width="100%" alt="Ten-second tour of the exercise showcase: searching for Hangman, filtering by React and by live demos, then scrolling through the results">
@@ -234,7 +234,7 @@ Captured on 21 December 2026 from the public Render frontends. The forecast refl
 
 Run `npm run dev` to build the index from the current Git commit and serve the site locally. Run `npm run lessons:check` to validate the source list and the reviewed examples. After changing a preview, review the updated HTML and dependencies before refreshing its SHA-256 in `assets/course/examples.json`.
 
-In the [exercise showcase](https://kevincusnir.netlify.app), choose **React** or **Redux** and type a project name to narrow the list. Every card has **Open demo**, **Browse files**, source and instructions. Original HTML pages remain available separately.
+In the [exercise showcase](https://kevincusnir.com/fullstack2026), choose **React** or **Redux** and type a project name to narrow the list. Every card has **Open demo**, **Browse files**, source and instructions. Original HTML pages remain available separately.
 
 ### Choose an exercise and change the result
 
@@ -409,7 +409,7 @@ Conventions: folder names stay ASCII PascalCase (icons live only in display titl
 
 ### 🇻🇪 Resumen en español
 
-[Mi portafolio](https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/) · [Python](https://kevincusnir.netlify.app/python-demo/index.html?exercise=Week1Python%2FRemoteLearningPython%2FExercises%2FFibonacci) · [PostgreSQL](https://kevincusnir.netlify.app/lab.html?folder=Week6DatabasesAndNodejs%2FDay3DatabaseConcepts2%2FDailyChallenge%2FItemsAndOrders) · [React](https://kevincusnir.netlify.app/react/lab-45/index.html)
+[Mi portafolio](https://kevincusnir.com/) · [Python](https://kevincusnir.netlify.app/python-demo/index.html?exercise=Week1Python%2FRemoteLearningPython%2FExercises%2FFibonacci) · [PostgreSQL](https://kevincusnir.netlify.app/lab.html?folder=Week6DatabasesAndNodejs%2FDay3DatabaseConcepts2%2FDailyChallenge%2FItemsAndOrders) · [React](https://kevincusnir.netlify.app/react/lab-45/index.html)
 
 En la calculadora, suma `0.1` y `0.2`. Luego divide entre cero y comprueba que el error no se guarda en el historial. [Ver las pruebas](Week8React/Day4MiniProject/DailyChallenge/Calculator/tests/calculate.test.js).
 
@@ -421,7 +421,7 @@ En la calculadora, suma `0.1` y `0.2`. Luego divide entre cero y comprueba que e
 
 ### 🇮🇱 סיכום בעברית
 
-[תיק העבודות שלי](https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/he/) · [פייתון](https://kevincusnir.netlify.app/python-demo/index.html?exercise=Week1Python%2FRemoteLearningPython%2FExercises%2FFibonacci) · [שאילתת SQL](https://kevincusnir.netlify.app/lab.html?folder=Week6DatabasesAndNodejs%2FDay3DatabaseConcepts2%2FDailyChallenge%2FItemsAndOrders) · [מחשבון React](https://kevincusnir.netlify.app/react/lab-45/index.html)
+[תיק העבודות שלי](https://kevincusnir.com/he/) · [פייתון](https://kevincusnir.netlify.app/python-demo/index.html?exercise=Week1Python%2FRemoteLearningPython%2FExercises%2FFibonacci) · [שאילתת SQL](https://kevincusnir.netlify.app/lab.html?folder=Week6DatabasesAndNodejs%2FDay3DatabaseConcepts2%2FDailyChallenge%2FItemsAndOrders) · [מחשבון React](https://kevincusnir.netlify.app/react/lab-45/index.html)
 
 במחשבון חברו את `0.1` ואת `0.2`. אחר כך נסו לחלק באפס ובדקו שהשגיאה לא נשמרת בהיסטוריה. [לבדיקות של המחשבון](Week8React/Day4MiniProject/DailyChallenge/Calculator/tests/calculate.test.js).
 
@@ -439,7 +439,7 @@ En la calculadora, suma `0.1` y `0.2`. Luego divide entre cero y comprueba que e
 
 Full-stack development · automation · creative software
 
-**[All projects](https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/links/) · [Proyectos](https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/es/links/) · [כל הפרויקטים](https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/he/links/)** · [Linktree](https://linktr.ee/kevincusnir)
+**[All projects](https://kevincusnir.com/links/) · [Proyectos](https://kevincusnir.com/es/links/) · [כל הפרויקטים](https://kevincusnir.com/he/links/)** · [Linktree](https://linktr.ee/kevincusnir)
 
 Built with AI-assisted tooling; I reviewed, tested and can explain every change.
 

@@ -16,7 +16,7 @@ class CourseDemoTests(unittest.TestCase):
         self.assertGreaterEqual(int(result.stdout.split()[1]), 277)
 
     def test_course_footers_keep_the_three_directory_routes_and_linktree(self):
-        base = "https://kevin-cv-online-20260710.kevincusnir.chatgpt.site"
+        base = "https://kevincusnir.com"
         routes = {"en": "/links/", "es": "/es/links/", "he": "/he/links/"}
         linktree = "https://linktr.ee/kevincusnir"
         readme = (ROOT / "README.md").read_text(encoding="utf-8")
