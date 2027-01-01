@@ -10,7 +10,30 @@
   const types = [...new Set(Object.values(typeNames))].sort();
   const github = 'https://github.com/LiriothTeltanion/Fullstack2026/blob/main/';
   const number = (n) => n.toLocaleString('en-US');
-  const words = (s) => s.replace(/[_-]+/g, ' ').replace(/([a-z])([A-Z])/g,'$1 $2');
+  const words = (s) => s.replace(/[_-]+/g, ' ').replace(/([A-Z])([A-Z][a-z])/g, '$1 $2').replace(/([a-z0-9])([A-Z])/g,'$1 $2').replace(/([a-z])(\d+)/gi,'$1 $2').replace(/(\d)([A-Z])/g,'$1 $2');
+  function demoTitle(source, folder) {
+    const fallback = words(folder.split('/').pop());
+    const title = source.match(/^#\s+(.+)$/m)?.[1]
+      ?.replace(/^[^\p{L}\p{N}]+/u, '')
+      .replace(/^(?:daily challenge|mini project|remote exercise|exercise)\s*[-–—:]\s*/i, '')
+      .replace(/[*_#]/g, '').trim();
+    return title && title.length < 110 ? title : fallback;
+  }
+  // The SVG originates exclusively in the bundled icon module, never a file's content.
+  // Parse in an inert document and reject a non-SVG result before inserting.
+  function iconFor(folder) {
+    const wrap = textNode('span', '', 'icon-wrap');
+    wrap.setAttribute('aria-hidden', 'true');
+    const svg = typeof window.demoIcon === 'function' && window.demoIcon(folder);
+    if (typeof svg === 'string') {
+      const parsed = new DOMParser().parseFromString(svg, 'image/svg+xml');
+      if (parsed.documentElement.localName === 'svg' && parsed.documentElement.namespaceURI === 'http://www.w3.org/2000/svg') {
+        wrap.append(document.importNode(parsed.documentElement, true));
+      }
+    }
+    if (!wrap.hasChildNodes()) wrap.append(textNode('span', '⌘', 'fallback-icon'));
+    return wrap;
+  }
   const compare = new Intl.Collator('en', { numeric: true }).compare;
   const PAGE = 40;
   const state = { files: [], matches: [], byPath: new Map(), examples: new Map(), position: 0, folder: '', labs: false, demos: false, routes: new Map() };
@@ -32,20 +55,35 @@
     while (parent && !state.routes.has(parent)) parent = parent.split('/').slice(0,-1).join('/');
     const demo = state.routes.get(parent);
     const primary = !!demo && name === 'README.md' && folder === parent;
-    const heading = example ? example[1] : primary ? words(folder.split('/').pop()) : name;
-    const context = parts.slice(1).reverse().map(words).join(' · ');
+    const heading = example ? example[1] : primary ? demoTitle(source, folder) : name;
+    const context = (primary ? parts.slice(1, -1) : parts.slice(1)).reverse().map(words).join(' · ');
     const label = [path, context, type, heading].join(' ').toLowerCase();
     return { path, source, folder, name, type, week, context, heading, label, code: source.toLowerCase(), example, demo, primary };
+  }
+  function filterKinds(selected = el('kind').value) {
+    const mode = state.demos ? 'demos' : 'files';
+    const choice = el('kind');
+    if (choice.dataset.mode !== mode) {
+      const labels = state.demos
+        ? [...new Set([...state.routes.values()].map(route => route.label))].sort(compare)
+        : types;
+      choice.replaceChildren(new Option(state.demos ? 'All technologies' : 'All file types', ''));
+      for (const label of labels) choice.add(new Option(label, label));
+      choice.dataset.mode = mode;
+    }
+    choice.value = [...choice.options].some(option => option.value === selected) ? selected : '';
+    el('kind-filter-label').textContent = state.demos ? 'Technology' : 'Language / format';
   }
   function fromAddress() {
     const url = new URL(location.href);
     const get = (k) => url.searchParams.get(k) || '';
     el('q').value = get('q');
-    el('kind').value = types.includes(get('type')) ? get('type') : '';
+
     el('week').value = /^(?:[1-9]|1[0-4])$/.test(get('week')) ? get('week') : '';
     state.folder = get('folder').replace(/\/+$/, '');
     state.demos = get('demos') === '1';
     state.labs = !state.demos && get('examples') === '1';
+    filterKinds(get('type'));
     apply(get('file'), false);
   }
   function address(method) {
@@ -69,11 +107,12 @@
   function apply(requested = '', update = true) {
     clearTimeout(debounce);
     closePreview();
+    filterKinds();
     const query = el('q').value.trim().toLowerCase();
     const week = el('week').value, kind = el('kind').value;
     state.terms = [...new Set(query.split(/\s+/).filter(Boolean))];
     state.matches = state.files.filter(file =>
-      (!state.demos || file.primary) && (!state.labs || file.example) && (!week || file.week === week) && (!kind || file.type === kind) &&
+      (!state.demos || file.primary) && (!state.labs || file.example) && (!week || file.week === week) && (!kind || (state.demos ? file.demo?.label === kind : file.type === kind)) &&
       (!state.folder || file.path.startsWith(state.folder + '/')) &&
       state.terms.every(term => file.label.includes(term) || file.code.includes(term))
     );
@@ -82,10 +121,14 @@
     const count = state.matches.length;
     el('demos').setAttribute('aria-pressed', String(state.demos));
     el('examples').setAttribute('aria-pressed', String(state.labs));
+    el('all-files').setAttribute('aria-pressed', String(!state.demos && !state.labs));
+    el('list-label').textContent = state.demos ? 'Explore demos' : state.labs ? 'Inline previews' : 'Source files';
     el('scope').hidden = !state.folder;
     el('scope').textContent = words(state.folder.split('/').pop()) + ' ×';
     el('scope').setAttribute('aria-label', 'Remove folder filter ' + state.folder);
-    el('total').textContent = number(count) + ' of ' + number(state.files.length) + ' files';
+    const universe = state.demos ? state.routes.size : state.labs ? state.examples.size : state.files.length;
+    el('total').textContent = number(count) + ' of ' + number(universe) + (state.demos ? ' demos' : state.labs ? ' inline previews' : ' files');
+    el('total').title = state.demos ? 'Search the demo instructions and paths' : 'Search matching source text and paths';
     el('workspace').hidden = !count;
     el('nothing').hidden = !!count;
     if (count) {
@@ -109,10 +152,16 @@
       const item = textNode('button', '', 'file');
       item.dataset.index = String(pos);
       if (pos === state.position) item.setAttribute('aria-current', 'true');
-      item.append(textNode('small', 'Week ' + file.week + '  /  ' + file.type + (file.example ? '  /  ▶ Run' : file.demo ? '  /  ▶ '+file.demo.label : '')));
-      item.append(textNode('b', file.heading));
+      const info = textNode('span', '', 'file-info');
+      info.append(textNode('small', 'Week ' + file.week + '  /  ' + (state.demos && file.demo ? file.demo.label : file.type + (file.example ? '  /  Run' : file.demo ? '  /  '+file.demo.label : ''))));
+      info.append(textNode('b', file.heading));
       const context = file.context || words(file.folder);
-      item.append(textNode('span', context.length > 105 ? context.slice(0, 102) + '…' : context));
+      info.append(textNode('span', context, 'file-context'));
+      if (state.demos && file.demo) {
+        item.classList.add('has-icon');
+        item.append(iconFor(file.folder));
+      }
+      item.append(info);
       item.title = file.path;
       item.onclick = () => choose(pos, true);
       if (state.demos && file.demo) {
@@ -126,7 +175,7 @@
     });
     if (start + PAGE < state.matches.length) addPage('Next files ↓', start + PAGE);
     const current = list.querySelector('[aria-current]');
-    list.scrollTop = current.offsetTop - list.offsetTop - 4;
+    if (current) list.scrollTop += current.getBoundingClientRect().top - list.getBoundingClientRect().top - 4;
   }
   function choose(pos, jump) {
     if (!state.matches[pos]) return;
@@ -138,7 +187,7 @@
     else {
       list.querySelector('[aria-current]')?.removeAttribute('aria-current');
       button.setAttribute('aria-current', 'true');
-      const y = button.offsetTop - list.offsetTop;
+      const y = button.getBoundingClientRect().top - list.getBoundingClientRect().top + list.scrollTop;
       if (y < list.scrollTop || y + button.offsetHeight > list.scrollTop + list.clientHeight) list.scrollTop = y;
     }
     read();
@@ -173,7 +222,12 @@
     el('ordinal').textContent = number(state.position + 1) + ' / ' + number(state.matches.length);
     el('prev').disabled = !state.position;
     el('next').disabled = state.position + 1 >= state.matches.length;
-    el('filename').textContent = file.example ? file.heading + ' · ' + file.name : file.name;
+    el('filename').textContent = file.heading;
+    el('file-kicker').textContent = 'Week ' + file.week + ' · ' + (file.demo ? file.demo.label + ' · ' : '') + file.name;
+    const icon = el('file-icon');
+    icon.hidden = !file.demo;
+    icon.replaceChildren();
+    if (file.demo) icon.append(...iconFor(file.folder).childNodes);
     el('directory').textContent = file.folder.split('/').join(' / ');
     el('demo').hidden = !file.demo;
     if (file.demo) {
@@ -276,6 +330,7 @@
       state.files = rows.map(makeFile).sort((a,b) => compare(a.path,b.path));
       state.byPath = new Map(state.files.map(f => [f.path,f]));
       el('labs').textContent = number(labs.length);
+      el('file-count').textContent = number(state.files.length);
       fromAddress();
     } catch {
       el('failure').hidden = false;
@@ -283,7 +338,7 @@
     }
   }
   for (let i=1; i<=14; i++) el('week').add(new Option('Week '+i, String(i)));
-  for (const type of types) el('kind').add(new Option(type,type));
+  filterKinds();
   el('q').oninput = () => { clearTimeout(debounce); debounce = setTimeout(() => apply(),150); };
   el('week').onchange = el('kind').onchange = () => apply();
   el('reset').onclick = el('clear').onclick = reset;
@@ -292,6 +347,11 @@
     state.demos = !state.demos;
     state.labs = false;
     if (state.demos) el('kind').value = el('week').value = el('q').value = state.folder = '';
+    apply();
+  };
+  el('all-files').onclick = () => {
+    if (!state.demos && !state.labs) return;
+    state.demos = state.labs = false;
     apply();
   };
   el('examples').onclick = () => {
