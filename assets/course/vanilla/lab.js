@@ -124,7 +124,8 @@
     const file = lab.value + "/" + page.value;
     const route = file.split("/").map(encodeURIComponent).join("/");
     el("original").hidden = mode === "console";
-    el("original").href = "https://kevincusnir.netlify.app/" + route;
+    // The original page ships with this site, so the link stays on the same host and version.
+    el("original").href = route;
     el("git").href = "https://github.com/LiriothTeltanion/Fullstack2026/blob/main/" + route;
     el("code").href = "code.html?" + new URLSearchParams({ folder: lab.value, file });
     history.replaceState(
