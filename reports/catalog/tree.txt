@@ -1,8 +1,8 @@
 Fullstack2026 canonical Git-index tree
 Regenerated: 2027-01-01
-Base HEAD: 329ba4e05fb0cc57aae747abba9c30b079da7b85
-Source-index SHA-256 (generated outputs excluded): 625adb8062430afde5dd4b761c9e969ad98ec4ab7730c91417a1c5cec7ddfa25
-Indexed files: 4130
+Base HEAD: 376e22d7f86f9b38e74ae3ce04eb5569698151ca
+Source-index SHA-256 (generated outputs excluded): e0ea16d71b5b78355bd113a707e6ad0f2e4b9f766cb5648f5247a3a8941eed3d
+Indexed files: 4131
 
 .
 ├── .github
@@ -750,6 +750,7 @@ Indexed files: 4130
 │   │   │   ├── media-71.json
 │   │   │   └── runtime.js
 │   │   ├── art.json
+│   │   ├── demo-reel.gif
 │   │   ├── demos.json
 │   │   ├── examples.json
 │   │   ├── previews.css
