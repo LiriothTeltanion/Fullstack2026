@@ -1,6 +1,6 @@
 # 49 practice labs
 
-[Browse the labs](https://kevincusnir.netlify.app/live-labs.html) · [Go back to the full showcase](https://kevincusnir.netlify.app/code.html?demos=1)
+[Browse the labs](https://kevin-fullstack2026.vercel.app/live-labs.html) · [Go back to the full showcase](https://kevincusnir.com/demos)
 
 Search for **chat**, open the exercise and compare two ways of delivering the same message. The browser practice uses two tabs. The local runner sends it through the exercise's server, checks both Socket.IO clients and reports who is still connected after a disconnect.
 

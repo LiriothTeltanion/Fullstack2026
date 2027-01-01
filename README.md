@@ -11,27 +11,27 @@
 
 I wrote these exercises, mini-projects and tests during fourteen weeks of full-stack coursework at Developers Institute.
 
-**[Run Python](https://kevincusnir.netlify.app/python-demo/index.html?exercise=Week1Python%2FRemoteLearningPython%2FExercises%2FFibonacci)** · **[Query PostgreSQL](https://kevincusnir.netlify.app/lab.html?folder=Week6DatabasesAndNodejs%2FDay3DatabaseConcepts2%2FDailyChallenge%2FItemsAndOrders)** · **[Try React](https://kevincusnir.netlify.app/react/lab-45/index.html)**
+**[Run Python](https://kevin-fullstack2026.vercel.app/python-demo/index.html?exercise=Week1Python%2FRemoteLearningPython%2FExercises%2FFibonacci)** · **[Query PostgreSQL](https://kevin-fullstack2026.vercel.app/lab.html?folder=Week6DatabasesAndNodejs%2FDay3DatabaseConcepts2%2FDailyChallenge%2FItemsAndOrders)** · **[Try React](https://kevin-fullstack2026.vercel.app/react/lab-45/index.html)**
 
-[All 277 demos](https://kevincusnir.netlify.app/code.html?demos=1) · [My portfolio](https://kevincusnir.com/en/) · [Español](#es) · [עברית](#he)
+[All 277 demos](https://kevincusnir.com/demos) · [My portfolio](https://kevincusnir.com/en/) · [Español](#es) · [עברית](#he)
 
-**Open all demos:** [Vercel](https://kevin-fullstack2026.vercel.app/code.html?demos=1) · [GitHub Pages](https://liriothteltanion.github.io/Fullstack2026/code.html?demos=1)
+**Open all demos:** [Vercel](https://kevin-fullstack2026.vercel.app/code.html?demos=1) · [GitHub Pages](https://liriothteltanion.github.io/Fullstack2026/code.html?demos=1) · [Netlify (alternate; may lag)](https://kevincusnir.netlify.app/code.html?demos=1)
 
 </div>
 
 ## Three exercises you can run in a browser
 
-1. **[Python · Fibonacci](https://kevincusnir.netlify.app/python-demo/index.html?exercise=Week1Python%2FRemoteLearningPython%2FExercises%2FFibonacci)** — Enter `7` and choose **Run Python**. The list ends in `8`. Try `8` for a final value of `13`. Compare the [loop and memoized recursion](Week1Python/RemoteLearningPython/Exercises/Fibonacci/fibonacci.py) with the [first-click test](tests/js/python_lab.test.mjs). The first run downloads about 14 MB.
-2. **[PostgreSQL · Order totals](https://kevincusnir.netlify.app/lab.html?folder=Week6DatabasesAndNodejs%2FDay3DatabaseConcepts2%2FDailyChallenge%2FItemsAndOrders)** — Choose **Run SQL**. Two sets of strings at 35.00 plus a capo at 49.90 total `119.90`. Order 3 totals `62.00`. A missing order returns `0`, while another customer's order returns `NULL`. See how the [two functions](Week6DatabasesAndNodejs/Day3DatabaseConcepts2/DailyChallenge/ItemsAndOrders/items_and_orders.sql) handle those cases.
-3. **[React · Calculator](https://kevincusnir.netlify.app/react/lab-45/index.html)** — Add `0.1` and `0.2` to get `0.3`. Try dividing by zero. The error leaves the previous result in the history. Follow the [form](Week8React/Day4MiniProject/DailyChallenge/Calculator/src/App.jsx) to the [calculation](Week8React/Day4MiniProject/DailyChallenge/Calculator/src/utils/calculate.js) and its [precision and error tests](Week8React/Day4MiniProject/DailyChallenge/Calculator/tests/calculate.test.js).
+1. **[Python · Fibonacci](https://kevin-fullstack2026.vercel.app/python-demo/index.html?exercise=Week1Python%2FRemoteLearningPython%2FExercises%2FFibonacci)** — Enter `7` and choose **Run Python**. The list ends in `8`. Try `8` for a final value of `13`. Compare the [loop and memoized recursion](Week1Python/RemoteLearningPython/Exercises/Fibonacci/fibonacci.py) with the [first-click test](tests/js/python_lab.test.mjs). The first run downloads about 14 MB.
+2. **[PostgreSQL · Order totals](https://kevin-fullstack2026.vercel.app/lab.html?folder=Week6DatabasesAndNodejs%2FDay3DatabaseConcepts2%2FDailyChallenge%2FItemsAndOrders)** — Choose **Run SQL**. Two sets of strings at 35.00 plus a capo at 49.90 total `119.90`. Order 3 totals `62.00`. A missing order returns `0`, while another customer's order returns `NULL`. See how the [two functions](Week6DatabasesAndNodejs/Day3DatabaseConcepts2/DailyChallenge/ItemsAndOrders/items_and_orders.sql) handle those cases.
+3. **[React · Calculator](https://kevin-fullstack2026.vercel.app/react/lab-45/index.html)** — Add `0.1` and `0.2` to get `0.3`. Try dividing by zero. The error leaves the previous result in the history. Follow the [form](Week8React/Day4MiniProject/DailyChallenge/Calculator/src/App.jsx) to the [calculation](Week8React/Day4MiniProject/DailyChallenge/Calculator/src/utils/calculate.js) and its [precision and error tests](Week8React/Day4MiniProject/DailyChallenge/Calculator/tests/calculate.test.js).
 
 ## At a glance
 
 | Area | What to explore |
 |---|---|
 | **Course** | [Fourteen weeks of code](#-the-course-journey), from Python to React and Redux. |
-| **Try it** | [277 interactive demos](https://kevincusnir.netlify.app/code.html?demos=1) · [Exercise showcase](https://kevincusnir.com/fullstack2026) · [Weather app](https://fullstack2026-herolo.onrender.com/) · [Storytelling app](https://fullstack2026-storytelling.onrender.com/) |
-| **Practice** | [49 hands-on labs](https://kevincusnir.netlify.app/live-labs.html) · [Run 34 Node projects locally](tools/live-labs/) · [See sample results](tools/live-labs/#how-to-inspect-a-result) |
+| **Try it** | [277 interactive demos](https://kevincusnir.com/demos) · [Exercise showcase](https://kevincusnir.com/fullstack2026) · [Weather app](https://fullstack2026-herolo.onrender.com/) · [Storytelling app](https://fullstack2026-storytelling.onrender.com/) |
+| **Practice** | [49 hands-on labs](https://kevin-fullstack2026.vercel.app/live-labs.html) · [Run 34 Node projects locally](tools/live-labs/) · [See sample results](tools/live-labs/#how-to-inspect-a-result) |
 | **Built with** | Python, JavaScript, TypeScript, React, Redux Toolkit, Node.js, Express and PostgreSQL. |
 | **Checks** | More than 100 test files, linting, type checks and a repository audit in GitHub Actions. |
 | **Limits** | The weather and storytelling apps can take a minute to wake up on their free host. |
@@ -49,12 +49,12 @@ Recorded on the live site on 27 December 2026.
 
 ### On your phone
 
-[Open the demo library](https://kevincusnir.netlify.app/code.html?demos=1), choose **All demos**, search for `Fibonacci` and tap **Open**. Each screenshot also opens the page it shows.
+[Open the demo library](https://kevincusnir.com/demos), choose **All demos**, search for `Fibonacci` and tap **Open**. Each screenshot also opens the page it shows.
 
 <p align="center">
-  <a href="https://kevincusnir.netlify.app/code.html?demos=1"><img src="assets/readme/screens/mobile-source-library.jpg" width="31%" alt="Source library on a phone with All demos selected and 277 results"></a>
-  <a href="https://kevincusnir.netlify.app/python-demo/index.html?exercise=Week1Python%2FRemoteLearningPython%2FExercises%2FFibonacci"><img src="assets/readme/screens/mobile-fibonacci.jpg" width="31%" alt="Python output for input 7 showing the sequence 0, 1, 1, 2, 3, 5, 8"></a>
-  <a href="https://kevincusnir.netlify.app/lab.html?folder=Week6DatabasesAndNodejs%2FDay3DatabaseConcepts2%2FDailyChallenge%2FItemsAndOrders"><img src="assets/readme/screens/mobile-order-totals.jpg" width="31%" alt="PostgreSQL results showing order 1 at 119.90 and order 3 at 62.00"></a>
+  <a href="https://kevincusnir.com/demos"><img src="assets/readme/screens/mobile-source-library.jpg" width="31%" alt="Source library on a phone with All demos selected and 277 results"></a>
+  <a href="https://kevin-fullstack2026.vercel.app/python-demo/index.html?exercise=Week1Python%2FRemoteLearningPython%2FExercises%2FFibonacci"><img src="assets/readme/screens/mobile-fibonacci.jpg" width="31%" alt="Python output for input 7 showing the sequence 0, 1, 1, 2, 3, 5, 8"></a>
+  <a href="https://kevin-fullstack2026.vercel.app/lab.html?folder=Week6DatabasesAndNodejs%2FDay3DatabaseConcepts2%2FDailyChallenge%2FItemsAndOrders"><img src="assets/readme/screens/mobile-order-totals.jpg" width="31%" alt="PostgreSQL results showing order 1 at 119.90 and order 3 at 62.00"></a>
 </p>
 
 ---
@@ -230,9 +230,9 @@ Captured on 21 December 2026 from the public Render frontends. The forecast refl
 
 ### Search the source library
 
-[Find code and exercise instructions](https://kevincusnir.netlify.app/code.html) across all fourteen weeks. Filter by week or language, open a sibling file, and jump to the matching line on GitHub. The search runs in your browser after one index download.
+[Find code and exercise instructions](https://kevin-fullstack2026.vercel.app/code.html) across all fourteen weeks. Filter by week or language, open a sibling file, and jump to the matching line on GitHub. The search runs in your browser after one index download.
 
-[Try a browser exercise](https://kevincusnir.netlify.app/code.html?examples=1) to run a reviewed example in an isolated frame. Choose **Run** to start. Each preview uses the original HTML, local styles and local scripts. The frame has a separate origin, cannot submit forms and has no network access. Projects that require Node.js, Python, a database or API credentials retain their own setup instructions.
+[Try a browser exercise](https://kevin-fullstack2026.vercel.app/code.html?examples=1) to run a reviewed example in an isolated frame. Choose **Run** to start. Each preview uses the original HTML, local styles and local scripts. The frame has a separate origin, cannot submit forms and has no network access. Projects that require Node.js, Python, a database or API credentials retain their own setup instructions.
 
 Run `npm run dev` to build the index from the current Git commit and serve the site locally. Run `npm run lessons:check` to validate the source list and the reviewed examples. After changing a preview, review the updated HTML and dependencies before refreshing its SHA-256 in `assets/course/examples.json`.
 
@@ -240,7 +240,7 @@ In the [exercise showcase](https://kevincusnir.com/fullstack2026), choose **Reac
 
 ### Choose an exercise and change the result
 
-The [demo index](https://kevincusnir.netlify.app/code.html?demos=1) covers all 277 exercise folders. A demo is one interactive entry point per folder. Some folders have several programs. Each lab identifies what runs locally.
+The [demo index](https://kevincusnir.com/demos) covers all 277 exercise folders. A demo is one interactive entry point per folder. Some folders have several programs. Each lab identifies what runs locally.
 
 | Exercises | What to try |
 |---|---|
@@ -251,7 +251,7 @@ The [demo index](https://kevincusnir.netlify.app/code.html?demos=1) covers all 2
 
 The browser labs use temporary accounts, in-memory stores, local request dispatch and example data. Use invented inputs. An S3 exercise uses temporary object links, chat uses tabs in the same browser, and the project scope includes a working review prototype. The individual READMEs explain the original servers, sockets, databases and cloud credentials. A working demo does not establish course submission or assessment.
 
-| [Run Fibonacci in Python](https://kevincusnir.netlify.app/python-demo/index.html?exercise=Week1Python%2FRemoteLearningPython%2FExercises%2FFibonacci) | [Calculate order totals in PostgreSQL](https://kevincusnir.netlify.app/lab.html?folder=Week6DatabasesAndNodejs%2FDay3DatabaseConcepts2%2FDailyChallenge%2FItemsAndOrders) |
+| [Run Fibonacci in Python](https://kevin-fullstack2026.vercel.app/python-demo/index.html?exercise=Week1Python%2FRemoteLearningPython%2FExercises%2FFibonacci) | [Calculate order totals in PostgreSQL](https://kevin-fullstack2026.vercel.app/lab.html?folder=Week6DatabasesAndNodejs%2FDay3DatabaseConcepts2%2FDailyChallenge%2FItemsAndOrders) |
 |---|---|
 | ![Fibonacci with seven inputs and a computed list ending in eight](assets/readme/screens/python-lab.jpg) | ![The editable SQL script and its six order result sets](assets/readme/screens/orders-lab.jpg) |
 
@@ -411,7 +411,7 @@ Conventions: folder names stay ASCII PascalCase (icons live only in display titl
 
 ### 🇻🇪 Resumen en español
 
-[Mi portafolio](https://kevincusnir.com/) · [Python](https://kevincusnir.netlify.app/python-demo/index.html?exercise=Week1Python%2FRemoteLearningPython%2FExercises%2FFibonacci) · [PostgreSQL](https://kevincusnir.netlify.app/lab.html?folder=Week6DatabasesAndNodejs%2FDay3DatabaseConcepts2%2FDailyChallenge%2FItemsAndOrders) · [React](https://kevincusnir.netlify.app/react/lab-45/index.html)
+[Mi portafolio](https://kevincusnir.com/) · [Python](https://kevin-fullstack2026.vercel.app/python-demo/index.html?exercise=Week1Python%2FRemoteLearningPython%2FExercises%2FFibonacci) · [PostgreSQL](https://kevin-fullstack2026.vercel.app/lab.html?folder=Week6DatabasesAndNodejs%2FDay3DatabaseConcepts2%2FDailyChallenge%2FItemsAndOrders) · [React](https://kevin-fullstack2026.vercel.app/react/lab-45/index.html)
 
 En la calculadora, suma `0.1` y `0.2`. Luego divide entre cero y comprueba que el error no se guarda en el historial. [Ver las pruebas](Week8React/Day4MiniProject/DailyChallenge/Calculator/tests/calculate.test.js).
 
@@ -423,7 +423,7 @@ En la calculadora, suma `0.1` y `0.2`. Luego divide entre cero y comprueba que e
 
 ### 🇮🇱 סיכום בעברית
 
-[תיק העבודות שלי](https://kevincusnir.com/he/) · [פייתון](https://kevincusnir.netlify.app/python-demo/index.html?exercise=Week1Python%2FRemoteLearningPython%2FExercises%2FFibonacci) · [שאילתת SQL](https://kevincusnir.netlify.app/lab.html?folder=Week6DatabasesAndNodejs%2FDay3DatabaseConcepts2%2FDailyChallenge%2FItemsAndOrders) · [מחשבון React](https://kevincusnir.netlify.app/react/lab-45/index.html)
+[תיק העבודות שלי](https://kevincusnir.com/he/) · [פייתון](https://kevin-fullstack2026.vercel.app/python-demo/index.html?exercise=Week1Python%2FRemoteLearningPython%2FExercises%2FFibonacci) · [שאילתת SQL](https://kevin-fullstack2026.vercel.app/lab.html?folder=Week6DatabasesAndNodejs%2FDay3DatabaseConcepts2%2FDailyChallenge%2FItemsAndOrders) · [מחשבון React](https://kevin-fullstack2026.vercel.app/react/lab-45/index.html)
 
 במחשבון חברו את `0.1` ואת `0.2`. אחר כך נסו לחלק באפס ובדקו שהשגיאה לא נשמרת בהיסטוריה. [לבדיקות של המחשבון](Week8React/Day4MiniProject/DailyChallenge/Calculator/tests/calculate.test.js).
 
