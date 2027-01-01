@@ -53,10 +53,14 @@ class CourseDemoTests(unittest.TestCase):
 
     def test_readme_shortcuts_keep_primary_and_alternate_hosts_distinct(self):
         readme = (ROOT / "README.md").read_text(encoding="utf-8")
-        self.assertIn("[All 277 demos](https://kevincusnir.com/demos)", readme)
-        self.assertIn('href="https://kevincusnir.com/demos"><img src="assets/readme/screens/mobile-source-library.jpg"', readme)
-        self.assertIn("[Vercel](https://kevin-fullstack2026.vercel.app/code.html?demos=1)", readme)
-        self.assertIn("[GitHub Pages](https://liriothteltanion.github.io/Fullstack2026/code.html?demos=1)", readme)
-        alternate = "[Netlify (alternate; may lag)](https://kevincusnir.netlify.app/code.html?demos=1)"
+        self.assertIn("[All 277 demos](https://kevincusnir.com/fullstack2026)", readme)
+        self.assertIn('href="https://kevincusnir.com/fullstack2026"><img src="assets/readme/screens/mobile-source-library.jpg"', readme)
+        self.assertIn("[Vercel](https://kevin-fullstack2026.vercel.app/)", readme)
+        self.assertIn("[GitHub Pages](https://liriothteltanion.github.io/Fullstack2026/)", readme)
+        self.assertNotIn("/code.html?demos=1", readme)
+        self.assertNotIn("https://kevincusnir.com/demos", readme)
+        for label in ("277 interactive demos", "Open the demo library", "demo index"):
+            self.assertIn(f"[{label}](https://kevincusnir.com/fullstack2026)", readme)
+        alternate = "[Netlify (alternate; may lag)](https://kevincusnir.netlify.app/)"
         self.assertIn(alternate, readme)
         self.assertNotIn("https://kevincusnir.netlify.app/", readme.replace(alternate, ""))
