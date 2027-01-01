@@ -1,14 +1,15 @@
 Fullstack2026 canonical Git-index tree
 Regenerated: 2027-01-01
-Base HEAD: 5d5d98a96e1ec90e7b6e028d64b5d6d3d3efba98
-Source-index SHA-256 (generated outputs excluded): 22a68a0d3ec1e5831917dbaba87c8050b9f25cb4d1be63b9902639a1b427257c
-Indexed files: 3414
+Base HEAD: b21ca0c24d9473ae649963c04ecfa927e8b75086
+Source-index SHA-256 (generated outputs excluded): 2463d9d410cc153d28ef8753abc2d6b614ee40a18a77a51540abd41527a9ed66
+Indexed files: 3416
 
 .
 ├── .github
 │   ├── workflows
 │   │   ├── auto-merge-ready.yml
 │   │   ├── dependabot-auto-merge.yml
+│   │   ├── pages.yml
 │   │   ├── quality.yml
 │   │   └── README.md
 │   ├── dependabot.yml
@@ -714,6 +715,7 @@ Indexed files: 3414
 │   ├── build_lessons.py
 │   ├── build_showcase.py
 │   ├── check_typescript_syntax.mjs
+│   ├── export_showcase.py
 │   ├── fetch_python_runtime.py
 │   ├── learning_intake.py
 │   ├── netlify-ignore.mjs
