@@ -119,3 +119,6 @@ CLAUDE.local.md
 /assets/course/lab/runtime/
 /python-demo/runtime/
 /react/
+
+# Allowlisted public demo bundle
+/_site/
