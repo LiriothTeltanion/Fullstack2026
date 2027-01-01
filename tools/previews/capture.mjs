@@ -16,7 +16,8 @@ import sharp from "sharp";
 
 const ROOT = path.resolve(import.meta.dirname, "../..");
 const SIZE = { width: 720, height: 450 };
-const CLIP = { width: 480, height: 300 };
+const PREVIEWS = path.join(ROOT, "assets/course/previews");
+const CLIP_LIMIT = 200_000;
 const TYPES = {
   ".html": "text/html",
   ".js": "text/javascript",
@@ -190,8 +191,54 @@ export function kindOf({ href, label }) {
   return label.startsWith("TypeScript") ? "typescript" : "react";
 }
 
+const duration = delays => delays.reduce((sum, ms) => sum + ms, 0);
+
+// Keep the rhythm of each recipe. Allow time to read the setup and the answer,
+// rather than looping a short sequence twice or changing the exercise itself.
+function pace(frames, minimum) {
+  const beats = frames.map(({ delay }) => delay);
+  const total = duration(beats);
+  const length = Math.max(minimum, Math.min(14_000, Math.max(8_000, total * 1.45)));
+  let cursor = 0;
+  let previous = 0;
+  return beats.map(ms => {
+    cursor += ms;
+    const boundary = Math.round((cursor / total) * length);
+    const hold = boundary - previous;
+    previous = boundary;
+    return hold;
+  });
+}
+
+async function encodeClip(frames, minimum) {
+  const delay = pace(frames, minimum);
+  // Keep the original dimensions whenever possible. Limit memory per worker:
+  // only one size is prepared at a time, and each input is resized once per size.
+  for (const [width, qualities] of [[480, [82, 70, 58]], [416, [64, 52]], [384, [54, 44]]]) {
+    const small = [];
+    for (const { image } of frames) {
+      small.push(await sharp(image).resize(width, width * 5 / 8).png().toBuffer());
+    }
+    if (small.every(image => image.equals(small[0]))) throw new Error("No visible change");
+    for (const quality of qualities) {
+      const clip = await sharp(small, { join: { animated: true } })
+        .webp({ quality, effort: 5, loop: 0, delay })
+        .toBuffer();
+      if (clip.length >= CLIP_LIMIT) continue;
+      const decoded = sharp(clip, { animated: true });
+      const { pages = 1, delay: actual = [] } = await decoded.metadata();
+      if (pages < 2 || duration(actual) < Math.max(8_000, minimum)) continue;
+      // Confirm visible movement survives compression, not just an ANIM header.
+      const pixels = await decoded.removeAlpha().raw().toBuffer();
+      const stride = pixels.length / pages;
+      if (!pixels.subarray(0, -stride).equals(pixels.subarray(stride))) return clip;
+    }
+  }
+  throw new Error("Could not preserve motion and duration within the 200 KB clip budget");
+}
+
 /** Run one exercise and return its still (and its clip, when the steps film one). */
-export async function capture(browser, base, demo, step) {
+export async function capture(browser, base, demo, step, options = {}) {
   const kind = KINDS[kindOf(demo)];
   const [viewWidth, viewHeight] = step.viewport ?? [1100, 900];
   const context = await browser.newContext({
@@ -240,22 +287,38 @@ export async function capture(browser, base, demo, step) {
     const frame = async (delay = 700) => {
       frames.push({ image: await shot(), delay });
     };
+    // Opening and settled frames are optional: a recipe may scroll an iframe or
+    // create its target only after an interaction. Never suppress errors in its
+    // explicit action frames or in the required result screenshot.
+    const extraFrame = async delay => {
+      if (!(await page.locator(target).first().isVisible())) return;
+      try {
+        await frame(delay);
+      } catch (error) {
+        if (!/Clipped area is either empty or outside the resulting image/.test(error.message))
+          throw error;
+      }
+    };
     if (step.find) await kind.scroll(page, step);
+    if (options.film) await extraFrame(900);
+    const setupFrames = frames.length;
     if (step.run) await step.run({ page, app, frame });
+    if (options.film && frames.length === setupFrames) throw new Error("Missing action frames");
+    if (kind === KINDS.lab && !step.expectsError &&
+        await page.locator("#status").getAttribute("data-error") === "true")
+      throw new Error("Lab reported an error: " + await text(page, "answer"));
+    const result = await shot();
+    if (frames.length) {
+      frames.push({ image: result, delay: 500 });
+      await page.waitForTimeout(350);
+      await extraFrame(1_300);
+    }
     if (errors.length && !step.expectsError) throw new Error(errors.join("; "));
-    const still = await sharp(await shot())
+    const still = options.clipsOnly ? undefined : await sharp(result)
       .resize(SIZE)
       .webp({ quality: step.quality ?? 78, effort: 6 })
       .toBuffer();
-    let clip;
-    if (frames.length) {
-      const small = await Promise.all(
-        frames.map(({ image }) => sharp(image).resize(CLIP).png().toBuffer())
-      );
-      clip = await sharp(small, { join: { animated: true } })
-        .webp({ quality: 58, effort: 6, loop: 0, delay: frames.map(entry => entry.delay) })
-        .toBuffer();
-    }
+    const clip = frames.length ? await encodeClip(frames, options.minimum ?? 0) : undefined;
     return { still, clip };
   } finally {
     await context.close();
@@ -265,33 +328,43 @@ export async function capture(browser, base, demo, step) {
 export const launch = () =>
   chromium.launch(
     process.env.CHROME_PATH
-      ? { executablePath: process.env.CHROME_PATH, args: ["--no-sandbox", "--hide-scrollbars"] }
+      ? { executablePath: process.env.CHROME_PATH, args: ["--hide-scrollbars"] }
       : { channel: "chrome", args: ["--hide-scrollbars"] }
   );
 
 if (process.argv[1] === import.meta.filename) {
-  const only = process.argv[2] ?? "";
-  const out = process.env.PREVIEW_OUT ?? path.join(ROOT, "assets/course/previews");
+  const args = process.argv.slice(2);
+  const clipsOnly = args.includes("--clips-only");
+  const only = args.find(arg => !arg.startsWith("--")) ?? "";
+  const out = process.env.PREVIEW_OUT ?? PREVIEWS;
   const demos = JSON.parse(fs.readFileSync(path.join(ROOT, "assets/course/demos.json"), "utf8"));
   const steps = await loadSteps();
-  const queue = Object.keys(demos).filter(folder => folder.includes(only) && steps[folder]);
+  const art = JSON.parse(fs.readFileSync(path.join(ROOT, "assets/course/art.json"), "utf8"));
+  const queue = Object.keys(demos).filter(folder =>
+    folder.includes(only) && (clipsOnly ? art[folder]?.clip === true : steps[folder])
+  );
   const total = queue.length;
   const server = await serve();
   const base = `http://127.0.0.1:${server.address().port}/`;
   const browser = await launch();
   const failed = [];
   fs.mkdirSync(out, { recursive: true });
-  const art = JSON.parse(fs.readFileSync(path.join(ROOT, "assets/course/art.json"), "utf8"));
   const worker = async () => {
     while (queue.length) {
       const folder = queue.shift();
       try {
-        const { still, clip } = await capture(browser, base, demos[folder], steps[folder]);
-        fs.writeFileSync(path.join(out, art[folder].id + ".webp"), still);
-        if (clip) fs.writeFileSync(path.join(out, art[folder].id + ".clip.webp"), clip);
-        console.log(
-          `ok   ${folder}  ${still.length >> 10} KB${clip ? ` + clip ${clip.length >> 10} KB` : ""}`
-        );
+        const { id, clip: film } = art[folder];
+        const name = id + ".clip.webp";
+        const original = path.join(PREVIEWS, name);
+        if (clipsOnly && !fs.existsSync(original)) throw new Error("Missing original clip");
+        const prior = film && fs.existsSync(original) ? await sharp(original).metadata() : {};
+        const { still, clip } = await capture(browser, base, demos[folder], steps[folder], {
+          film, clipsOnly, minimum: duration(prior.delay ?? []),
+        });
+        if (still) fs.writeFileSync(path.join(out, id + ".webp"), still);
+        if (clip) fs.writeFileSync(path.join(out, name), clip);
+        const sizes = [still, clip].filter(Boolean).map(data => (data.length >> 10) + " KB");
+        console.log(`ok   ${folder}  ${sizes.join(" + ")}`);
       } catch (error) {
         failed.push(folder);
         console.log(`FAIL ${folder}: ${error.message.split("\n").slice(0, 3).join(" ")}`);

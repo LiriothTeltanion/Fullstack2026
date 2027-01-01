@@ -152,6 +152,7 @@ export default {
       for (const colour of ["Red", "Yellow", "Green", "Blue", "Cyan"]) {
         await page.getByLabel("Text colour").selectOption(colour);
         await press(page, "Run module");
+        await expect(page, "Running Task 2");
         await frame(700);
       }
     },
@@ -235,6 +236,7 @@ export default {
       for (const colour of ["Cyan", "Green", "Red", "Yellow"]) {
         await page.getByLabel("Text colour").selectOption(colour);
         await press(page, "Run module");
+        await expect(page, "NPM Beginner");
         await frame(800);
       }
     },
