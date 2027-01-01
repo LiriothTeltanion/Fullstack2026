@@ -450,9 +450,9 @@ footer { border-top: 1px solid var(--line); padding: 24px 0 40px; color: var(--m
   <div class="wrap">
     <p>Kevin Cusnir · <a href="https://github.com/LiriothTeltanion">@LiriothTeltanion</a> · <a href="{{REPO}}">Fullstack2026 on GitHub</a></p>
     <nav class="project-links" aria-label="Kevin Cusnir’s projects and links">
-      <a href="https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/links/" lang="en" hreflang="en">All projects</a>
-      <a href="https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/es/links/" lang="es" hreflang="es">Todos los proyectos</a>
-      <a href="https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/he/links/" lang="he" hreflang="he" dir="rtl">כל הפרויקטים</a>
+      <a href="https://kevincusnir.com/links/" lang="en" hreflang="en">All projects</a>
+      <a href="https://kevincusnir.com/es/links/" lang="es" hreflang="es">Todos los proyectos</a>
+      <a href="https://kevincusnir.com/he/links/" lang="he" hreflang="he" dir="rtl">כל הפרויקטים</a>
       <a href="https://linktr.ee/kevincusnir">Linktree</a>
     </nav>
     <p>Built with AI-assisted tooling; I reviewed, tested and can explain every change.</p>
