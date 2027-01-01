@@ -1,9 +1,9 @@
 # Canonical Exercise Catalog
 
-> Regenerated from the exact Git index on `2026-12-28` by `tools/refresh_structure_catalogs.py`.
+> Regenerated from the exact Git index on `2027-01-01` by `tools/refresh_structure_catalogs.py`.
 
-- Base HEAD: `0d3bbdb4f47bee702a81dc504be13f39e420d99e`
-- Source-index fingerprint: `sha256:978f5bd9b63a8de8f3b8cf27dc50ef95bdbff61f4aeb3b27898282e02ec8904c` (generated outputs excluded)
+- Base HEAD: `4a6a8fe1def3594f88c6787fd3bc6f334a711737`
+- Source-index fingerprint: `sha256:705588de4f20d6c891101882d6d55bd04a075afc8c909c30aae48b952972e32f` (generated outputs excluded)
 
 This catalog proves repository presence and path integrity only. It does not prove that an exercise runs, that Kevin can explain it, or that it is mastered or portfolio-ready.
 

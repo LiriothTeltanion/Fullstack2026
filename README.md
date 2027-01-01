@@ -6,40 +6,33 @@
 
 [![CI](https://img.shields.io/github/actions/workflow/status/LiriothTeltanion/Fullstack2026/quality.yml?branch=main&label=CI&logo=githubactions&logoColor=white)](https://github.com/LiriothTeltanion/Fullstack2026/actions/workflows/quality.yml)
 [![Live](https://img.shields.io/badge/live-exercise%20showcase-0e7490?logo=googlechrome&logoColor=white)](https://kevincusnir.netlify.app)
-[![Latest release](https://img.shields.io/github/v/release/LiriothTeltanion/Fullstack2026?label=release&logo=github&color=2563eb)](https://github.com/LiriothTeltanion/Fullstack2026/releases/latest)
-[![License: MIT](https://img.shields.io/badge/license-MIT-475569?logo=opensourceinitiative&logoColor=white)](LICENSE)
-[![Repository size](https://img.shields.io/github/repo-size/LiriothTeltanion/Fullstack2026?label=repo%20size&logo=github&color=7c3aed)](https://github.com/LiriothTeltanion/Fullstack2026)
-[![Last commit](https://img.shields.io/github/last-commit/LiriothTeltanion/Fullstack2026?logo=git&logoColor=white&color=ea580c)](https://github.com/LiriothTeltanion/Fullstack2026/commits/main)
 
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
-![Redux](https://img.shields.io/badge/Redux-764ABC?logo=redux&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-5FA04E?logo=nodedotjs&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
+### Fullstack2026 · Kevin Cusnir
 
-### My full-stack bootcamp: exercises, mini-projects and the tooling that keeps them tidy
+I wrote these exercises, mini-projects and tests during fourteen weeks of full-stack coursework at Developers Institute.
 
-**Python · OOP · JavaScript · DOM · Async/Await · TypeScript · SQL · Node.js · React · Redux · Authentication · Final Project**
+**[Run Python](https://kevincusnir.netlify.app/python-demo/index.html?exercise=Week1Python%2FRemoteLearningPython%2FExercises%2FFibonacci)** · **[Query PostgreSQL](https://kevincusnir.netlify.app/lab.html?folder=Week6DatabasesAndNodejs%2FDay3DatabaseConcepts2%2FDailyChallenge%2FItemsAndOrders)** · **[Try React](https://kevincusnir.netlify.app/react/lab-45/index.html)**
 
-<sub>Repository presentation version <strong>1.2.0</strong></sub>
+[All 277 demos](https://kevincusnir.netlify.app/code.html?demos=1) · [My portfolio](https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/en/) · [Español](#es) · [עברית](#he)
 
 </div>
 
----
+## Three exercises you can run in a browser
+
+1. **[Python · Fibonacci](https://kevincusnir.netlify.app/python-demo/index.html?exercise=Week1Python%2FRemoteLearningPython%2FExercises%2FFibonacci)** — Enter `7` and choose **Run Python**. The list ends in `8`. Try `8` for a final value of `13`. Compare the [loop and memoized recursion](Week1Python/RemoteLearningPython/Exercises/Fibonacci/fibonacci.py) with the [first-click test](tests/js/python_lab.test.mjs). The first run downloads about 14 MB.
+2. **[PostgreSQL · Order totals](https://kevincusnir.netlify.app/lab.html?folder=Week6DatabasesAndNodejs%2FDay3DatabaseConcepts2%2FDailyChallenge%2FItemsAndOrders)** — Choose **Run SQL**. Two sets of strings at 35.00 plus a capo at 49.90 total `119.90`. Order 3 totals `62.00`. A missing order returns `0`, while another customer's order returns `NULL`. See how the [two functions](Week6DatabasesAndNodejs/Day3DatabaseConcepts2/DailyChallenge/ItemsAndOrders/items_and_orders.sql) handle those cases.
+3. **[React · Calculator](https://kevincusnir.netlify.app/react/lab-45/index.html)** — Add `0.1` and `0.2` to get `0.3`. Try dividing by zero. The error leaves the previous result in the history. Follow the [form](Week8React/Day4MiniProject/DailyChallenge/Calculator/src/App.jsx) to the [calculation](Week8React/Day4MiniProject/DailyChallenge/Calculator/src/utils/calculate.js) and its [precision and error tests](Week8React/Day4MiniProject/DailyChallenge/Calculator/tests/calculate.test.js).
 
 ## At a glance
 
-| | |
+| Area | What to explore |
 |---|---|
-| **What it is** | My code from the Developers Institute full-stack course: fourteen weeks, from Python to React and Redux. |
+| **Course** | [Fourteen weeks of code](#-the-course-journey), from Python to React and Redux. |
 | **Try it** | [277 interactive demos](https://kevincusnir.netlify.app/code.html?demos=1) · [Exercise showcase](https://kevincusnir.netlify.app) · [Weather app](https://fullstack2026-herolo.onrender.com/) · [Storytelling app](https://fullstack2026-storytelling.onrender.com/) |
-| **My part** | The exercise solutions, mini-projects and their tests. |
 | **Practice** | [49 hands-on labs](https://kevincusnir.netlify.app/live-labs.html) · [Run 34 Node projects locally](tools/live-labs/) · [See sample results](tools/live-labs/#how-to-inspect-a-result) |
 | **Built with** | Python, JavaScript, TypeScript, React, Redux Toolkit, Node.js, Express and PostgreSQL. |
 | **Checks** | More than 100 test files, linting, type checks and a repository audit in GitHub Actions. |
-| **Limits** | This is coursework, not one product. The demos run on a free host and can take a minute to wake up. |
+| **Limits** | The weather and storytelling apps can take a minute to wake up on their free host. |
 
 ## See it in action
 
@@ -52,16 +45,15 @@
 
 Recorded on the live site on 27 December 2026.
 
-### Try two exercises on your phone
+### On your phone
 
-Start in the library or tap a screenshot to open the corresponding page.
+[Open the demo library](https://kevincusnir.netlify.app/code.html?demos=1), choose **All demos**, search for `Fibonacci` and tap **Open**. Each screenshot also opens the page it shows.
 
-| [1 · Find a demo](https://kevincusnir.netlify.app/code.html?demos=1) | [2 · Run Fibonacci](https://kevincusnir.netlify.app/python-demo/index.html?exercise=Week1Python%2FRemoteLearningPython%2FExercises%2FFibonacci) | [3 · Check an order total](https://kevincusnir.netlify.app/lab.html?folder=Week6DatabasesAndNodejs%2FDay3DatabaseConcepts2%2FDailyChallenge%2FItemsAndOrders) |
-|---|---|---|
-| Choose **All demos**, search for `Fibonacci` and tap **Open**. | Enter `7` and tap **Run Python** once. The seventh number is `8`. | Tap **Run SQL**. Compare the first two totals, `119.90` and `62.00`. |
-| [<img src="assets/readme/screens/mobile-source-library.jpg" width="248" alt="Source library on a phone with All demos selected and 277 results">](https://kevincusnir.netlify.app/code.html?demos=1) | [<img src="assets/readme/screens/mobile-fibonacci.jpg" width="248" alt="Python output for input 7 showing the sequence 0, 1, 1, 2, 3, 5, 8">](https://kevincusnir.netlify.app/python-demo/index.html?exercise=Week1Python%2FRemoteLearningPython%2FExercises%2FFibonacci) | [<img src="assets/readme/screens/mobile-order-totals.jpg" width="248" alt="PostgreSQL results showing order 1 at 119.90 and order 3 at 62.00">](https://kevincusnir.netlify.app/lab.html?folder=Week6DatabasesAndNodejs%2FDay3DatabaseConcepts2%2FDailyChallenge%2FItemsAndOrders) |
-
-The first Python run downloads about 14 MB. To try a different result, change the input to `8` and predict the next number before running again.
+<p align="center">
+  <a href="https://kevincusnir.netlify.app/code.html?demos=1"><img src="assets/readme/screens/mobile-source-library.jpg" width="31%" alt="Source library on a phone with All demos selected and 277 results"></a>
+  <a href="https://kevincusnir.netlify.app/python-demo/index.html?exercise=Week1Python%2FRemoteLearningPython%2FExercises%2FFibonacci"><img src="assets/readme/screens/mobile-fibonacci.jpg" width="31%" alt="Python output for input 7 showing the sequence 0, 1, 1, 2, 3, 5, 8"></a>
+  <a href="https://kevincusnir.netlify.app/lab.html?folder=Week6DatabasesAndNodejs%2FDay3DatabaseConcepts2%2FDailyChallenge%2FItemsAndOrders"><img src="assets/readme/screens/mobile-order-totals.jpg" width="31%" alt="PostgreSQL results showing order 1 at 119.90 and order 3 at 62.00"></a>
+</p>
 
 ---
 
@@ -117,7 +109,7 @@ The [course map](.learning/course-map.yml) lists every week and day, and the [di
 | [⚛️ Week 8](Week8React/) | React | React components, hooks and mini projects |
 | [🔁 Week 9](Week9Redux/) | Redux | Redux Toolkit apps |
 | [🛡️ Week 10](Week10AdvancedTypeScriptAndAuthentication/) | Advanced TypeScript and Authentication | TypeScript + React, JWT auth, projects |
-| [🛠️ Week 11](Week11FinalProject/) | Final Project | Ivrit Sheli scope submitted for instructor review |
+| [🛠️ Week 11](Week11FinalProject/) | Final Project | [Ivrit Sheli vocabulary review module proposal](Week11FinalProject/Day1FinalProjectScope/ProjectScope/SCOPE.md) |
 | [🚀 Week 12](Week12FinalProject/) | Final Project | Capstone starter and Demo Day |
 | [🎨 Week 13](Week13WebDevelopmentBasics/) | Web Development Basics (self-learning) | HTML, CSS, Bootstrap pages |
 | [🎓 Week 14](Week14MoreTopicsAndInterviews/) | More Topics and Interview Prep | S3, JWT, deployment, React mini-projects and interview assignments |
@@ -282,6 +274,14 @@ The browser labs use temporary accounts, in-memory stores, local request dispatc
 
 ## 🧬 Technology constellation
 
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
+![Redux](https://img.shields.io/badge/Redux-764ABC?logo=redux&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-5FA04E?logo=nodedotjs&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
+
 <p align="center">
   <img src="./assets/readme/hero/stack-galaxy.svg" width="100%" alt="Technology constellation connecting Python, OOP, HTML and CSS, JavaScript, TypeScript, SQL, Node.js and testing, the technologies used in this repository.">
 </p>
@@ -329,6 +329,13 @@ To log the next exercise in my own words, I use the small intake tool (`npm run 
 
 ## 🧪 Quality and testing
 
+<sub>Repository presentation version <strong>1.2.0</strong></sub>
+
+[![Latest release](https://img.shields.io/github/v/release/LiriothTeltanion/Fullstack2026?label=release&logo=github&color=2563eb)](https://github.com/LiriothTeltanion/Fullstack2026/releases/latest)
+[![License: MIT](https://img.shields.io/badge/license-MIT-475569?logo=opensourceinitiative&logoColor=white)](LICENSE)
+[![Repository size](https://img.shields.io/github/repo-size/LiriothTeltanion/Fullstack2026?label=repo%20size&logo=github&color=7c3aed)](https://github.com/LiriothTeltanion/Fullstack2026)
+[![Last commit](https://img.shields.io/github/last-commit/LiriothTeltanion/Fullstack2026?logo=git&logoColor=white&color=ea580c)](https://github.com/LiriothTeltanion/Fullstack2026/commits/main)
+
 | Command | What it does |
 |---|---|
 | `npm test` | Runs the Python and JavaScript test suites |
@@ -339,7 +346,7 @@ To log the next exercise in my own words, I use the small intake tool (`npm run 
 | `npm run format` / `npm run format:check` | Prettier for JavaScript and TypeScript |
 | `npm run intake:check` | Validates the exercise intake queue |
 
-GitHub Actions ([quality.yml](.github/workflows/quality.yml)) runs these on every push and pull request, and Dependabot keeps npm and Actions dependencies current. The scripts behind the commands are described in [tools/](tools/).
+The [GitHub Actions workflow](.github/workflows/quality.yml) checks pull requests, pushes to `main` and version tags. It uses the lint baseline and checks formatting without rewriting files. Dependabot proposes dependency updates. The scripts behind the commands are described in [tools/](tools/).
 
 Before committing I run:
 
@@ -398,19 +405,29 @@ Conventions: folder names stay ASCII PascalCase (icons live only in display titl
 
 ## 🌍 Multilingual summary
 
-<details>
-<summary><strong>🇻🇪 Resumen en español</strong></summary>
+<a id="es"></a>
+
+### 🇻🇪 Resumen en español
+
+[Mi portafolio](https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/) · [Python](https://kevincusnir.netlify.app/python-demo/index.html?exercise=Week1Python%2FRemoteLearningPython%2FExercises%2FFibonacci) · [PostgreSQL](https://kevincusnir.netlify.app/lab.html?folder=Week6DatabasesAndNodejs%2FDay3DatabaseConcepts2%2FDailyChallenge%2FItemsAndOrders) · [React](https://kevincusnir.netlify.app/react/lab-45/index.html)
+
+En la calculadora, suma `0.1` y `0.2`. Luego divide entre cero y comprueba que el error no se guarda en el historial. [Ver las pruebas](Week8React/Day4MiniProject/DailyChallenge/Calculator/tests/calculate.test.js).
 
 `Fullstack2026` es mi repositorio del bootcamp full-stack de Developers Institute y la base de mi portafolio. Las semanas 1–6 tienen mis ejercicios y proyectos de Python, programación orientada a objetos, JavaScript, DOM, asincronía, TypeScript, SQL y Node.js. Las semanas 7–14 cubren Node.js, React, Redux, TypeScript, autenticación, el proyecto final, HTML/CSS y despliegue, con los ejercicios opcionales incluidos.
 
-</details>
+<a id="he"></a>
 
-<details>
-<summary><strong>🇮🇱 סיכום בעברית</strong></summary>
+<div dir="rtl">
 
-`Fullstack2026` הוא המאגר שלי מהבוטקמפ Full-Stack של Developers Institute והבסיס לתיק העבודות שלי. שבועות 1–6 כוללים את התרגילים והפרויקטים שלי ב-Python, תכנות מונחה עצמים, JavaScript, DOM, TypeScript, SQL ו-Node.js. שבועות 7–14 כוללים Node.js, ‏React, ‏Redux, ‏TypeScript, אימות משתמשים, פרויקט הגמר, HTML/CSS ופריסה, כולל תרגילי הרשות.
+### 🇮🇱 סיכום בעברית
 
-</details>
+[תיק העבודות שלי](https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/he/) · [פייתון](https://kevincusnir.netlify.app/python-demo/index.html?exercise=Week1Python%2FRemoteLearningPython%2FExercises%2FFibonacci) · [שאילתת SQL](https://kevincusnir.netlify.app/lab.html?folder=Week6DatabasesAndNodejs%2FDay3DatabaseConcepts2%2FDailyChallenge%2FItemsAndOrders) · [מחשבון React](https://kevincusnir.netlify.app/react/lab-45/index.html)
+
+במחשבון חברו את `0.1` ואת `0.2`. אחר כך נסו לחלק באפס ובדקו שהשגיאה לא נשמרת בהיסטוריה. [לבדיקות של המחשבון](Week8React/Day4MiniProject/DailyChallenge/Calculator/tests/calculate.test.js).
+
+המאגר `Fullstack2026` מרכז את התרגילים והפרויקטים שלי מקורס הפיתוח של Developers Institute. שבועות 1–6 כוללים את התרגילים והפרויקטים שלי ב-Python, תכנות מונחה עצמים, JavaScript, DOM, TypeScript, SQL ו-Node.js. שבועות 7–14 כוללים Node.js, ‏React, ‏Redux, ‏TypeScript, אימות משתמשים, פרויקט הגמר, HTML/CSS ופריסה, כולל תרגילי הרשות.
+
+</div>
 
 ---
 
