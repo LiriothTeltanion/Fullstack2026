@@ -41,4 +41,3 @@ test("Netlify only skips metadata-only production diffs", () => {
     rmSync(cwd, { recursive: true, force: true });
   }
 });
-

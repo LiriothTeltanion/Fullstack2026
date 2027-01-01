@@ -16,4 +16,3 @@ if (CONTEXT === "production" && sha.test(previous ?? "") && sha.test(current ?? 
   // Git errors (e.g. shallow history) also trigger the build.
   if (!diff.error && diff.status === 0) process.exitCode = 0;
 }
-
