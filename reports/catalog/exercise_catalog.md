@@ -2,8 +2,8 @@
 
 > Regenerated from the exact Git index on `2027-01-01` by `tools/refresh_structure_catalogs.py`.
 
-- Base HEAD: `329ba4e05fb0cc57aae747abba9c30b079da7b85`
-- Source-index fingerprint: `sha256:625adb8062430afde5dd4b761c9e969ad98ec4ab7730c91417a1c5cec7ddfa25` (generated outputs excluded)
+- Base HEAD: `376e22d7f86f9b38e74ae3ce04eb5569698151ca`
+- Source-index fingerprint: `sha256:e0ea16d71b5b78355bd113a707e6ad0f2e4b9f766cb5648f5247a3a8941eed3d` (generated outputs excluded)
 
 This catalog proves repository presence and path integrity only. It does not prove that an exercise runs, that Kevin can explain it, or that it is mastered or portfolio-ready.
 

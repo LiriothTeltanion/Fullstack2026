@@ -451,7 +451,7 @@ footer { border-top: 1px solid var(--line); padding: 24px 0 40px; color: var(--m
 body { background-image: radial-gradient(850px 530px at 78% -12%,#15568b42,transparent 74%), linear-gradient(#12294642 1px,transparent 1px),linear-gradient(90deg,#12294642 1px,transparent 1px); background-size:auto,40px 40px,40px 40px; background-attachment:scroll; }
 .wrap { width:min(1240px, calc(100% - 48px)); }
 .hero { text-align:left; padding:30px 0 24px; }
-.hero-frame { position:relative; display:grid; grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr); align-items:center; gap:8px; padding:clamp(24px,4.2vw,56px); border-radius:28px; border:1px solid #385f81; background:linear-gradient(125deg,#0c1e34 0%,#0e2843 56%,#101f39 100%); box-shadow:0 18px 68px #0005,inset 0 1px #8bc9ff26; }
+.hero-frame { position:relative; display:grid; grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr); align-items:center; gap:8px; padding:clamp(24px,4.2vw,56px); border-radius:28px; border:1px solid #385f81; background:linear-gradient(125deg,#0c1e34 0%,#0e2843 56%,#101f39 100%); box-shadow:0 18px 68px #0005,inset 0 1px #8bc9ff26; }
 .signature { display:flex; align-items:center; gap:10px; font-size:.7rem; letter-spacing:.11em; font-weight:750; color:#b8cfe8; margin-bottom:28px; }
 .brand-mark { display:grid; place-items:center; min-width:36px; height:36px; border:1px solid #5e9ccb; border-radius:10px; color:#a6edfb; letter-spacing:.03em; font-weight:850; font-size:1rem; background:linear-gradient(135deg,#28517a,#0e253e); }
 .brand-dot { color:#74d6f4; padding:0 .25em; }
@@ -465,7 +465,18 @@ body { background-image: radial-gradient(850px 530px at 78% -12%,#15568b42,trans
 .library a:hover { box-shadow:0 6px 20px #62d9ff30; }
 .archive-links { display:flex; flex-wrap:wrap; gap:8px 20px; }
 .source-repo { display:inline-block; font-size:.84rem; color:#bfd9f4; text-underline-offset:.2em; }
-.hero-art { min-width:0; }
+.hero-art { min-width:0; width:100%; }
+.reel-screen { display:grid; place-items:center; aspect-ratio:1120/576; background:#081426; border-radius:16px; box-shadow:0 14px 32px #02081070,0 0 0 1px #6097ac; overflow:hidden; }
+.reel-screen > * { grid-area:1/1; }
+.hero-art .reel-screen svg { width:100%; height:100%; max-height:100%; position:absolute; inset:0; }
+.reel-screen { position:relative; }
+.hero-art .reel-screen img { border-radius:0; }
+.reel-screen [hidden],.hero-art .reel-screen svg[hidden] { display:none; }
+.reel-controls { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:6px; margin-top:12px; }
+.reel-controls button,.reel-controls a { font:600 .84rem/1.3 system-ui; padding:10px 12px; min-height:44px; display:inline-flex; align-items:center; color:#cbf5ff; border:1px solid #468797; border-radius:12px; background:#0a2036; cursor:pointer; }
+.reel-controls button[hidden] { display:none; }
+.reel-controls :focus-visible { outline:3px solid #7af9dc; outline-offset:3px; }
+.reel-controls :hover { background:#143559; }
 .hero-art svg { width:100%; height:auto; display:block; }
 .stats { display:grid; grid-template-columns:repeat(auto-fit,minmax(180px,1fr)); gap:10px; margin:15px 0 22px; }
 .stats li { border-radius:16px; background:linear-gradient(120deg,#10263f,#0c1c30); padding:14px 19px; display:flex; flex-direction:column; align-items:flex-start; border-color:#315479; font-weight:650; font-size:.83rem; color:#b9d3eb; }
@@ -569,8 +580,10 @@ footer { background:#071426; border-color:#2e4a66; padding:30px 0; }
     <div class="archive-links"><a class="source-repo" href="{{REPO}}">Original GitHub repository <span aria-hidden="true">&nearr;</span></a>
     <a class="source-repo" href="code.html?demos=1">Runnable source library <span aria-hidden="true">&nearr;</span></a></div>
   </div>
-  <div class="hero-art" aria-hidden="true">
-    <svg viewBox="0 0 540 390" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <div class="hero-art">
+    <div class="reel-screen" id="reel-screen">
+    <img id="demo-reel" width="1120" height="576" hidden alt="A 30-second tour of pixel drawing, a calculator, task API, tic-tac-toe and a sales dashboard.">
+    <svg id="course-orbit" aria-hidden="true" viewBox="0 0 540 390" fill="none" xmlns="http://www.w3.org/2000/svg">
       <defs>
         <linearGradient id="route" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#60a5fa"/><stop offset="1" stop-color="#6ee7d4"/></linearGradient>
         <radialGradient id="core"><stop stop-color="#58d1ff" stop-opacity=".28"/><stop offset="1" stop-color="#0c1e40" stop-opacity="0"/></radialGradient>
@@ -612,6 +625,11 @@ footer { background:#071426; border-color:#2e4a66; padding:30px 0; }
       </g>
       <text x="270" y="355" fill="#b4d5f2" font-family="Segoe UI, sans-serif" font-size="10" letter-spacing="3" text-anchor="middle">14 WEEKS &nbsp; / &nbsp; ONE JOURNEY</text>
     </svg>
+    </div>
+    <div class="reel-controls">
+      <button type="button" hidden id="reel-switch" aria-controls="reel-screen">Play reel · 30 s</button>
+      <a href="assets/course/demo-reel.gif" target="_blank" rel="noopener">Full size ↗</a>
+    </div>
   </div>
 </header>
   <ul class="stats">
@@ -672,6 +690,34 @@ footer { background:#071426; border-color:#2e4a66; padding:30px 0; }
 <script src="assets/course/previews.js"></script>
 <script>
 (() => {
+  const reel = document.getElementById("demo-reel");
+  const orbit = document.getElementById("course-orbit");
+  const toggle = document.getElementById("reel-switch");
+  const reduced = matchMedia("(prefers-reduced-motion: reduce)");
+  function renderReel(play) {
+    if (play) reel.src = "assets/course/demo-reel.gif";
+    else reel.removeAttribute("src");
+    reel.hidden = !play;
+    orbit.toggleAttribute("hidden", play);
+    toggle.textContent = play ? "Stop reel · Show map" : "Play reel · 30 s";
+  }
+  reel.addEventListener("error", () => {
+    if (!reel.hidden) renderReel(false);
+  });
+  toggle.hidden = false;
+  toggle.addEventListener("click", () => renderReel(reel.hidden));
+  reduced.addEventListener("change", () => {
+    if (reduced.matches) renderReel(false);
+  });
+  renderReel(!reduced.matches && !navigator.connection?.saveData &&
+    localStorageMotionAllowed());
+  function localStorageMotionAllowed() {
+    try { return localStorage.getItem("fullstack2026-moving-previews") !== "off"; }
+    catch { return true; }
+  }
+  document.getElementById("moving-previews").addEventListener("click", event => {
+    if (event.currentTarget.getAttribute("aria-pressed") === "false") renderReel(false);
+  });
   const cards = [...document.querySelectorAll(".card")];
   const weeks = [...document.querySelectorAll(".week")];
   const days = [...document.querySelectorAll(".day")];
