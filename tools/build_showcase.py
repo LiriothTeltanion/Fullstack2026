@@ -142,6 +142,28 @@ def demo_routes(repo: Path) -> dict[str, dict]:
             routes[folder] = {"href": href, "label": label}
     return routes
 
+
+def card_art(repo: Path, folders: set[str]) -> dict[str, dict]:
+    """Every exercise has its own icon and its own picture, taken while it runs."""
+    art = json.loads((repo / "assets/course/art.json").read_text(encoding="utf-8"))
+    if set(art) != folders:
+        raise ValueError(f"Exercises without art, or art without exercise: {sorted(set(art) ^ folders)}")
+    if len({entry["id"] for entry in art.values()}) != len(art):
+        raise ValueError("Two exercises share an icon and a preview.")
+    for folder, entry in art.items():
+        name = entry["id"]
+        if not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", name):
+            raise ValueError(f"Invalid art id: {name}")
+        if not entry["subject"].strip() or not entry["alt"].strip():
+            raise ValueError(f"Describe the picture of {folder}")
+        for file in (f"icons/{name}.svg", f"previews/{name}.webp"):
+            if not (repo / "assets/course" / file).is_file():
+                raise FileNotFoundError(f"{folder}: assets/course/{file}")
+        if entry["clip"] != (repo / f"assets/course/previews/{name}.clip.webp").is_file():
+            raise ValueError(f"Clip entry and file disagree: {folder}")
+    return art
+
+
 def collect(repo: Path) -> dict:
     files = tracked_files(repo)
     display = json.loads((repo / ".learning/display-map.json").read_text(encoding="utf-8"))
@@ -153,6 +175,7 @@ def collect(repo: Path) -> dict:
     by_day = {day["path"]: day for week in weeks for day in week["days"]}
     total = demos = todo = 0
     routes = demo_routes(repo)
+    art = card_art(repo, set(routes))
     for readme in sorted(f for f in files if f.startswith("Week") and f.endswith("/README.md")):
         text = (repo / readme).read_text(encoding="utf-8")
         is_todo = "**Status:** to do" in text
@@ -196,6 +219,7 @@ def collect(repo: Path) -> dict:
                     "demo": True,
                     "original": has_demo,
                     "lab": routes.pop(folder),
+                    "art": art[folder],
                     "needs_key": any(f.startswith(folder + "/") and f.endswith("config.example.js") for f in files),
                 }
             )
@@ -213,10 +237,15 @@ def collect(repo: Path) -> dict:
 
 
 def render_card(item: dict) -> str:
+    art = item.get("art")
     title = item["name"] or item["kind"]
-    subtitle = item["kind"] if item["name"] else ""
+    # "Exercises XP" repeats on most days, so those cards say what the exercise is about.
+    subtitle = item["kind"] if item["name"] else art["subject"] if art else ""
     tags = "".join(f'<li class="tag">{html.escape(tag)}</li>' for tag in item["tags"])
-    search = " ".join([item["kind"], item["name"], item["intro"], " ".join(item["tags"]), item["path"]]).lower()
+    subject = art["subject"] if art else ""
+    search = " ".join(
+        [item["kind"], item["name"], subject, item["intro"], " ".join(item["tags"]), item["path"]]
+    ).lower()
     filters = " ".join(tag.lower().replace("/", "-").replace(".", "") for tag in item["tags"])
     filters += " todo" if item["todo"] else " done"
     if item["demo"]:
@@ -240,9 +269,22 @@ def render_card(item: dict) -> str:
     folder = quote(item["path"], safe="/")
     links.insert(1, f'<a class="btn local-link" href="code.html?folder={folder}">Browse files</a>')
     css = "card todo-card" if item["todo"] else "card"
+    picture = ""
+    icon = f'<span class="kind-emoji" aria-hidden="true">{item["emoji"]}</span>'
+    if art:
+        clip = f' data-clip="assets/course/previews/{art["id"]}.clip.webp"' if art["clip"] else ""
+        picture = (
+            f'<a class="preview" href="{html.escape(item["lab"]["href"])}" tabindex="-1"{clip}>'
+            f'<img src="assets/course/previews/{art["id"]}.webp" alt="{html.escape(art["alt"])}"'
+            ' width="720" height="450" loading="lazy" decoding="async"></a>'
+        )
+        icon = (
+            f'<img class="card-icon" src="assets/course/icons/{art["id"]}.svg" alt=""'
+            ' width="56" height="56" loading="lazy" decoding="async">'
+        )
     return (
         f'<article class="{css}" data-search="{html.escape(search)}" data-filters="{html.escape(filters)}" data-folder="{html.escape(item["path"])}">'
-        f'<header class="card-head"><span class="kind-emoji" aria-hidden="true">{item["emoji"]}</span>'
+        f'{picture}<header class="card-head">{icon}'
         f'<div><h4>{html.escape(title)}</h4>'
         + (f'<p class="kind">{html.escape(subtitle)}</p>' if subtitle else "")
         + f'</div></header>{body}<div class="actions">{"".join(links)}</div></article>'
@@ -299,6 +341,7 @@ TEMPLATE = """<!doctype html>
 <meta name="description" content="Explore Kevin Cusnir's Developers Institute coursework: fourteen weeks of exercises, source code and interactive browser demos.">
 <meta name="color-scheme" content="dark">
 <link rel="stylesheet" href="assets/course/project-links.css">
+<link rel="stylesheet" href="assets/course/previews.css">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b1029'/%3E%3Ctext x='32' y='42' font-size='28' text-anchor='middle' fill='%2367e8f9' font-family='Segoe UI,Arial' font-weight='800'%3EKC%3C/text%3E%3C/svg%3E">
 <style>
 :root {
@@ -457,8 +500,14 @@ main { padding-top:6px; scroll-margin-top:180px; }
 .card h4 { font-size:1.07rem; line-height:1.27; font-weight:750; overflow-wrap:anywhere; }
 .card-head { gap:11px; align-items:center; }
 .kind-emoji { display:grid; place-items:center; flex:none; width:44px; height:44px; font-size:1.3rem; line-height:1; border-radius:12px; border:1px solid #426685; background:#18334f; }
-.kind-emoji:has(.demo-icon) { background:transparent; border:0; }
-.kind-emoji svg { display:block; width:44px; height:44px; }
+.card-icon { display:block; flex:none; width:56px; height:56px; }
+.card .preview { margin:-17px -17px 2px; border-radius:14px 14px 0 0; border-bottom:1px solid #284969; }
+#result-count { margin-left:0; flex:1; }
+#moving-previews { padding:6px 12px; }
+#moving-previews[aria-pressed="true"] { background:#123a4c; color:#a6f0f8; border-color:#4c93a8; font-weight:650; }
+@media(min-width:1150px){ .chips { flex:1 1 0; } #result-count { flex:none; } }
+#moving-previews::after { content:": off"; }
+#moving-previews[aria-pressed="true"]::after { content:": on"; }
 .kind { color:#9cc5e4; font-size:.76rem; }
 .intro { color:#c4d8e9; font-size:.9rem; line-height:1.6; overflow-wrap:anywhere; }
 .tag { border-color:#365b7c; color:#c0dfff; background:#142c46; font-size:.72rem; }
@@ -497,6 +546,8 @@ footer { background:#071426; border-color:#2e4a66; padding:30px 0; }
   .week h2 { font-size:1.25rem; display:block; }
   .week h2 .count,.week h2 .todo { display:inline-block; vertical-align:middle; margin-left:5px; }
   .card { padding:15px; }
+  .card .preview { margin:-15px -15px 2px; }
+  #result-count { width:auto; }
   .actions .btn-primary { flex:1 0 100%; justify-content:center; }
 }
 @media(prefers-reduced-motion:reduce){ * { scroll-behavior:auto!important; } }
@@ -593,6 +644,7 @@ footer { background:#071426; border-color:#2e4a66; padding:30px 0; }
       <button class="chip" type="button" data-filter="sql" aria-pressed="false">SQL</button>
     </div>
     <span id="result-count" aria-live="polite"></span>
+    <button class="chip" type="button" id="moving-previews" aria-pressed="false" hidden>Moving previews</button>
   </div>
 </div>
 <main id="exercises" class="wrap">
@@ -617,20 +669,14 @@ footer { background:#071426; border-color:#2e4a66; padding:30px 0; }
     <p>Built with AI-assisted tooling; I reviewed, tested and can explain every change.</p>
   </div>
 </footer>
-<script src="assets/course/demo-icons.js"></script>
+<script src="assets/course/previews.js"></script>
 <script>
 (() => {
   const cards = [...document.querySelectorAll(".card")];
-  if (typeof window.demoIcon === "function") {
-    for (const card of cards) {
-      const icon = card.querySelector(".kind-emoji");
-      if (icon) icon.innerHTML = window.demoIcon(card.dataset.folder);
-    }
-  }
   const weeks = [...document.querySelectorAll(".week")];
   const days = [...document.querySelectorAll(".day")];
   const input = document.getElementById("q");
-  const chips = [...document.querySelectorAll(".chip")];
+  const chips = [...document.querySelectorAll(".chip[data-filter]")];
   const count = document.getElementById("result-count");
   const empty = document.getElementById("empty");
   let filter = "all";

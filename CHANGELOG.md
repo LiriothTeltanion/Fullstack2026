@@ -8,11 +8,17 @@ does not reinterpret early work as production-ready code.
 
 ### Added
 
+- Gave each of the 277 exercises its own icon and a picture taken while it runs, on the showcase cards and in the source library. Exercises that move play a recorded clip on hover, on keyboard focus or in the middle of a phone screen. A "Moving previews" button and the reduced-motion setting stop the clips.
+- Added `tools/previews`, which takes those pictures and clips from the real demo pages.
 - Added English, Spanish and Hebrew project links and Linktree to the README, exercise showcase and source library footers.
 - Linked three browser exercises to their source and expected results in the README. Added direct Spanish and Hebrew navigation and checks against the demo registry.
 - Added a runnable entry point for each of the 277 exercise folders, including 65 Python labs, 75 web labs, 88 React and TypeScript clients, and 49 database, Node and capstone activities.
 - Connected the source reader to the matching demo, including nested files. Preserved original pages and the ten inline previews.
 - Added a build-time coverage check and a test for missing, duplicate or mismatched demo links.
+
+### Fixed
+
+- "Open original" in the web lab stays on the same host instead of a Netlify copy that can lag behind. The site export now includes nine original pages that were missing.
 
 ### Removed
 

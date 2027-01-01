@@ -1,0 +1,1664 @@
+{
+  "Week1Python/Day1StartingwithPython/DailyChallenge/BuildUpAString": {
+    "id": "w01-d1-build-up-a-string",
+    "subject": "String builder",
+    "alt": "Terminal building the word Lighthouse one letter per line, then printing a shuffled copy.",
+    "clip": false
+  },
+  "Week1Python/Day1StartingwithPython/Exercises/ExercisesXP": {
+    "id": "w01-d1-exercises-xp",
+    "subject": "First Python programs",
+    "alt": "Terminal checking that 42 is even, greeting Kevin by name and allowing a 172 cm rider on the ride.",
+    "clip": false
+  },
+  "Week1Python/Day1StartingwithPython/Exercises/ExercisesXPGold": {
+    "id": "w01-d1-exercises-xp-gold",
+    "subject": "Print and month seasons",
+    "alt": "Terminal repeating two lines of text, rejecting month 13 and answering Summer for month 7.",
+    "clip": false
+  },
+  "Week1Python/Day1StartingwithPython/Exercises/ExercisesXPNinja": {
+    "id": "w01-d1-exercises-xp-ninja",
+    "subject": "Python terminal and logic",
+    "alt": "Terminal game that refuses a sentence with the letter A and records the longest valid one.",
+    "clip": false
+  },
+  "Week1Python/Day1StartingwithPython/Exercises/RemoteExercisePasswordChecker": {
+    "id": "w01-d1-remote-exercise-password-checker",
+    "subject": "Password validation",
+    "alt": "Terminal listing the rules two passwords still break before accepting a strong third one.",
+    "clip": false
+  },
+  "Week1Python/Day2ListsIteratingAndFormattingData/DailyChallenge/GoldHappyBirthday": {
+    "id": "w01-d2-gold-happy-birthday",
+    "subject": "Birthday cake and candles",
+    "alt": "Terminal drawing an ASCII birthday cake with its candles after a birthdate is typed.",
+    "clip": false
+  },
+  "Week1Python/Day2ListsIteratingAndFormattingData/DailyChallenge/ListAndStrings": {
+    "id": "w01-d2-list-and-strings",
+    "subject": "Lists and repeated letters",
+    "alt": "Output panel listing eight multiples of 7 and collapsing ppoollee into the word pole.",
+    "clip": false
+  },
+  "Week1Python/Day2ListsIteratingAndFormattingData/Exercises/ExercisesXP": {
+    "id": "w01-d2-exercises-xp",
+    "subject": "Pizza orders, sets and loops",
+    "alt": "Terminal adding three toppings to a pizza and printing the total price of 17.50 dollars.",
+    "clip": false
+  },
+  "Week1Python/Day2ListsIteratingAndFormattingData/Exercises/ExercisesXPGold": {
+    "id": "w01-d2-exercises-xp-gold",
+    "subject": "Number guessing and loops",
+    "alt": "Terminal guessing game with an out of range guess, one miss, two wins and the final score.",
+    "clip": false
+  },
+  "Week1Python/Day2ListsIteratingAndFormattingData/Exercises/ExercisesXPNinja": {
+    "id": "w01-d2-exercises-xp-ninja",
+    "subject": "Number and text statistics",
+    "alt": "Terminal solving the Q formula for three values and reporting statistics for a list of numbers.",
+    "clip": false
+  },
+  "Week1Python/Day2ListsIteratingAndFormattingData/Exercises/RemoteExerciseTrickyCounter": {
+    "id": "w01-d2-remote-exercise-tricky-counter",
+    "subject": "Directional counter",
+    "alt": "Terminal counting down from 10 to -11 in steps of 3, then counting even, odd and negative numbers.",
+    "clip": false
+  },
+  "Week1Python/Day3Dictionaries/DailyChallenge/CaesarCypher": {
+    "id": "w01-d3-caesar-cypher",
+    "subject": "Caesar cipher",
+    "alt": "Output panel showing a secret message with every letter moved three places by the Caesar cipher.",
+    "clip": false
+  },
+  "Week1Python/Day3Dictionaries/DailyChallenge/Dictionaries": {
+    "id": "w01-d3-dictionaries",
+    "subject": "Letter positions and shopping",
+    "alt": "Terminal mapping each letter of abracadabra to its positions, then listing affordable items.",
+    "clip": false
+  },
+  "Week1Python/Day3Dictionaries/Exercises/ExercisesXP": {
+    "id": "w01-d3-exercises-xp",
+    "subject": "Dictionary and cinema bill",
+    "alt": "Terminal printing what each family member pays at the cinema, the total of 50 and a free ticket at age 2.",
+    "clip": false
+  },
+  "Week1Python/Day3Dictionaries/Exercises/ExercisesXPGold": {
+    "id": "w01-d3-exercises-xp-gold",
+    "subject": "Birthdays and fruit stock",
+    "alt": "Terminal adding Robin to a birthday list, looking the date up and pricing a fruit shop's stock.",
+    "clip": false
+  },
+  "Week1Python/Day3Dictionaries/Exercises/ExercisesXPNinja": {
+    "id": "w01-d3-exercises-xp-ninja",
+    "subject": "Car manufacturers",
+    "alt": "Terminal sorting five car manufacturers from Z to A, counting letters and removing duplicates.",
+    "clip": false
+  },
+  "Week1Python/Day3Dictionaries/Exercises/ExercisesXPPlus": {
+    "id": "w01-d3-exercises-xp-plus",
+    "subject": "Letter grades and sales",
+    "alt": "Terminal printing the class average, each student's letter grade and sales totals per product.",
+    "clip": false
+  },
+  "Week1Python/Day3Dictionaries/Exercises/RemoteExerciseListComprehension": {
+    "id": "w01-d3-remote-exercise-list-comprehension",
+    "subject": "List comprehension",
+    "alt": "Terminal with the results of six comprehensions: squares, long words, a flat matrix and more.",
+    "clip": false
+  },
+  "Week1Python/Day3Dictionaries/Exercises/TimedChallenge1": {
+    "id": "w01-d3-timed-challenge-1",
+    "subject": "Reverse sentence",
+    "alt": "Output panel showing a typed sentence and the same words printed in the opposite order.",
+    "clip": false
+  },
+  "Week1Python/Day3Dictionaries/Exercises/TimedChallenge2": {
+    "id": "w01-d3-timed-challenge-2",
+    "subject": "Perfect number",
+    "alt": "Output panel answering True for 8128, a number equal to the sum of its smaller divisors.",
+    "clip": false
+  },
+  "Week1Python/Day4Functions/DailyChallenge/CoffeeShopMenuManager": {
+    "id": "w01-d4-coffee-shop-menu-manager",
+    "subject": "Coffee shop menu",
+    "alt": "Terminal coffee shop menu listing four drinks with their prices after matcha was added.",
+    "clip": false
+  },
+  "Week1Python/Day4Functions/DailyChallenge/SolveTheMatrix": {
+    "id": "w01-d4-solve-the-matrix",
+    "subject": "Decode letter matrix",
+    "alt": "Output panel showing the sentence This is Matrix, decoded from a grid of letters and symbols.",
+    "clip": false
+  },
+  "Week1Python/Day4Functions/Exercises/ExercisesXP": {
+    "id": "w01-d4-exercises-xp",
+    "subject": "Functions, shirts and weather",
+    "alt": "Terminal describing a shirt, calling three magicians the Great and giving weather advice.",
+    "clip": false
+  },
+  "Week1Python/Day4Functions/Exercises/ExercisesXPGold": {
+    "id": "w01-d4-exercises-xp-gold",
+    "subject": "Retirement, sums and dice",
+    "alt": "Terminal answering a retirement question, adding 7 + 77 + 777 + 7777 and averaging dice throws.",
+    "clip": false
+  },
+  "Week1Python/Day4Functions/Exercises/ExercisesXPNinja": {
+    "id": "w01-d4-exercises-xp-ninja",
+    "subject": "Morse code, star box and sorting",
+    "alt": "Terminal translating Morse code back to SOS HELP 123 and drawing a star frame around six words.",
+    "clip": false
+  },
+  "Week1Python/Day4Functions/Exercises/TimedChallenge1": {
+    "id": "w01-d4-timed-challenge-1",
+    "subject": "Character occurrence",
+    "alt": "Output panel counting three letters o in the sentence Programming is cool!",
+    "clip": false
+  },
+  "Week1Python/Day5MiniProject/DailyChallenge/AdvancedAlgorithm": {
+    "id": "w01-d5-advanced-algorithm",
+    "subject": "Two-sum algorithm",
+    "alt": "Terminal listing seven pairs of numbers from a random list that all add up to 3728.",
+    "clip": false
+  },
+  "Week1Python/Day5MiniProject/DailyChallenge/Challenges": {
+    "id": "w01-d5-challenges",
+    "subject": "String sorting and longest word",
+    "alt": "Output panel sorting five comma-separated fruit names into alphabetical order.",
+    "clip": false
+  },
+  "Week1Python/Day5MiniProject/Exercises/Challenges1": {
+    "id": "w01-d5-challenges-1",
+    "subject": "Twenty helper functions",
+    "alt": "Terminal running a demo of small list, string and number functions, one result per line.",
+    "clip": false
+  },
+  "Week1Python/Day5MiniProject/Exercises/Challenges2": {
+    "id": "w01-d5-challenges-2",
+    "subject": "Star patterns and sorting",
+    "alt": "Terminal drawing a five-row triangle of stars that leans to the right, line by line.",
+    "clip": false
+  },
+  "Week1Python/Day5MiniProject/Exercises/Hangman": {
+    "id": "w01-d5-hangman",
+    "subject": "Hangman",
+    "alt": "Terminal word game won with all six lives left after guessing the word assertive.",
+    "clip": false
+  },
+  "Week1Python/Day5MiniProject/Exercises/RemoteExerciseFindDuplicates": {
+    "id": "w01-d5-remote-exercise-find-duplicates",
+    "subject": "Find duplicates",
+    "alt": "Terminal finding that red appears three times and green twice, then dropping the repeats.",
+    "clip": false
+  },
+  "Week1Python/Day5MiniProject/Exercises/RemoteExerciseOurFirstGUI": {
+    "id": "w01-d5-remote-exercise-our-first-gui",
+    "subject": "First Tkinter window",
+    "alt": "Greetings from the first Tkinter window, numbered 1 to 8, with a reminder when the name is empty.",
+    "clip": false
+  },
+  "Week1Python/Day5MiniProject/Exercises/TicTacToe": {
+    "id": "w01-d5-tic-tac-toe",
+    "subject": "Tic-tac-toe",
+    "alt": "Terminal tic-tac-toe board where player X wins with three in a row on the diagonal.",
+    "clip": false
+  },
+  "Week1Python/RemoteLearningPython/Exercises/Fibonacci": {
+    "id": "w01-remote-fibonacci",
+    "subject": "Fibonacci sequence",
+    "alt": "Terminal listing nine Fibonacci numbers, the 90th one and which numbers belong to the sequence.",
+    "clip": false
+  },
+  "Week2OOP/Day1IntroductiontoOOP/DailyChallenge": {
+    "id": "w02-d1-daily-challenge",
+    "subject": "Farm class and animals",
+    "alt": "Terminal listing McDonald's farm in aligned columns: 5 cows, 2 sheep and 12 goats, then E-I-E-I-0!",
+    "clip": false
+  },
+  "Week2OOP/Day1IntroductiontoOOP/Exercises/ExercisesXP": {
+    "id": "w02-d1-exercises-xp",
+    "subject": "Cat, dog, song and zoo classes",
+    "alt": "Terminal naming Nala as the oldest cat at 7 years, then Rex the dog barking and jumping 100 cm high.",
+    "clip": false
+  },
+  "Week2OOP/Day1IntroductiontoOOP/Exercises/ExercisesXPGold": {
+    "id": "w02-d1-exercises-xp-gold",
+    "subject": "Circle, list and restaurant classes",
+    "alt": "Terminal adding Falafel, updating Soup and removing Hamburger, then the restaurant menu with prices.",
+    "clip": false
+  },
+  "Week2OOP/Day1IntroductiontoOOP/Exercises/ExercisesXPNinja": {
+    "id": "w02-d1-exercises-xp-ninja",
+    "subject": "Phone calls and messages",
+    "alt": "Terminal with the outgoing and incoming text messages of two phones planning a trip to Be'er Sheva.",
+    "clip": false
+  },
+  "Week2OOP/Day2OOPInheritanceEncapsulationPolymorphism/DailyChallenge/DNA": {
+    "id": "w02-d2-dna",
+    "subject": "DNA evolution",
+    "alt": "Terminal where the best organism climbs to 100 of 100 ones and a perfect DNA appears after 700 generations.",
+    "clip": false
+  },
+  "Week2OOP/Day2OOPInheritanceEncapsulationPolymorphism/DailyChallenge/Pagination": {
+    "id": "w02-d2-pagination",
+    "subject": "Pagination",
+    "alt": "Terminal paging through the alphabet four letters at a time, with two page numbers refused.",
+    "clip": false
+  },
+  "Week2OOP/Day2OOPInheritanceEncapsulationPolymorphism/Exercises/ExercisesXP": {
+    "id": "w02-d2-exercises-xp",
+    "subject": "Inheritance and polymorphism",
+    "alt": "Terminal where three cat breeds take a walk and the dogs Rex and LunaDog bark and win their fights.",
+    "clip": false
+  },
+  "Week2OOP/Day2OOPInheritanceEncapsulationPolymorphism/Exercises/ExercisesXPGold": {
+    "id": "w02-d2-exercises-xp-gold",
+    "subject": "Bank account inheritance",
+    "alt": "Terminal of a bank account: a deposit, a withdrawal, one denied by the minimum balance and a final 300.",
+    "clip": false
+  },
+  "Week2OOP/Day2OOPInheritanceEncapsulationPolymorphism/Exercises/ExercisesXPNinja": {
+    "id": "w02-d2-exercises-xp-ninja",
+    "subject": "Conway’s Game of Life",
+    "alt": "Terminal running Conway's Game of Life: a blinker of three cells turning from a row into a column.",
+    "clip": false
+  },
+  "Week2OOP/Day3OOPandModules/DailyChallenge/Circle": {
+    "id": "w02-d3-circle",
+    "subject": "Circle geometry",
+    "alt": "Terminal adding a circle of radius 3 to one of radius 4, comparing them and sorting five circles.",
+    "clip": false
+  },
+  "Week2OOP/Day3OOPandModules/DailyChallenge/Translator": {
+    "id": "w02-d3-translator",
+    "subject": "French-English translator",
+    "alt": "Terminal printing a dictionary of French greetings in English, from Bonjour: Hello to See you soon.",
+    "clip": false
+  },
+  "Week2OOP/Day3OOPandModules/DailyChallenge/UserInfo": {
+    "id": "w02-d3-user-info",
+    "subject": "User records and sorting",
+    "alt": "Terminal taking five name, age and score records and printing them sorted by name, then by age.",
+    "clip": false
+  },
+  "Week2OOP/Day3OOPandModules/Exercises/ExercisesXP": {
+    "id": "w02-d3-exercises-xp",
+    "subject": "Dunder methods and modules",
+    "alt": "Terminal adding Currency objects up to 20 dollars, then a TypeError for mixing dollars and shekels.",
+    "clip": false
+  },
+  "Week2OOP/Day3OOPandModules/Exercises/ExercisesXPGold": {
+    "id": "w02-d3-exercises-xp-gold",
+    "subject": "Date, regex and secrets",
+    "alt": "Terminal converting one billion seconds into years on each planet, from Mercury to Neptune.",
+    "clip": false
+  },
+  "Week2OOP/Day3OOPandModules/Exercises/ExercisesXPNinja": {
+    "id": "w02-d3-exercises-xp-ninja",
+    "subject": "Temperature converter classes",
+    "alt": "Terminal showing 25 °C as 77 °F and 298.15 K, then two quantum particles becoming entangled.",
+    "clip": false
+  },
+  "Week2OOP/Day3OOPandModules/Exercises/RemoteExerciseExtendingList": {
+    "id": "w02-d3-remote-exercise-extending-list",
+    "subject": "Extending built-in list",
+    "alt": "Terminal testing typed lists: names sorted, 42 rejected as not a string, a total and an average.",
+    "clip": false
+  },
+  "Week2OOP/Day4PythonFileIOJSONandAPI/DailyChallenge/TextAnalysis": {
+    "id": "w02-d4-text-analysis",
+    "subject": "Text analysis",
+    "alt": "Terminal counting the word hello three times, listing unique words and cleaning the punctuation.",
+    "clip": false
+  },
+  "Week2OOP/Day4PythonFileIOJSONandAPI/Exercises/ExercisesXP": {
+    "id": "w02-d4-exercises-xp",
+    "subject": "Random sentences and JSON",
+    "alt": "Terminal with a sentence of six random words, then an employee's JSON with a salary of 7000.",
+    "clip": false
+  },
+  "Week2OOP/Day4PythonFileIOJSONandAPI/Exercises/ExercisesXPGold": {
+    "id": "w02-d4-exercises-xp-gold",
+    "subject": "JSON restaurant menu",
+    "alt": "Terminal printing the restaurant menu from a JSON file with prices, falafel plate just added.",
+    "clip": false
+  },
+  "Week2OOP/Day4PythonFileIOJSONandAPI/Exercises/ExercisesXPNinja": {
+    "id": "w02-d4-exercises-xp-ninja",
+    "subject": "Menu validation and regex",
+    "alt": "Terminal refusing a Valentine's dish that breaks the naming rules and the XX,14 price pattern.",
+    "clip": false
+  },
+  "Week2OOP/Day4PythonFileIOJSONandAPI/Exercises/SysGuessGame": {
+    "id": "w02-d4-sys-guess-game",
+    "subject": "Number guessing",
+    "alt": "Terminal guessing a number from 1 to 10: a word and a 12 are refused, then 5 wins on the third try.",
+    "clip": false
+  },
+  "Week2OOP/Day4PythonFileIOJSONandAPI/Exercises/TranslatorUsingFiles": {
+    "id": "w02-d4-translator-using-files",
+    "subject": "Translate text files",
+    "alt": "Terminal showing the Japanese text file made from five English lines about learning Python.",
+    "clip": false
+  },
+  "Week2OOP/Day5MiniProject/DailyChallenge/Modules": {
+    "id": "w02-d5-modules",
+    "subject": "Page load timer",
+    "alt": "Terminal running the page load timer's own tests: both the measurement and the benchmark pass.",
+    "clip": false
+  },
+  "Week2OOP/Day5MiniProject/DailyChallenge/OOPQuiz": {
+    "id": "w02-d5-oop-quiz",
+    "subject": "Object-oriented quiz and deck",
+    "alt": "Terminal shuffling a deck of 52 cards, dealing a hand of five and counting the 47 cards left.",
+    "clip": false
+  },
+  "Week2OOP/Day5MiniProject/Exercises/AnagramChecker": {
+    "id": "w02-d5-anagram-checker",
+    "subject": "Anagram checker",
+    "alt": "Terminal confirming TEAM as a valid word and listing its anagrams: mate, meat, meta and tame.",
+    "clip": false
+  },
+  "Week2OOP/Day5MiniProject/Exercises/RockPaperScissors": {
+    "id": "w02-d5-rock-paper-scissors",
+    "subject": "Rock paper scissors",
+    "alt": "Terminal game of rock, paper, scissors: the last round won and the final score of wins and losses.",
+    "clip": false
+  },
+  "Week2OOP/Day5MiniProject/Exercises/WeatherApp": {
+    "id": "w02-d5-weather-app",
+    "subject": "Weather application",
+    "alt": "Humidity chart for three days of sample Paris weather, its bars rising from 50 to 77 percent.",
+    "clip": false
+  },
+  "Week2OOP/RemoteLearningOOP/DailyChallenge/AirManagement": {
+    "id": "w02-remote-air-management",
+    "subject": "Airline management",
+    "alt": "Terminal departure board of Tel Aviv with flights to London and Paris and the plane landing at LHR.",
+    "clip": false
+  },
+  "Week2OOP/RemoteLearningOOP/Exercises/MiniProjectVaccines": {
+    "id": "w02-remote-mini-project-vaccines",
+    "subject": "Vaccine priority queue",
+    "alt": "Terminal vaccination queue of five people, reordered by priority and age, with Ben called first.",
+    "clip": false
+  },
+  "Week14MoreTopicsAndInterviews/Day8InterviewAssignments/Exercises/JuniorDeveloperAssignment": {
+    "id": "w14-d8-junior-developer-assignment",
+    "subject": "Meme REST API",
+    "alt": "Terminal where the meme API answers 201 to a new captioned meme and returns it as JSON.",
+    "clip": false
+  },
+  "Week3JavaScriptandDOM/Day1IntroductiontoJavaScript/Exercises/ExercisesXP": {
+    "id": "w03-d1-exercises-xp",
+    "subject": "JavaScript arrays and loops",
+    "alt": "JavaScript page where two Run buttons printed a sentence about Rudolf and the code ABJKPS.",
+    "clip": true
+  },
+  "Week3JavaScriptandDOM/Day1IntroductiontoJavaScript/Exercises/ExercisesXPGold": {
+    "id": "w03-d1-exercises-xp-gold",
+    "subject": "Conditionals and objects",
+    "alt": "Console where Wendy from Japan is found in the guest list, then the sum and highest age.",
+    "clip": false
+  },
+  "Week3JavaScriptandDOM/Day1IntroductiontoJavaScript/Exercises/ExercisesXPNinja": {
+    "id": "w03-d1-exercises-xp-ninja",
+    "subject": "BMI and grade comparison",
+    "alt": "Console comparing the BMI of two people and passing or failing two lists of grades.",
+    "clip": false
+  },
+  "Week3JavaScriptandDOM/Day1IntroductiontoJavaScript/DailyChallenge/DailyChallengeNotBad": {
+    "id": "w03-d1-daily-challenge-not-bad",
+    "subject": "Replace not bad",
+    "alt": "Page that replaced the words not that bad with good inside the typed sentence.",
+    "clip": true
+  },
+  "Week3JavaScriptandDOM/Day1IntroductiontoJavaScript/DailyChallenge/DailyChallengeStars": {
+    "id": "w03-d1-daily-challenge-stars",
+    "subject": "Star triangle",
+    "alt": "Page drawing a triangle of six rows of stars with two nested loops.",
+    "clip": true
+  },
+  "Week3JavaScriptandDOM/Day1IntroductiontoJavaScript/DailyChallenge/BubbleSort": {
+    "id": "w03-d1-bubble-sort",
+    "subject": "Bubble sort",
+    "alt": "Console logging every comparison and swap of a bubble sort on ten numbers.",
+    "clip": false
+  },
+  "Week3JavaScriptandDOM/Day2FunctionsandDOMIntroduction/Exercises/ExercisesXP": {
+    "id": "w03-d2-exercises-xp",
+    "subject": "Shopping bills and book list",
+    "alt": "Book list built by JavaScript with two covers, the book already read is written in red.",
+    "clip": false
+  },
+  "Week3JavaScriptandDOM/Day2FunctionsandDOMIntroduction/Exercises/ExercisesXPGold": {
+    "id": "w03-d2-exercises-xp-gold",
+    "subject": "String methods and table diagonal",
+    "alt": "Five by five table of column and row numbers with its diagonal painted red.",
+    "clip": false
+  },
+  "Week3JavaScriptandDOM/Day2FunctionsandDOMIntroduction/Exercises/ExercisesXPNinja": {
+    "id": "w03-d2-exercises-xp-ninja",
+    "subject": "Calendar and JavaScript functions",
+    "alt": "Calendar of September 2012 drawn by JavaScript as a table that starts on Monday.",
+    "clip": false
+  },
+  "Week3JavaScriptandDOM/Day2FunctionsandDOMIntroduction/Exercises/BuildFacebook1": {
+    "id": "w03-d2-build-facebook-1",
+    "subject": "Single-account mock newsfeed",
+    "alt": "Mock sign-in page after the only user, Mira, signs in: a newsfeed with three posts.",
+    "clip": true
+  },
+  "Week3JavaScriptandDOM/Day2FunctionsandDOMIntroduction/Exercises/BuildFacebook2": {
+    "id": "w03-d2-build-facebook-2",
+    "subject": "Multi-account mock newsfeed",
+    "alt": "Mock sign-in with three demo accounts: Luca is signed in and sees the newsfeed.",
+    "clip": true
+  },
+  "Week3JavaScriptandDOM/Day2FunctionsandDOMIntroduction/DailyChallenge/DailyChallengePlanets": {
+    "id": "w03-d2-daily-challenge-planets",
+    "subject": "Solar system and moons",
+    "alt": "Eight colored planets on a black page, with small moons spread around six of them.",
+    "clip": false
+  },
+  "Week3JavaScriptandDOM/Day2FunctionsandDOMIntroduction/DailyChallenge/WordsInTheStars": {
+    "id": "w03-d2-words-in-the-stars",
+    "subject": "Words in a star frame",
+    "alt": "Console printing five comma-separated phrases, one per line, inside a rectangle of stars.",
+    "clip": false
+  },
+  "Week3JavaScriptandDOM/Day3LearningDOMEvents/Exercises/ExercisesXP": {
+    "id": "w03-d3-exercises-xp",
+    "subject": "Articles, forms and events",
+    "alt": "Page with its bold words highlighted in blue and the volume of a sphere of radius 3.",
+    "clip": true
+  },
+  "Week3JavaScriptandDOM/Day3LearningDOMEvents/Exercises/ExercisesXPAnimations": {
+    "id": "w03-d3-exercises-xp-animations",
+    "subject": "Timers and moving boxes",
+    "alt": "Red box that slid across a yellow square until it reached the right edge.",
+    "clip": true
+  },
+  "Week3JavaScriptandDOM/Day3LearningDOMEvents/Exercises/ExercisesXPGold": {
+    "id": "w03-d3-exercises-xp-gold",
+    "subject": "Dynamic form construction",
+    "alt": "Forms built by JavaScript with the color red removed and a shopping list of three items.",
+    "clip": true
+  },
+  "Week3JavaScriptandDOM/Day3LearningDOMEvents/Exercises/ExercisesXPNinja": {
+    "id": "w03-d3-exercises-xp-ninja",
+    "subject": "Tip calculator and email validation",
+    "alt": "Tip calculator splitting a bill between four people above an email marked as valid.",
+    "clip": true
+  },
+  "Week3JavaScriptandDOM/Day3LearningDOMEvents/DailyChallenge/Letters": {
+    "id": "w03-d3-letters",
+    "subject": "Letters-only input",
+    "alt": "Text field that kept only the letters of the typed text and submitted HelloWorld.",
+    "clip": true
+  },
+  "Week3JavaScriptandDOM/Day3LearningDOMEvents/DailyChallenge/TellTheStory": {
+    "id": "w03-d3-tell-the-story",
+    "subject": "Mad Libs story builder",
+    "alt": "Mad Libs form with five filled words and the short story that it generated.",
+    "clip": true
+  },
+  "Week3JavaScriptandDOM/Day3LearningDOMEvents/Exercises/MiniProjectCreateaSignInForm": {
+    "id": "w03-d3-mini-project-createa-sign-in-form",
+    "subject": "Sign-in and registration forms",
+    "alt": "Sign In form filled in next to the red panel that slides over to hide the other form.",
+    "clip": true
+  },
+  "Week3JavaScriptandDOM/Day4AdvancedJavaScriptFunctions/Exercises/ExercisesXP": {
+    "id": "w03-d4-exercises-xp",
+    "subject": "Scope and arrow functions",
+    "alt": "Juice bar exercise where nested functions wrote the sentence for a large juice.",
+    "clip": false
+  },
+  "Week3JavaScriptandDOM/Day4AdvancedJavaScriptFunctions/Exercises/ExercisesXPGold": {
+    "id": "w03-d4-exercises-xp-gold",
+    "subject": "Closures and currying",
+    "alt": "Console with a mountain made of slashes and the results of closures, currying and compose.",
+    "clip": false
+  },
+  "Week3JavaScriptandDOM/Day4AdvancedJavaScriptFunctions/Exercises/ExercisesXPNinja": {
+    "id": "w03-d4-exercises-xp-ninja",
+    "subject": "Chained mergeWords calls",
+    "alt": "Console where chained mergeWords calls print the sentence There is no spoon.",
+    "clip": false
+  },
+  "Week3JavaScriptandDOM/Day4AdvancedJavaScriptFunctions/DailyChallenge/Groceries": {
+    "id": "w03-d4-groceries",
+    "subject": "Groceries and references",
+    "alt": "Console showing that a copied string stays John while the shared groceries object changes.",
+    "clip": false
+  },
+  "Week3JavaScriptandDOM/Day5MiniProject/DailyChallenge/TodoList": {
+    "id": "w03-d5-todo-list",
+    "subject": "To-do list",
+    "alt": "To-do list with four tasks, one of them ticked and crossed out in red.",
+    "clip": true
+  },
+  "Week3JavaScriptandDOM/Day5MiniProject/Exercises/drumset-mini": {
+    "id": "w03-d5-drumset-mini",
+    "subject": "Browser drum kit",
+    "alt": "Browser drum kit of nine lettered pads, with the snare pad lit while its sound plays.",
+    "clip": true
+  },
+  "Week3JavaScriptandDOM/Day5MiniProject/Exercises/MiniProjectColoringGame": {
+    "id": "w03-d5-mini-project-coloring-game",
+    "subject": "Pixel coloring board",
+    "alt": "Pixel board with a night scene painted on it: purple hills, a red house and a moon.",
+    "clip": true
+  },
+  "Week3JavaScriptandDOM/RemoteLearningJSAndDOM/Exercises/OptionalJSExercises": {
+    "id": "w03-remote-optional-js-exercises",
+    "subject": "String functions page",
+    "alt": "String exercises page that checks the phrase Never odd or even and calls it a palindrome.",
+    "clip": true
+  },
+  "Week3JavaScriptandDOM/RemoteLearningJSAndDOM/Exercises/ExercisesXP1/exercise1_todo": {
+    "id": "w03-remote-exercises-xp1-exercise-1-todo",
+    "subject": "Filtered to-do list",
+    "alt": "To-do app with All, Active and Completed filters and two of its three tasks ticked.",
+    "clip": true
+  },
+  "Week3JavaScriptandDOM/RemoteLearningJSAndDOM/Exercises/ExercisesXP1/exercise2_color_guess": {
+    "id": "w03-remote-exercises-xp1-exercise-2-color-guess",
+    "subject": "RGB color guessing game",
+    "alt": "Color game in hard mode: the typed red, green and blue values match the painted color.",
+    "clip": true
+  },
+  "Week3JavaScriptandDOM/RemoteLearningJSAndDOM/Exercises/ExercisesXP1/exercise3_calculator": {
+    "id": "w03-remote-exercises-xp1-exercise-3-calculator",
+    "subject": "Pocket calculator",
+    "alt": "Pocket calculator with memory keys showing 17520, the result of 48 times 365.",
+    "clip": true
+  },
+  "Week3JavaScriptandDOM/RemoteLearningJSAndDOM/Exercises/ExercisesXP1/exercise4_whack_a_mole": {
+    "id": "w03-remote-exercises-xp1-exercise-4-whack-a-mole",
+    "subject": "Whack-a-mole hamster",
+    "alt": "Whack-a-Mole board of nine holes with a hamster in one of them and the score going up.",
+    "clip": true
+  },
+  "Week3JavaScriptandDOM/RemoteLearningJSAndDOM/Exercises/ExercisesXP2/exercise1_timer": {
+    "id": "w03-remote-exercises-xp2-exercise-1-timer",
+    "subject": "Timed Hello World paragraphs",
+    "alt": "Page where a timer added five Hello World paragraphs, one every two seconds.",
+    "clip": true
+  },
+  "Week3JavaScriptandDOM/RemoteLearningJSAndDOM/Exercises/ExercisesXP2/exercise2_move_box": {
+    "id": "w03-remote-exercises-xp2-exercise-2-move-box",
+    "subject": "Move the box",
+    "alt": "Red box at the right edge of a yellow square after sliding there one pixel at a time.",
+    "clip": true
+  },
+  "Week3JavaScriptandDOM/RemoteLearningJSAndDOM/Exercises/ExercisesXP2/exercise3_drag_drop": {
+    "id": "w03-remote-exercises-xp2-exercise-3-drag-drop",
+    "subject": "Drag and drop",
+    "alt": "Red box that centered itself in a yellow target after being dropped inside it.",
+    "clip": true
+  },
+  "Week4AdvAsynchronousJavaScript/Day1AdvancedArrayMethods/Exercises/ExercisesXP": {
+    "id": "w04-d1-exercises-xp",
+    "subject": "GET form query string",
+    "alt": "A GET form page showing the submitted name and message parsed back from the query string.",
+    "clip": true
+  },
+  "Week4AdvAsynchronousJavaScript/Day1AdvancedArrayMethods/Exercises/ExercisesXPNinja": {
+    "id": "w04-d1-exercises-xp-ninja",
+    "subject": "Grouping with reduce",
+    "alt": "Console output grouping six fruit names by first letter with reduce.",
+    "clip": false
+  },
+  "Week4AdvAsynchronousJavaScript/Day1AdvancedArrayMethods/Exercises/ExercisesXPNinja2": {
+    "id": "w04-d1-exercises-xp-ninja-2",
+    "subject": "Array methods on games",
+    "alt": "Console listing five games sorted by genre and rating, then answers from some, every and find.",
+    "clip": false
+  },
+  "Week4AdvAsynchronousJavaScript/Day1AdvancedArrayMethods/DailyChallenge/CarInventory": {
+    "id": "w04-d1-car-inventory",
+    "subject": "Car inventory",
+    "alt": "Car inventory page with five cars drawn as cards, sorted from the oldest to the newest.",
+    "clip": true
+  },
+  "Week4AdvAsynchronousJavaScript/Day2AdvancedObjectMethods/Exercises/ExercisesXPGold": {
+    "id": "w04-d2-exercises-xp-gold",
+    "subject": "Copying and freezing objects",
+    "alt": "Console comparing a shallow and a deep copy, then a frozen object that throws a TypeError.",
+    "clip": false
+  },
+  "Week4AdvAsynchronousJavaScript/Day2AdvancedObjectMethods/Exercises/ExercisesXPNinja": {
+    "id": "w04-d2-exercises-xp-ninja",
+    "subject": "Classes and bird constructors",
+    "alt": "Console output of a Temperature class, a deepEqual comparison and the pick and omit helpers.",
+    "clip": false
+  },
+  "Week4AdvAsynchronousJavaScript/Day3HTTPAndFormMethodGETAndPOST/Exercises/ExercisesXP": {
+    "id": "w04-d3-exercises-xp",
+    "subject": "GET, POST and JSON",
+    "alt": "The Mario game object printed as indented JSON after pressing the Make JSON button.",
+    "clip": true
+  },
+  "Week4AdvAsynchronousJavaScript/Day3HTTPAndFormMethodGETAndPOST/Exercises/ExercisesXPGold": {
+    "id": "w04-d3-exercises-xp-gold",
+    "subject": "Form result page",
+    "alt": "Result page reading a name and a last name back from its own web address.",
+    "clip": true
+  },
+  "Week4AdvAsynchronousJavaScript/Day3HTTPAndFormMethodGETAndPOST/DailyChallenge/HTMLForm": {
+    "id": "w04-d3-html-form",
+    "subject": "HTML name form",
+    "alt": "Form page whose output list shows each submission as a JSON string and as indented JSON.",
+    "clip": true
+  },
+  "Week4AdvAsynchronousJavaScript/Day3HTTPAndFormMethodGETAndPOST/DailyChallenge/TrueOrFalse": {
+    "id": "w04-d3-true-or-false",
+    "subject": "Truthy validation",
+    "alt": "Truthy checker returning false for a custom list of values that contains a zero.",
+    "clip": true
+  },
+  "Week4AdvAsynchronousJavaScript/Day3HTTPAndFormMethodGETAndPOST/Exercises/RandomQuoteGenerator": {
+    "id": "w04-d3-random-quote-generator",
+    "subject": "Random quote generator",
+    "alt": "Quote generator showing a random quote with three likes and its word count.",
+    "clip": true
+  },
+  "Week4AdvAsynchronousJavaScript/Day4AsynchronousJavaScript/Exercises/ExercisesXP": {
+    "id": "w04-d4-exercises-xp",
+    "subject": "Promise basics",
+    "alt": "Promise test page whose panel shows the result of a resolved and a rejected promise.",
+    "clip": true
+  },
+  "Week4AdvAsynchronousJavaScript/Day4AsynchronousJavaScript/Exercises/ExercisesXPGold": {
+    "id": "w04-d4-exercises-xp-gold",
+    "subject": "Timed promises",
+    "alt": "Console timing two downloads: about one second in sequence, half a second in parallel.",
+    "clip": false
+  },
+  "Week4AdvAsynchronousJavaScript/Day4AsynchronousJavaScript/DailyChallenge/PlayWithWords": {
+    "id": "w04-d4-play-with-words",
+    "subject": "Morse code promise chain",
+    "alt": "Morse translator turning the words Hi there into dots and dashes, one letter per line.",
+    "clip": true
+  },
+  "Week4AdvAsynchronousJavaScript/Day5FetchAndAsyncAwait/Exercises/ExercisesXP": {
+    "id": "w04-d5-exercises-xp",
+    "subject": "Fetch API practice",
+    "alt": "Fetch practice page whose output panel names the starship returned by the API.",
+    "clip": true
+  },
+  "Week4AdvAsynchronousJavaScript/Day5FetchAndAsyncAwait/Exercises/ExercisesXPGold": {
+    "id": "w04-d5-exercises-xp-gold",
+    "subject": "REST requests",
+    "alt": "Console with a caught 404 error, three todos and the 201 answer to a POST request.",
+    "clip": false
+  },
+  "Week4AdvAsynchronousJavaScript/Day5FetchAndAsyncAwait/Exercises/ExercisesXPNinja": {
+    "id": "w04-d5-exercises-xp-ninja",
+    "subject": "Fetch caching and timeouts",
+    "alt": "Console report of a request timeout, paged comments, a shared cache and a limit of three.",
+    "clip": false
+  },
+  "Week4AdvAsynchronousJavaScript/Day5FetchAndAsyncAwait/DailyChallenge/GifsReference": {
+    "id": "w04-d5-gifs-reference",
+    "subject": "Giphy random GIF",
+    "alt": "GIF search page with three sample images, each one with its own delete button.",
+    "clip": true
+  },
+  "Week4AdvAsynchronousJavaScript/Day5FetchAndAsyncAwait/DailyChallenge/PromiseAll": {
+    "id": "w04-d5-promise-all",
+    "subject": "Parallel sunrise requests",
+    "alt": "Sunrise page showing both answers together after the coordinates of two cities.",
+    "clip": true
+  },
+  "Week5MiniProjectAndTypeScript/Day1MiniProject/DailyChallenge/CurrencyConverter": {
+    "id": "w05-d1-currency-converter",
+    "subject": "Currency conversion",
+    "alt": "Currency converter with an amount in dollars, its value in shekels and the rate used.",
+    "clip": true
+  },
+  "Week5MiniProjectAndTypeScript/Day1MiniProject/Exercises/Pokedex": {
+    "id": "w05-d1-pokedex",
+    "subject": "Pokédex",
+    "alt": "Red pocket device with a sample picture on its screen and number, height and type below.",
+    "clip": true
+  },
+  "Week5MiniProjectAndTypeScript/Day1MiniProject/StarWarsWebApp": {
+    "id": "w05-d1-star-wars-web-app",
+    "subject": "Star Wars character finder",
+    "alt": "Gold-framed card on a starry page with a random character's height, birth year and home.",
+    "clip": true
+  },
+  "Week13WebDevelopmentBasics/Day1HTMLAndCSS/Exercises/LandingPage": {
+    "id": "w13-d1-landing-page",
+    "subject": "Music practice landing page",
+    "alt": "Practice Pulse landing page with a twelve-minute timer card and its weekly bar chart.",
+    "clip": false
+  },
+  "Week13WebDevelopmentBasics/Day1HTMLAndCSS/DailyChallenge/Avengers": {
+    "id": "w13-d1-avengers",
+    "subject": "Thor CSS artwork",
+    "alt": "Thor banner with a hammer and lightning drawn in CSS above the first hero cards.",
+    "clip": true
+  },
+  "Week13WebDevelopmentBasics/Day2GitAndGitHub/Exercises/LoginPage": {
+    "id": "w13-d2-login-page",
+    "subject": "Login form with validation",
+    "alt": "Study Hub login card after a valid sign-in, with its message that the demo stops here.",
+    "clip": true
+  },
+  "Week13WebDevelopmentBasics/Day2GitAndGitHub/DailyChallenge/CommandLine": {
+    "id": "w13-d2-command-line",
+    "subject": "Command line cheat sheet",
+    "alt": "Command line cheat sheet in terminal colours with cards for moving around and files.",
+    "clip": false
+  },
+  "Week13WebDevelopmentBasics/Day2GitAndGitHub/DailyChallenge/MediaQueries": {
+    "id": "w13-d2-media-queries",
+    "subject": "Responsive Avengers layout",
+    "alt": "Avengers page narrowed to tablet width, with a yellow navigation bar and a larger Thor title.",
+    "clip": true
+  },
+  "Week13WebDevelopmentBasics/Day2GitAndGitHub/Exercises/ShoppingWebsite": {
+    "id": "w13-d2-shopping-website",
+    "subject": "Shopping website",
+    "alt": "Music shop page with illustrated products and an open cart that adds up three items.",
+    "clip": true
+  },
+  "Week13WebDevelopmentBasics/Day3CSSGridAndLayout/DailyChallenge/CSSPatternNinja": {
+    "id": "w13-d3-css-pattern-ninja",
+    "subject": "CSS pattern gallery",
+    "alt": "Gallery of framed CSS art: a Mondrian grid, a tilted checkerboard and scallop waves.",
+    "clip": false
+  },
+  "Week13WebDevelopmentBasics/Day3CSSGridAndLayout/Exercises/MyCV": {
+    "id": "w13-d3-my-cv",
+    "subject": "Curriculum vitae",
+    "alt": "Kevin Cusnir's CV page with a dark sidebar for contact and skills beside the profile.",
+    "clip": false
+  },
+  "Week13WebDevelopmentBasics/Day3CSSGridAndLayout/Exercises/ThreeLandingPages": {
+    "id": "w13-d3-three-landing-pages",
+    "subject": "Three business landing pages",
+    "alt": "Hub page with three coloured cards that open a bakery, a gym and a desert tour site.",
+    "clip": true
+  },
+  "Week13WebDevelopmentBasics/Day3CSSGridAndLayout/DailyChallenge/CSSPattern": {
+    "id": "w13-d3-css-pattern",
+    "subject": "CSS square pattern",
+    "alt": "Twelve yellow squares with black borders: four down each side and four across the middle.",
+    "clip": false
+  },
+  "Week13WebDevelopmentBasics/Day3CSSGridAndLayout/Exercises/CSSLayout": {
+    "id": "w13-d3-css-layout",
+    "subject": "Responsive project layout",
+    "alt": "Fieldnotes index page with a large serif headline above a row of project cards.",
+    "clip": false
+  },
+  "Week13WebDevelopmentBasics/Day4Bootstrap/Exercises/RecreateLandingPage": {
+    "id": "w13-d4-recreate-landing-page",
+    "subject": "Tempo habit tracker landing",
+    "alt": "Tempo landing page with a phone mockup that tracks four daily habits in rows of dots.",
+    "clip": false
+  },
+  "Week13WebDevelopmentBasics/Day4Bootstrap/Exercises/RecreateLandingPage2": {
+    "id": "w13-d4-recreate-landing-page-2",
+    "subject": "Neon Nights festival landing",
+    "alt": "Neon Nights festival page with a striped sunset sun above a moving neon grid floor.",
+    "clip": true
+  },
+  "Week13WebDevelopmentBasics/Day4Bootstrap/DailyChallenge/WildAndWackyVegetables": {
+    "id": "w13-d4-wild-and-wacky-vegetables",
+    "subject": "Vegetable information layout",
+    "alt": "Vegetable page whose sidebar search has filtered the table down to two matches to roast.",
+    "clip": true
+  },
+  "Week13WebDevelopmentBasics/Day4Bootstrap/Exercises/StartupLandingPage": {
+    "id": "w13-d4-startup-landing-page",
+    "subject": "Creative studio landing",
+    "alt": "Signal Studio landing page: a serif headline over a photograph of a lake cabin.",
+    "clip": false
+  },
+  "Week13WebDevelopmentBasics/Day5CodingDay/Exercises/PortfolioProject": {
+    "id": "w13-d5-portfolio-project",
+    "subject": "Filterable portfolio page",
+    "alt": "Portfolio project cards with the filter buttons for all, JavaScript and Python work.",
+    "clip": true
+  },
+  "Week13WebDevelopmentBasics/Day5CodingDay/DailyChallenge/CSSAnimation": {
+    "id": "w13-d5-css-animation",
+    "subject": "CSS transitions",
+    "alt": "Eight CSS transition tiles, with one square turned into a circle and another rotated.",
+    "clip": true
+  },
+  "Week13WebDevelopmentBasics/Day5CodingDay/Exercises/RobotAnimation": {
+    "id": "w13-d5-robot-animation",
+    "subject": "CSS robot animation",
+    "alt": "Green robot made of CSS shapes, tilting its head, waving one arm and moving its legs.",
+    "clip": true
+  },
+  "Week4AdvAsynchronousJavaScript/Day1AdvancedArrayMethods/Exercises/ExercisesXPGold": {
+    "id": "w04-d1-exercises-xp-gold",
+    "subject": "Array destructuring",
+    "alt": "Console joining a nested greeting into one sentence and freeing the 3 from its nested arrays.",
+    "clip": false
+  },
+  "Week4AdvAsynchronousJavaScript/Day1AdvancedArrayMethods/Exercises/ExercisesXPGold2": {
+    "id": "w04-d1-exercises-xp-gold-2",
+    "subject": "Array filters and deduplication",
+    "alt": "Console with a cleaned array, Ha! repeated three times and a turtle racing a rabbit.",
+    "clip": false
+  },
+  "Week4AdvAsynchronousJavaScript/Day1AdvancedArrayMethods/DailyChallenge/GoWildcats": {
+    "id": "w04-d1-go-wildcats",
+    "subject": "Wildcats team scores",
+    "alt": "Console listing four usernames, the winners becky and susy, and a total score of 71.",
+    "clip": false
+  },
+  "Week4AdvAsynchronousJavaScript/Day2AdvancedObjectMethods/Exercises/ExercisesXP": {
+    "id": "w04-d2-exercises-xp",
+    "subject": "Destructuring and classes",
+    "alt": "Console comparing array and object references before a cow named Lily introduces herself.",
+    "clip": false
+  },
+  "Week4AdvAsynchronousJavaScript/Day2AdvancedObjectMethods/DailyChallenge": {
+    "id": "w04-d2-daily-challenge",
+    "subject": "Video objects",
+    "alt": "Console where seven Video objects report who watched how many seconds of which video.",
+    "clip": false
+  },
+  "Week5MiniProjectAndTypeScript/Day2IntroductionToTypeScriptAndKeyConcepts/Exercises/ExercisesXP": {
+    "id": "w05-d2-exercises-xp",
+    "subject": "TypeScript fundamentals",
+    "alt": "Console showing what an admin, editor, viewer and guest may do, and two overloaded greetings.",
+    "clip": false
+  },
+  "Week5MiniProjectAndTypeScript/Day2IntroductionToTypeScriptAndKeyConcepts/Exercises/ExercisesXPGold": {
+    "id": "w05-d2-exercises-xp-gold",
+    "subject": "Typed parameters and tuples",
+    "alt": "Console with typed greetings, a min and max tuple, a playlist length and a traffic light cycle.",
+    "clip": false
+  },
+  "Week5MiniProjectAndTypeScript/Day2IntroductionToTypeScriptAndKeyConcepts/Exercises/ExercisesXPNinja": {
+    "id": "w05-d2-exercises-xp-ninja",
+    "subject": "Generics and safe parsing",
+    "alt": "Console parsing JSON safely: a keyboard with its price, an incomplete product and invalid text.",
+    "clip": false
+  },
+  "Week5MiniProjectAndTypeScript/Day2IntroductionToTypeScriptAndKeyConcepts/DailyChallenge/UnionTypeValidator": {
+    "id": "w05-d2-union-type-validator",
+    "subject": "Union type validator",
+    "alt": "Console validating form fields: userId is a valid string or number, a null field is invalid.",
+    "clip": false
+  },
+  "Week5MiniProjectAndTypeScript/Day3AdvancedTypeScriptConceptsAndApplications/Exercises/ExercisesXP": {
+    "id": "w05-d3-exercises-xp",
+    "subject": "TypeScript classes and interfaces",
+    "alt": "Console with an employee, Fido the dog barking, static sums and a gold member's details.",
+    "clip": false
+  },
+  "Week5MiniProjectAndTypeScript/Day3AdvancedTypeScriptConceptsAndApplications/Exercises/ExercisesXPGold": {
+    "id": "w05-d3-exercises-xp-gold",
+    "subject": "Abstract classes and access modifiers",
+    "alt": "Console with the pay of two engineers and a manager, sorted versions and a page history stack.",
+    "clip": false
+  },
+  "Week5MiniProjectAndTypeScript/Day3AdvancedTypeScriptConceptsAndApplications/Exercises/ExercisesXPNinja": {
+    "id": "w05-d3-exercises-xp-ninja",
+    "subject": "Generic repository and events",
+    "alt": "Console with a blank book record, typed login events and the permissions of three user roles.",
+    "clip": false
+  },
+  "Week5MiniProjectAndTypeScript/Day3AdvancedTypeScriptConceptsAndApplications/DailyChallenge": {
+    "id": "w05-d3-daily-challenge",
+    "subject": "Library system",
+    "alt": "Console of a digital library: a book not found, three stored titles and the library website.",
+    "clip": false
+  },
+  "Week5MiniProjectAndTypeScript/Day4AdvancedTypeScriptConceptsAndApplications/Exercises/ExercisesXP": {
+    "id": "w05-d4-exercises-xp",
+    "subject": "Intersection types and type guards",
+    "alt": "Console with a cast number, first elements, lengths and two employees described by position.",
+    "clip": false
+  },
+  "Week5MiniProjectAndTypeScript/Day4AdvancedTypeScriptConceptsAndApplications/Exercises/ExercisesXPGold": {
+    "id": "w05-d4-exercises-xp-gold",
+    "subject": "Intersection guards and generics",
+    "alt": "Console of a typed queue that removes alpha first and then shows beta as the next item.",
+    "clip": false
+  },
+  "Week5MiniProjectAndTypeScript/Day4AdvancedTypeScriptConceptsAndApplications/Exercises/ExercisesXPNinja": {
+    "id": "w05-d4-exercises-xp-ninja",
+    "subject": "Conditional and mapped types",
+    "alt": "Console where Nemo and Dory swim, Tweety flies and typed events report what was created.",
+    "clip": false
+  },
+  "Week5MiniProjectAndTypeScript/Day4AdvancedTypeScriptConceptsAndApplications/DailyChallenge": {
+    "id": "w05-d4-daily-challenge",
+    "subject": "Union type guards",
+    "alt": "Console greeting a user, pricing a product, totalling an order and flagging an unknown item.",
+    "clip": false
+  },
+  "Week5MiniProjectAndTypeScript/RemoteLearningTypeScript/Exercises/ExercisesXP": {
+    "id": "w05-remote-exercises-xp",
+    "subject": "Typed Redux counter",
+    "alt": "Typed Redux Toolkit counter showing 5 after several presses of its Increment button.",
+    "clip": true
+  },
+  "Week5MiniProjectAndTypeScript/RemoteLearningTypeScript/Exercises/RecipeFinder": {
+    "id": "w05-remote-recipe-finder",
+    "subject": "Recipe finder",
+    "alt": "Recipe finder filtered by lemon, with the chickpea bowl open beside its quantities and time.",
+    "clip": true
+  },
+  "Week7NodejsAndReact/Day4IntroductionToReact/Exercises/ExercisesXP": {
+    "id": "w07-d4-exercises-xp",
+    "subject": "React JSX fundamentals",
+    "alt": "React page with HTML tags written in JSX: a blue header, a styled paragraph and a link.",
+    "clip": false
+  },
+  "Week7NodejsAndReact/Day4IntroductionToReact/Exercises/ExercisesXPGold": {
+    "id": "w07-d4-exercises-xp-gold",
+    "subject": "React props and planet list",
+    "alt": "Three profile cards built from props and a numbered list of planets from Mercury to Saturn.",
+    "clip": false
+  },
+  "Week7NodejsAndReact/Day4IntroductionToReact/DailyChallenge/ReactCarousel": {
+    "id": "w07-d4-react-carousel",
+    "subject": "Destination photo carousel",
+    "alt": "Travel carousel on its Hong Kong slide, with arrows at the sides and four dots below.",
+    "clip": true
+  },
+  "Week7NodejsAndReact/Day4IntroductionToReact/Exercises/LandingPageUsingReact": {
+    "id": "w07-d4-landing-page-using-react",
+    "subject": "Neon Notes landing",
+    "alt": "Dark landing page of Neon Notes with a glowing headline, a start button and three features.",
+    "clip": false
+  },
+  "Week7NodejsAndReact/Day5ReactComponentsAndState/Exercises/ExercisesXP": {
+    "id": "w07-d5-exercises-xp",
+    "subject": "React state and effects",
+    "alt": "React page with a red Mustang, and the text typed in the field repeated after pressing Enter.",
+    "clip": true
+  },
+  "Week7NodejsAndReact/Day5ReactComponentsAndState/Exercises/ExercisesXPGold": {
+    "id": "w07-d5-exercises-xp-gold",
+    "subject": "React counter and controlled form",
+    "alt": "React counter stopped at its maximum of 10 above a signup form with a live preview of the entries.",
+    "clip": true
+  },
+  "Week7NodejsAndReact/Day5ReactComponentsAndState/Exercises/ExercisesXPGold2": {
+    "id": "w07-d5-exercises-xp-gold-2",
+    "subject": "Validated controlled fields",
+    "alt": "React profile form that keeps the entered name and asks for a valid email address in red.",
+    "clip": true
+  },
+  "Week7NodejsAndReact/Day5ReactComponentsAndState/Exercises/ExercisesXPNinja": {
+    "id": "w07-d5-exercises-xp-ninja",
+    "subject": "Clock and custom validation",
+    "alt": "Live local clock beside a profile form whose custom rules explain what to correct.",
+    "clip": true
+  },
+  "Week7NodejsAndReact/Day5ReactComponentsAndState/DailyChallenge/VotingApp": {
+    "id": "w07-d5-voting-app",
+    "subject": "Programming language voting",
+    "alt": "Language vote with Python leading on 50 percent, ahead of JavaScript, Java and Php.",
+    "clip": true
+  },
+  "Week8React/Day1MultipleComponentsAndEvents/Exercises/ExercisesXP": {
+    "id": "w08-d1-exercises-xp",
+    "subject": "Component lifecycle and errors",
+    "alt": "Error boundaries in React: one crash replaces two shared counters, but only one of the separate pair.",
+    "clip": true
+  },
+  "Week8React/Day1MultipleComponentsAndEvents/Exercises/ExercisesXPGold": {
+    "id": "w08-d1-exercises-xp-gold",
+    "subject": "Lift state to parent",
+    "alt": "React page where the parent adds up fruit likes, with an open accordion panel below.",
+    "clip": true
+  },
+  "Week8React/Day1MultipleComponentsAndEvents/Exercises/ExercisesXPNinja": {
+    "id": "w08-d1-exercises-xp-ninja",
+    "subject": "Class-based compass clock",
+    "alt": "Compass clock with four cardinal points and three hands beside the date and time fields.",
+    "clip": true
+  },
+  "Week8React/Day1MultipleComponentsAndEvents/DailyChallenge/FormContainer": {
+    "id": "w08-d1-form-container",
+    "subject": "Travel sign-up form",
+    "alt": "Travel sign-up form filled in for a trip to Iceland, mirrored in the entered information card.",
+    "clip": true
+  },
+  "Week8React/Day1MultipleComponentsAndEvents/Exercises/ErrorBoundary": {
+    "id": "w08-d1-error-boundary",
+    "subject": "React error boundary",
+    "alt": "Error boundary replacing one broken paragraph while the harbor picture beside it stays on the page.",
+    "clip": true
+  },
+  "Week8React/Day2AdvancedReact/Exercises/ExercisesXP": {
+    "id": "w08-d2-exercises-xp",
+    "subject": "Routing, JSON and POST",
+    "alt": "React Router tabs where the broken Shop page shows its error message above posts read from JSON.",
+    "clip": true
+  },
+  "Week8React/Day2AdvancedReact/Exercises/ExercisesXPGold": {
+    "id": "w08-d2-exercises-xp-gold",
+    "subject": "Lifecycle and color hooks",
+    "alt": "Favorite color text in blue after its button was pressed, next to the switch that blocks updates.",
+    "clip": true
+  },
+  "Week8React/Day2AdvancedReact/Exercises/ExercisesXPNinja": {
+    "id": "w08-d2-exercises-xp-ninja",
+    "subject": "Custom fetch hook",
+    "alt": "Custom fetch hook showing one todo and a user list narrowed down by the typed name.",
+    "clip": true
+  },
+  "Week8React/Day2AdvancedReact/DailyChallenge/DataAndServer": {
+    "id": "w08-d2-data-and-server",
+    "subject": "React-Express greeting",
+    "alt": "Greeting fetched from an Express API above a form whose message the server echoed back.",
+    "clip": true
+  },
+  "Week8React/Day2AdvancedReact/DailyChallenge/Form": {
+    "id": "w08-d2-form",
+    "subject": "Country autocomplete form",
+    "alt": "Country search box listing the countries that start with the typed letters, one of them highlighted.",
+    "clip": true
+  },
+  "Week8React/Day2AdvancedReact/Exercises/UsersAndPosts": {
+    "id": "w08-d2-users-and-posts",
+    "subject": "Users and posts",
+    "alt": "Profile page of one user with contact details and the list of posts they wrote.",
+    "clip": true
+  },
+  "Week8React/Day3ReactAdvancedHooks/Exercises/ExercisesXP": {
+    "id": "w08-d3-exercises-xp",
+    "subject": "Context, refs and reducer",
+    "alt": "Dark theme switched on above a text box that counts its characters while typing.",
+    "clip": true
+  },
+  "Week8React/Day3ReactAdvancedHooks/Exercises/ExercisesXPGold": {
+    "id": "w08-d3-exercises-xp-gold",
+    "subject": "Shopping cart and storage hooks",
+    "alt": "Three products beside a cart that holds a keyboard, two mice and headphones with the total in shekels.",
+    "clip": true
+  },
+  "Week8React/Day3ReactAdvancedHooks/Exercises/ExercisesXPNinja": {
+    "id": "w08-d3-exercises-xp-ninja",
+    "subject": "React memo and debounce",
+    "alt": "Two memo buttons after typing: the one with useCallback rendered once, the other nine times.",
+    "clip": true
+  },
+  "Week8React/Day3ReactAdvancedHooks/DailyChallenge/EnhancedTaskManager": {
+    "id": "w08-d3-enhanced-task-manager",
+    "subject": "Enhanced task manager",
+    "alt": "Task manager with filter buttons, one finished task crossed out and another being renamed in place.",
+    "clip": true
+  },
+  "Week8React/Day3ReactAdvancedHooks/Exercises/HeroloAssignment": {
+    "id": "w08-d3-herolo-assignment",
+    "subject": "Herolo weather forecast",
+    "alt": "Weather app in dark mode with the current temperature in Tel Aviv and five daily forecast cards.",
+    "clip": true
+  },
+  "Week8React/Day4MiniProject/DailyChallenge/Calculator": {
+    "id": "w08-d4-calculator",
+    "subject": "React calculator",
+    "alt": "Calculator form with its latest result and a short history of the last calculations.",
+    "clip": true
+  },
+  "Week8React/Day4MiniProject/Exercises/RandomQuoteGenerator": {
+    "id": "w08-d4-random-quote-generator",
+    "subject": "React random quotes",
+    "alt": "Quote card with its author and a New quote button, all painted in one random color.",
+    "clip": true
+  },
+  "Week8React/Day4MiniProject/Exercises/SnapShot": {
+    "id": "w08-d4-snap-shot",
+    "subject": "Snapshot photo gallery",
+    "alt": "Photo gallery with a search box, four category buttons and a row of mountain pictures.",
+    "clip": true
+  },
+  "Week9Redux/Day2ReduxOverviewAndConcepts/Exercises/ExercisesXP": {
+    "id": "w09-d2-exercises-xp",
+    "subject": "Redux counter and todos",
+    "alt": "Todo list with one finished task above the log of the last five Redux actions.",
+    "clip": true
+  },
+  "Week9Redux/Day2ReduxOverviewAndConcepts/Exercises/ExercisesXPGold": {
+    "id": "w09-d2-exercises-xp-gold",
+    "subject": "Shopping cart and coupons",
+    "alt": "Stationery cart with quantities, a ten percent coupon applied and the new total in shekels.",
+    "clip": true
+  },
+  "Week9Redux/Day2ReduxOverviewAndConcepts/Exercises/ExercisesXPNinja": {
+    "id": "w09-d2-exercises-xp-ninja",
+    "subject": "Undoable sticky notes",
+    "alt": "Sticky notes app with three notes on screen and Undo and Redo buttons counting their steps.",
+    "clip": true
+  },
+  "Week9Redux/Day2ReduxOverviewAndConcepts/DailyChallenge/PlannerApplication": {
+    "id": "w09-d2-planner-application",
+    "subject": "Redux day planner",
+    "alt": "Day planner with a date picker and three tasks for that day, one of them ticked off.",
+    "clip": true
+  },
+  "Week9Redux/Day3ReduxToolkitAppStructure/Exercises/ExercisesXP": {
+    "id": "w09-d3-exercises-xp",
+    "subject": "Redux Toolkit counter and todos",
+    "alt": "Counter slice showing 12 above a todo slice with one item done and one left.",
+    "clip": true
+  },
+  "Week9Redux/Day3ReduxToolkitAppStructure/Exercises/ExercisesXPGold": {
+    "id": "w09-d3-exercises-xp-gold",
+    "subject": "Book inventory genre filter",
+    "alt": "Book inventory filtered by the Fantasy genre, with the number of books on every genre button.",
+    "clip": true
+  },
+  "Week9Redux/Day3ReduxToolkitAppStructure/Exercises/ExercisesXPNinja": {
+    "id": "w09-d3-exercises-xp-ninja",
+    "subject": "Normalized users and posts",
+    "alt": "Posts written by one chosen user, with a box to post as them and Edit and Delete buttons.",
+    "clip": true
+  },
+  "Week9Redux/Day3ReduxToolkitAppStructure/DailyChallenge/PlannerApplication": {
+    "id": "w09-d3-planner-application",
+    "subject": "Redux Toolkit day planner",
+    "alt": "Weekly planner with a task count on every day and one day's tasks sorted by time.",
+    "clip": true
+  },
+  "Week9Redux/Day4ReduxToolkitAsync/Exercises/ExercisesXP": {
+    "id": "w09-d4-exercises-xp",
+    "subject": "Async thunks for posts and users",
+    "alt": "Latest posts loaded by an async thunk, each one signed with the name of its author.",
+    "clip": false
+  },
+  "Week9Redux/Day4ReduxToolkitAsync/Exercises/ExercisesXPGold": {
+    "id": "w09-d4-exercises-xp-gold",
+    "subject": "User directory with posts",
+    "alt": "User directory with one user selected and their posts loaded in the panel beside it.",
+    "clip": true
+  },
+  "Week9Redux/Day4ReduxToolkitAsync/Exercises/ExercisesXPNinja": {
+    "id": "w09-d4-exercises-xp-ninja",
+    "subject": "RTK Query todo list",
+    "alt": "Todo list kept by RTK Query with a new todo on top and finished ones crossed out.",
+    "clip": true
+  },
+  "Week9Redux/Day4ReduxToolkitAsync/DailyChallenge/AgeTracker": {
+    "id": "w09-d4-age-tracker",
+    "subject": "Async age counter",
+    "alt": "Age counter waiting one second, with a spinner beside the number and both buttons disabled.",
+    "clip": true
+  },
+  "Week9Redux/Day5ReduxMiniProject/Exercises/ExercisesXP": {
+    "id": "w09-d5-exercises-xp",
+    "subject": "Shekel expense tracker",
+    "alt": "Expense list in shekels with categories, a total and the sum spent in every category.",
+    "clip": true
+  },
+  "Week9Redux/Day5ReduxMiniProject/Exercises/ExercisesXPGold": {
+    "id": "w09-d5-exercises-xp-gold",
+    "subject": "Timed Redux quiz",
+    "alt": "Quiz question about Redux with the wrong pick in red, the right answer in green and the score.",
+    "clip": true
+  },
+  "Week9Redux/Day5ReduxMiniProject/Exercises/ExercisesXPNinja": {
+    "id": "w09-d5-exercises-xp-ninja",
+    "subject": "Kanban task board",
+    "alt": "Kanban board with To do, Doing and Done columns and cards moved along with arrow buttons.",
+    "clip": true
+  },
+  "Week9Redux/Day5ReduxMiniProject/DailyChallenge/ProductivityTracker": {
+    "id": "w09-d5-productivity-tracker",
+    "subject": "Category productivity tracker",
+    "alt": "Tasks grouped by category with a progress bar for work, study and health.",
+    "clip": true
+  },
+  "Week9Redux/RemoteLearningRedux/Exercises/EcommerceProductFilter": {
+    "id": "w09-remote-ecommerce-product-filter",
+    "subject": "Shop product filtering",
+    "alt": "Shop page filtered by category, maximum price and stock, showing only the matching products.",
+    "clip": true
+  },
+  "Week9Redux/RemoteLearningRedux/Exercises/MovieCollectionOrganizer": {
+    "id": "w09-remote-movie-collection-organizer",
+    "subject": "Movie collection",
+    "alt": "Movie collection sorted by rating, with star menus and watched marks on every film.",
+    "clip": true
+  },
+  "Week9Redux/RemoteLearningRedux/Exercises/TodoListManager": {
+    "id": "w09-remote-todo-list-manager",
+    "subject": "TodoMVC task manager",
+    "alt": "Todo manager footer with item count, filter buttons and a button that clears completed todos.",
+    "clip": true
+  },
+  "Week10AdvancedTypeScriptAndAuthentication/Day1UsingTypeScriptWithReact/Exercises/ExercisesXP": {
+    "id": "w10-d1-exercises-xp",
+    "subject": "Typed React components",
+    "alt": "Typed greetings for Kevin and Maya above a counter that reads 13 after its plus and minus buttons.",
+    "clip": true
+  },
+  "Week10AdvancedTypeScriptAndAuthentication/Day1UsingTypeScriptWithReact/Exercises/ExercisesXPGold": {
+    "id": "w10-d1-exercises-xp-gold",
+    "subject": "Typed reducer and theme",
+    "alt": "Shopping list with quantities, the eggs ticked as bought, just switched to the light theme.",
+    "clip": true
+  },
+  "Week10AdvancedTypeScriptAndAuthentication/Day1UsingTypeScriptWithReact/Exercises/ExercisesXPNinja": {
+    "id": "w10-d1-exercises-xp-ninja",
+    "subject": "Generic sortable data table",
+    "alt": "Typed country table sorted by population, from Japan with 124 million people downwards.",
+    "clip": true
+  },
+  "Week10AdvancedTypeScriptAndAuthentication/Day1UsingTypeScriptWithReact/DailyChallenge/TypeScriptReactTodo": {
+    "id": "w10-d1-type-script-react-todo",
+    "subject": "Typed React todo",
+    "alt": "Todo list sorted by priority: high tasks first, a low one completed and three left to do.",
+    "clip": true
+  },
+  "Week10AdvancedTypeScriptAndAuthentication/Day1UsingTypeScriptWithReact/DailyChallenge/BookList": {
+    "id": "w10-d1-book-list",
+    "subject": "Typed book list",
+    "alt": "Reading list with four fictional books on the shelf, the last one just added with the form.",
+    "clip": true
+  },
+  "Week10AdvancedTypeScriptAndAuthentication/Day2MiniProject/DailyChallenge/GenericData": {
+    "id": "w10-d2-generic-data",
+    "subject": "Generic Redux data fetcher",
+    "alt": "One generic data component with tabs for recipes, users, posts and todos, showing the users it loaded.",
+    "clip": true
+  },
+  "Week10AdvancedTypeScriptAndAuthentication/Day2MiniProject/Exercises/PersonalBook": {
+    "id": "w10-d2-personal-book",
+    "subject": "Personal reading list",
+    "alt": "Reading list of four books with status buttons for finished, reading and to read.",
+    "clip": true
+  },
+  "Week10AdvancedTypeScriptAndAuthentication/Day2MiniProject/Exercises/RecipeBookApp": {
+    "id": "w10-d2-recipe-book-app",
+    "subject": "Recipe book",
+    "alt": "Recipe book filtered by ingredient, with a favourite recipe open on its ingredients and steps.",
+    "clip": true
+  },
+  "Week10AdvancedTypeScriptAndAuthentication/Day4TypeScriptAuthenticationProject/Exercises/AdvancedFunctionalities": {
+    "id": "w10-d4-advanced-functionalities",
+    "subject": "Advanced authentication",
+    "alt": "Console of the sign-up rules: reader_02 gets the role user, a weak password three complaints.",
+    "clip": false
+  },
+  "Week10AdvancedTypeScriptAndAuthentication/Day4TypeScriptAuthenticationProject/Exercises/CollaborativeStorytellingApp": {
+    "id": "w10-d4-collaborative-storytelling-app",
+    "subject": "Collaborative storytelling",
+    "alt": "Shared story by maya with daniel as contributor, and the buttons to continue it or invite more.",
+    "clip": true
+  },
+  "Week10AdvancedTypeScriptAndAuthentication/RemoteLearningAuthAndTypeScript/Exercises/AuthenticationProject": {
+    "id": "w10-remote-authentication-project",
+    "subject": "Protected user profile",
+    "alt": "Protected profile page greeting Maya Levi, with an edited bio and the message Profile saved.",
+    "clip": true
+  },
+  "Week12FinalProject/Day1CapstoneSubmission/CapstoneProject": {
+    "id": "w12-d1-capstone-project",
+    "subject": "PERN capstone starter",
+    "alt": "Capstone starter list with four items added one by one, two of them already ticked as done.",
+    "clip": true
+  },
+  "Week14MoreTopicsAndInterviews/Day1AWSAndJWT/Exercises/JWTWithPERN": {
+    "id": "w14-d1-jwt-with-pern",
+    "subject": "JWT and PERN authentication",
+    "alt": "Protected profile greeting maya after signing up, with the note that the server checks the token.",
+    "clip": true
+  },
+  "Week14MoreTopicsAndInterviews/Day2DeployWithRender/Exercises/DeployReactAndNode": {
+    "id": "w14-d2-deploy-react-and-node",
+    "subject": "React and Node deployment",
+    "alt": "Deploy Tips card with advice for static sites and a green dot saying that the API is online.",
+    "clip": true
+  },
+  "Week14MoreTopicsAndInterviews/Day3FullStackDeployment/Exercises/DeployFullStackApp": {
+    "id": "w14-d3-deploy-full-stack-app",
+    "subject": "Full-stack guestbook deployment",
+    "alt": "Guestbook with three signed notes, newest first, each with its visitor, date and delete link.",
+    "clip": true
+  },
+  "Week14MoreTopicsAndInterviews/Day7MiniProjects/Exercises/MemeGenerator": {
+    "id": "w14-d7-meme-generator",
+    "subject": "Meme generator",
+    "alt": "Meme generator with the caption typed in the form drawn in big capitals over a landscape.",
+    "clip": true
+  },
+  "Week14MoreTopicsAndInterviews/Day7MiniProjects/Exercises/SearchBookApp": {
+    "id": "w14-d7-search-book-app",
+    "subject": "Google Books search",
+    "alt": "Book search results with cover, title, author and year, sorted from newest to oldest.",
+    "clip": true
+  },
+  "Week14MoreTopicsAndInterviews/Day7MiniProjects/Exercises/TicTacToe": {
+    "id": "w14-d7-tic-tac-toe",
+    "subject": "React tic-tac-toe",
+    "alt": "Tic tac toe against the computer: O wins and its winning line is highlighted.",
+    "clip": true
+  },
+  "Week14MoreTopicsAndInterviews/Day7MiniProjects/DailyChallenge/LoginAndRegister": {
+    "id": "w14-d7-login-and-register",
+    "subject": "Login and registration",
+    "alt": "Dashboard that opens after registration, welcoming Maya Levi with her email and joined date.",
+    "clip": true
+  },
+  "Week14MoreTopicsAndInterviews/Day7MiniProjects/Exercises/GoogleMap": {
+    "id": "w14-d7-google-map",
+    "subject": "Map coordinates and marker",
+    "alt": "Latitude and longitude form with a map grid and its marker moved to the chosen coordinates.",
+    "clip": true
+  },
+  "Week14MoreTopicsAndInterviews/Day8InterviewAssignments/Exercises/BalinkBookstore": {
+    "id": "w14-d8-balink-bookstore",
+    "subject": "Readroom bookstore",
+    "alt": "Paper Lantern, one of the shops of the Readroom bookstore, with three book covers and their prices.",
+    "clip": true
+  },
+  "Week14MoreTopicsAndInterviews/Day8InterviewAssignments/Exercises/TikalAssignment": {
+    "id": "w14-d8-tikal-assignment",
+    "subject": "Star Wars population",
+    "alt": "Bar chart comparing the population of five Star Wars planets, from Tatooine to Endor.",
+    "clip": false
+  },
+  "Week6DatabasesAndNodejs/Day1IntroductionToDatabases/Exercises/ExercisesXP": {
+    "id": "w06-d1-exercises-xp",
+    "subject": "Items and customers SQL",
+    "alt": "SQL editor and results: the three items of the shop, then only the ones that cost more than 80.",
+    "clip": false
+  },
+  "Week6DatabasesAndNodejs/Day1IntroductionToDatabases/Exercises/ExercisesXPPlus": {
+    "id": "w06-d1-exercises-xp-plus",
+    "subject": "Student name filters",
+    "alt": "SQL query with ILIKE and its result: the five students whose first name contains the letter a.",
+    "clip": false
+  },
+  "Week6DatabasesAndNodejs/Day1IntroductionToDatabases/Exercises/ExercisesXPGold": {
+    "id": "w06-d1-exercises-xp-gold",
+    "subject": "Paging students",
+    "alt": "SQL query that skips two students and returns the next three, with its result beside it.",
+    "clip": false
+  },
+  "Week6DatabasesAndNodejs/Day1IntroductionToDatabases/DailyChallenge/Actors": {
+    "id": "w06-d1-actors",
+    "subject": "Film actors database",
+    "alt": "SQL query and its result: five film actors ranked by number of Oscars, Matt Damon first.",
+    "clip": false
+  },
+  "Week6DatabasesAndNodejs/Day2DatabaseConcepts1/Exercises/ExercisesXP": {
+    "id": "w06-d2-exercises-xp",
+    "subject": "Shop and film queries",
+    "alt": "SQL result with the cheapest films of a rental store, starting with five at 0.99.",
+    "clip": false
+  },
+  "Week6DatabasesAndNodejs/Day2DatabaseConcepts1/Exercises/ExercisesXPGold": {
+    "id": "w06-d2-exercises-xp-gold",
+    "subject": "Music store SQL",
+    "alt": "SQL join that puts every album of the music store next to its artist and year.",
+    "clip": false
+  },
+  "Week6DatabasesAndNodejs/Day2DatabaseConcepts1/Exercises/ExercisesXPNinja": {
+    "id": "w06-d2-exercises-xp-ninja",
+    "subject": "Longest films and payments",
+    "alt": "SQL query for the five longest films, with the duration written as hours and minutes.",
+    "clip": false
+  },
+  "Week6DatabasesAndNodejs/Day2DatabaseConcepts1/DailyChallenge/SQLPuzzle": {
+    "id": "w06-d2-sql-puzzle",
+    "subject": "SQL NULL puzzle",
+    "alt": "SQL puzzle about NOT IN: the count is 0 with a NULL in the list and 2 once it is filtered out.",
+    "clip": false
+  },
+  "Week6DatabasesAndNodejs/Day3DatabaseConcepts2/Exercises/ExercisesXP": {
+    "id": "w06-d3-exercises-xp",
+    "subject": "Film reviews and cascades",
+    "alt": "SQL results before and after deleting a film: the cascade removes its customer review too.",
+    "clip": false
+  },
+  "Week6DatabasesAndNodejs/Day3DatabaseConcepts2/Exercises/ExercisesXPGold": {
+    "id": "w06-d3-exercises-xp-gold",
+    "subject": "Halloween viewing times",
+    "alt": "SQL totals of viewing time: 20.78 hours of safe films against 49.10 hours for all of them.",
+    "clip": false
+  },
+  "Week6DatabasesAndNodejs/Day3DatabaseConcepts2/Exercises/ExercisesXPNinja": {
+    "id": "w06-d3-exercises-xp-ninja",
+    "subject": "Multi-table film queries",
+    "alt": "SQL query that joins four tables to rank the five film categories with the most rentals.",
+    "clip": false
+  },
+  "Week6DatabasesAndNodejs/Day3DatabaseConcepts2/DailyChallenge/ItemsAndOrders": {
+    "id": "w06-d3-items-and-orders",
+    "subject": "Items and orders",
+    "alt": "SQL function that adds up an order: 119.90 for the first, 62.00 for the third and 0 for a missing one.",
+    "clip": false
+  },
+  "Week6DatabasesAndNodejs/Day3DatabaseConcepts2/DailyChallenge/TablesRelationships": {
+    "id": "w06-d3-tables-relationships",
+    "subject": "Joins through a junction table",
+    "alt": "Three-table join listing which student borrowed which book and when, then an average age of 11.5.",
+    "clip": false
+  },
+  "Week6DatabasesAndNodejs/Day4NodejsIntroduction/Exercises/ExercisesXPGold": {
+    "id": "w06-d4-exercises-xp-gold",
+    "subject": "Text and package helpers",
+    "alt": "The text take0-mix42 analysed: digits 042 extracted, the two-part name check false and two dates.",
+    "clip": true
+  },
+  "Week6DatabasesAndNodejs/Day4NodejsIntroduction/Exercises/ExercisesXPNinja": {
+    "id": "w06-d4-exercises-xp-ninja",
+    "subject": "City weather in the console",
+    "alt": "The weather command answering for Haifa with its local time, 21 degrees and a wind of 8 km/h.",
+    "clip": true
+  },
+  "Week6DatabasesAndNodejs/Day4NodejsIntroduction/Exercises/MoreNodejsChallenges": {
+    "id": "w06-d4-more-nodejs-challenges",
+    "subject": "Dates and the next holiday",
+    "alt": "Minutes lived since a birth date, hours left until New Year and the next public holiday in Israel.",
+    "clip": true
+  },
+  "Week6DatabasesAndNodejs/Day4NodejsIntroduction/DailyChallenge/NodejsAppAndNPM/task-1": {
+    "id": "w06-d4-nodejs-app-and-npm-task-1",
+    "subject": "Greeting module",
+    "alt": "The name Kevin typed in the form and the greet module answering with Hello, Kevin and a waving hand.",
+    "clip": true
+  },
+  "Week6DatabasesAndNodejs/Day4NodejsIntroduction/Exercises/ExercisesXP/exercise-1-commonjs-products": {
+    "id": "w06-d4-exercises-xp-exercise-1-commonjs-products",
+    "subject": "CommonJS product search",
+    "alt": "Searching a five-product list by name: 27-inch Monitor is found with its price and category.",
+    "clip": true
+  },
+  "Week6DatabasesAndNodejs/Day4NodejsIntroduction/DailyChallenge/NodejsAppAndNPM/task-2": {
+    "id": "w06-d4-nodejs-app-and-npm-task-2",
+    "subject": "Chalk colored message",
+    "alt": "Terminal output in colour: a title on blue, a green line, a yellow tip and an extra line in cyan.",
+    "clip": true
+  },
+  "Week6DatabasesAndNodejs/Day4NodejsIntroduction/Exercises/ExercisesXP/exercise-2-esm-average-age": {
+    "id": "w06-d4-exercises-xp-exercise-2-esm-average-age",
+    "subject": "ESM average age",
+    "alt": "Four ages, 28, 34, 23 and 31, entered as a list with the result: 4 people, average age 29.",
+    "clip": true
+  },
+  "Week6DatabasesAndNodejs/Day4NodejsIntroduction/DailyChallenge/NodejsAppAndNPM/task-3": {
+    "id": "w06-d4-nodejs-app-and-npm-task-3",
+    "subject": "Read text file",
+    "alt": "The file content printed with its heading: two lines about reading with the fs module, then Done.",
+    "clip": false
+  },
+  "Week6DatabasesAndNodejs/Day4NodejsIntroduction/Exercises/ExercisesXP/exercise-3-file-manager-commonjs": {
+    "id": "w06-d4-exercises-xp-exercise-3-file-manager-commonjs",
+    "subject": "CommonJS file manager",
+    "alt": "Hello World.txt read and a second file, Bye World.txt, written into the output folder.",
+    "clip": true
+  },
+  "Week6DatabasesAndNodejs/Day4NodejsIntroduction/Exercises/ExercisesXP/exercise-4-esm-todo/todoApp": {
+    "id": "w06-d4-exercises-xp-exercise-4-esm-todo-todo-app",
+    "subject": "Node todo application",
+    "alt": "Task list with Review changes and Water the cactus ticked and Write a unit test still pending.",
+    "clip": true
+  },
+  "Week6DatabasesAndNodejs/Day4NodejsIntroduction/Exercises/ExercisesXP/exercise-5-math-app/math-app": {
+    "id": "w06-d4-exercises-xp-exercise-5-math-app-math-app",
+    "subject": "Unique numbers with Lodash",
+    "alt": "The list 2, 2, 3, 3, 3, 6 reduced to its unique numbers 2, 3 and 6, with sum 11 and product 36.",
+    "clip": true
+  },
+  "Week6DatabasesAndNodejs/Day4NodejsIntroduction/Exercises/ExercisesXP/exercise-6-npm-beginner-chalk/npm-beginner": {
+    "id": "w06-d4-exercises-xp-exercise-6-npm-beginner-chalk-npm-beginner",
+    "subject": "Styled text with chalk",
+    "alt": "Three styled terminal lines from chalk, with NPM Beginner on blue, and one more line in yellow.",
+    "clip": true
+  },
+  "Week6DatabasesAndNodejs/Day4NodejsIntroduction/Exercises/ExercisesXP/exercise-7-file-explorer/file-explorer": {
+    "id": "w06-d4-exercises-xp-exercise-7-file-explorer-file-explorer",
+    "subject": "File copy and listing",
+    "alt": "Directory listing with source.txt and its new copy, destination.txt, plus the copied text.",
+    "clip": false
+  },
+  "Week6DatabasesAndNodejs/Day4NodejsIntroduction/DailyChallenge/NodejsAppAndNPM": {
+    "id": "w06-d4-nodejs-app-and-npm",
+    "subject": "Three modules in one app",
+    "alt": "One run of three modules: a greeting, a coloured message and the content of a text file.",
+    "clip": true
+  },
+  "Week6DatabasesAndNodejs/Day5NodejsWebServer/Exercises/ExercisesXP": {
+    "id": "w06-d5-exercises-xp",
+    "subject": "Blog and book APIs",
+    "alt": "A new book returned as JSON with HTTP 201, above the log of requests to the blog and book APIs.",
+    "clip": true
+  },
+  "Week6DatabasesAndNodejs/Day5NodejsWebServer/Exercises/ExercisesXPGold": {
+    "id": "w06-d5-exercises-xp-gold",
+    "subject": "Accounts, posts and todos",
+    "alt": "Login answering with a bearer token that expires in 900 seconds, after registering an account.",
+    "clip": true
+  },
+  "Week6DatabasesAndNodejs/Day5NodejsWebServer/DailyChallenge/EmojiGuessingGame": {
+    "id": "w06-d5-emoji-guessing-game",
+    "subject": "Emoji guessing game",
+    "alt": "Emoji to name with four options, and a scoreboard with a winning streak for player Dana.",
+    "clip": true
+  },
+  "Week7NodejsAndReact/Day1RoutesControllersAndMiddleware/Exercises/ExercisesXP": {
+    "id": "w07-d1-exercises-xp",
+    "subject": "Three routers, one server",
+    "alt": "The About page sent as HTML, over a log of requests to the books, todos and page routers.",
+    "clip": true
+  },
+  "Week7NodejsAndReact/Day1RoutesControllersAndMiddleware/Exercises/ExercisesXPGold": {
+    "id": "w07-d1-exercises-xp-gold",
+    "subject": "Validation and API key guards",
+    "alt": "A delete without the x-api-key header stopped with HTTP 401, over the log of earlier requests.",
+    "clip": true
+  },
+  "Week7NodejsAndReact/Day1RoutesControllersAndMiddleware/Exercises/ExercisesXPNinja": {
+    "id": "w07-d1-exercises-xp-ninja",
+    "subject": "Emoji greeting form",
+    "alt": "A name and an emoji posted as JSON, and the plain-text greeting that the server sends back.",
+    "clip": true
+  },
+  "Week7NodejsAndReact/Day1RoutesControllersAndMiddleware/DailyChallenge/TriviaQuizGame": {
+    "id": "w07-d1-trivia-quiz-game",
+    "subject": "Trivia quiz",
+    "alt": "Question five of a trivia quiz about browser languages, with a score of 4 out of 4 so far.",
+    "clip": true
+  },
+  "Week7NodejsAndReact/Day2SQLQueryBuilder/Exercises/ExercisesXP": {
+    "id": "w07-d2-exercises-xp",
+    "subject": "SQL-backed blog and books",
+    "alt": "PostgreSQL result with the book catalogue and the row returned after inserting The Time Machine.",
+    "clip": false
+  },
+  "Week7NodejsAndReact/Day2SQLQueryBuilder/Exercises/ExercisesXPGold": {
+    "id": "w07-d2-exercises-xp-gold",
+    "subject": "Knex store queries",
+    "alt": "Orders of a small store joined with the customer and product names, from a keyboard to green tea.",
+    "clip": false
+  },
+  "Week7NodejsAndReact/Day2SQLQueryBuilder/Exercises/ExercisesXPNinja": {
+    "id": "w07-d2-exercises-xp-ninja",
+    "subject": "Authors joined to books",
+    "alt": "Three seeded authors with their countries, and a join listing the books of Ursula K. Le Guin.",
+    "clip": false
+  },
+  "Week7NodejsAndReact/Day2SQLQueryBuilder/DailyChallenge/RegistrationAndLogin": {
+    "id": "w07-d2-registration-and-login",
+    "subject": "Registration and login",
+    "alt": "Registration form beside the saved users, each listed with only the length of the password hash.",
+    "clip": true
+  },
+  "Week7NodejsAndReact/Day3MiniProject/DailyChallenge/TaskAPI2": {
+    "id": "w07-d3-task-api2",
+    "subject": "User management API",
+    "alt": "Public profile of the registered user Dana Cohen, returned as JSON without the password.",
+    "clip": true
+  },
+  "Week7NodejsAndReact/Day3MiniProject/Exercises/MultiplayerStrategy": {
+    "id": "w07-d3-multiplayer-strategy",
+    "subject": "Territory multiplayer strategy",
+    "alt": "A finished game of Territory on a six by six board: mint wins with 16 cells against 15 for peach.",
+    "clip": true
+  },
+  "Week7NodejsAndReact/Day3MiniProject/Exercises/NotesApp": {
+    "id": "w07-d3-notes-app",
+    "subject": "Local terminal notes",
+    "alt": "Searching the notes for piano returns the saved note with its title, body and last update.",
+    "clip": true
+  },
+  "Week7NodejsAndReact/Day3MiniProject/Exercises/RealTimeChatApp": {
+    "id": "w07-d3-real-time-chat-app",
+    "subject": "Real-time chat",
+    "alt": "A chat room where Noa and Ariel plan a rehearsal, each message with its time and sender.",
+    "clip": true
+  },
+  "Week7NodejsAndReact/Day3MiniProject/Exercises/TaskManagementAPI": {
+    "id": "w07-d3-task-management-api",
+    "subject": "Persistent task API",
+    "alt": "A task updated to completed through the API, after an invalid value was rejected with HTTP 400.",
+    "clip": true
+  },
+  "Week7NodejsAndReact/RemoteLearningNodejs/Exercises/RSSFactsFeed": {
+    "id": "w07-remote-rss-facts-feed",
+    "subject": "RSS facts feed",
+    "alt": "An RSS feed filtered by the word nature, listing each matching title with its category.",
+    "clip": true
+  },
+  "Week10AdvancedTypeScriptAndAuthentication/Day3Authentication/Exercises/ExercisesXP": {
+    "id": "w10-d3-exercises-xp",
+    "subject": "Persistent JWT authentication",
+    "alt": "A session refreshed with a new access token, over the log of register, confirm and login calls.",
+    "clip": true
+  },
+  "Week11FinalProject/Day1FinalProjectScope/ProjectScope": {
+    "id": "w11-d1-project-scope",
+    "subject": "Hebrew vocabulary review",
+    "alt": "Hebrew flashcard for water with its Spanish translation, the review dates and three recall buttons.",
+    "clip": true
+  },
+  "Week12FinalProject/Day5DemoDay/DemoDayPresentation": {
+    "id": "w12-d5-demo-day-presentation",
+    "subject": "Five-minute talk rehearsal",
+    "alt": "Rehearsal mode on slide four of eight, Live demo, with the minutes left in a five-minute talk.",
+    "clip": true
+  },
+  "Week14MoreTopicsAndInterviews/Day1AWSAndJWT/Exercises/S3UploadsWithExpress": {
+    "id": "w14-d1-s3-uploads-with-express",
+    "subject": "S3 file uploads",
+    "alt": "Two stored files with their sizes, one with a download link that stays valid for five minutes.",
+    "clip": true
+  },
+  "Week14MoreTopicsAndInterviews/Day8InterviewAssignments/Exercises/FSSalesDashboard": {
+    "id": "w14-d8-fs-sales-dashboard",
+    "subject": "Sales dashboard",
+    "alt": "Monthly meeting statistics as JSON: two meetings in May 2026, each day with half of the total.",
+    "clip": true
+  }
+}

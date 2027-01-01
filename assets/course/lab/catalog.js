@@ -43,7 +43,7 @@ async function start() {
       if (api.ok) {
         local = await api.json();
         $("setup").hidden = true;
-        $("all").href = "https://kevincusnir.netlify.app/code.html?demos=1";
+        $("all").href = "https://kevincusnir.com/demos";
         $("intro").textContent =
           "The local companion is connected. Start a Node exercise, query a fresh database or rehearse a talk. Use fictional inputs. Closing the lab ends the practice session.";
       }

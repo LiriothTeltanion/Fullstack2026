@@ -24,7 +24,18 @@ RUNTIMES = {
 }
 
 
-def export(pages: bool):
+def original_pages() -> set[str]:
+    """Files behind "Open original" in the web lab, including pages not called index.html."""
+    manifest = json.loads((ROOT / "assets/course/vanilla/manifest.json").read_text("utf8"))
+    return {
+        file[1:] if file.startswith("/") else f"{folder}/{file}"
+        for folder, item in manifest["items"].items()
+        if item["mode"] == "page"
+        for file in item["files"]
+    }
+
+
+def export(pages_host: bool):
     if OUT.exists():
         raise FileExistsError("Build in a clean checkout: _site already exists.")
     count = verify(ROOT, built=True)
@@ -33,6 +44,7 @@ def export(pages: bool):
     originals = {unescape(x) for x in re.findall(r'class="btn original" href="([^"]+)/index.html"', html)}
     if not originals or not originals.issubset(routes):
         raise ValueError("Check original exercise links.")
+    pages = original_pages()
     tracked = subprocess.check_output(["git", "ls-files", "-z"], cwd=ROOT).decode().split("\0")
     files = set(SHELL) | {"lessons.json"}
     for name in tracked:
@@ -40,7 +52,7 @@ def export(pages: bool):
         if name.startswith(("assets/course/", "python-demo/")):
             if path.suffix in BROWSER | {".sql"} or name == "python-demo/session.py":
                 files.add(name)
-        elif any(name.startswith(d + "/") for d in originals) and path.suffix in BROWSER:
+        elif name in pages or any(name.startswith(d + "/") for d in originals) and path.suffix in BROWSER:
             if path.name not in {"config.example.js", "package.json", "package-lock.json"}:
                 files.add(name)
     for folder, extensions in RUNTIMES.items():
@@ -55,7 +67,7 @@ def export(pages: bool):
             raise ValueError(f"Unsafe path: {name}")
         dest.parent.mkdir(parents=True, exist_ok=True)
         if name == "404.html":
-            base = "/Fullstack2026/" if pages else "/"
+            base = "/Fullstack2026/" if pages_host else "/"
             dest.write_text(src.read_text("utf8").replace('="/', '="' + base), encoding="utf8")
         elif name.startswith("Week") and src.suffix == ".html":
             page = src.read_text("utf8")
@@ -72,7 +84,7 @@ def export(pages: bool):
                 inspect_source(name, src.read_text("utf8"))
             shutil.copyfile(src, dest)
     entries = [urlsplit(d["href"]).path for d in routes.values()]
-    expected = set(entries) | {d + "/index.html" for d in originals}
+    expected = set(entries) | {d + "/index.html" for d in originals} | pages
     if not expected.issubset(files):
         raise ValueError(sorted(expected - files))
     print(f"{len(files)} files, {count} demos, {len(originals)} originals:", Counter(x.split("/")[0] for x in entries))
