@@ -1,6 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync, readdirSync } from 'node:fs';
+import { createHash } from 'node:crypto';
 
 const root = new URL('../../assets/course/', import.meta.url);
 const read = name => JSON.parse(readFileSync(new URL(name, root), 'utf8'));
@@ -44,10 +45,75 @@ test('every exercise has its own picture with a specific description', () => {
   assert.equal(new Set(demos.map(folder => art[folder].alt)).size, demos.length);
 });
 
+// Compare encoded image content, not container metadata. A renamed copy or a
+// duplicate screenshot with different EXIF/XMP data is still the same picture.
+function stillContent(bytes, name) {
+  assert.equal(bytes.readUInt32LE(4) + 8, bytes.length, name + ': RIFF container size');
+  let image;
+  let offset = 12;
+  while (offset + 8 <= bytes.length) {
+    const kind = bytes.toString('ascii', offset, offset + 4);
+    const size = bytes.readUInt32LE(offset + 4);
+    const start = offset + 8;
+    const end = start + size;
+    assert.ok(end <= bytes.length, name + ': truncated WebP chunk');
+    assert.ok(kind !== 'ANIM' && kind !== 'ANMF', name + ': expected a still screenshot');
+    if (kind === 'VP8 ' || kind === 'VP8L') {
+      assert.equal(image, undefined, name + ': multiple still image chunks');
+      const payload = bytes.subarray(start, end);
+      let width, height;
+      if (kind === 'VP8 ') {
+        assert.ok(payload.length >= 10, name);
+        assert.equal(payload.subarray(3, 6).toString('hex'), '9d012a', name + ': VP8 keyframe');
+        width = payload.readUInt16LE(6) & 0x3fff;
+        height = payload.readUInt16LE(8) & 0x3fff;
+      } else {
+        assert.ok(payload.length >= 5, name);
+        assert.equal(payload[0], 0x2f, name + ': VP8L signature');
+        const dimensions = payload.readUInt32LE(1);
+        width = (dimensions & 0x3fff) + 1;
+        height = ((dimensions >>> 14) & 0x3fff) + 1;
+      }
+      image = { width, height, hash: createHash('sha256').update(payload).digest('hex') };
+    }
+    offset = end + (size % 2);
+  }
+  assert.equal(offset, bytes.length, name + ': incorrect padding');
+  assert.ok(image, name + ': no still image found');
+  return image;
+}
+
+test('every screenshot-only exercise has two unique, lightweight source windows', () => {
+  const fingerprints = new Set();
+  for (const folder of demos) {
+    const id = art[folder].id;
+    fingerprints.add(stillContent(webp(id + '.webp'), folder).hash);
+  }
+  assert.equal(fingerprints.size, demos.length);
+  let sourceShots = 0;
+  for (const folder of demos) {
+    const { id, clip } = art[folder];
+    if (clip) continue;
+    for (const suffix of ['code1', 'code2']) {
+      const name = id + '.' + suffix + '.webp';
+      const bytes = webp(name);
+      assert.ok(bytes.length < 60_000, name + ': source screenshot exceeds 60 kB');
+      const { width, height, hash } = stillContent(bytes, name);
+      assert.equal(width, 720, name);
+      assert.equal(height, 450, name);
+      assert.ok(!fingerprints.has(hash), name + ': duplicate exercise or source picture');
+      fingerprints.add(hash);
+      sourceShots++;
+    }
+  }
+  assert.equal(sourceShots, 2 * demos.filter(folder => !art[folder].clip).length);
+});
+
 test('there are no leftover pictures from renamed or removed exercises', () => {
   const ids = Object.values(art);
   const icons = ids.map(({ id }) => id + '.svg');
-  const previews = ids.flatMap(({ id, clip }) => [id + '.webp', ...(clip ? [id + '.clip.webp'] : [])]);
+  const previews = ids.flatMap(({ id, clip }) => [id + '.webp',
+    ...(clip ? [id + '.clip.webp'] : [id + '.code1.webp', id + '.code2.webp'])]);
   const files = folder => readdirSync(new URL(folder, root)).filter(name => name !== 'README.md');
   assert.deepEqual(files('icons/').sort(), icons.sort());
   assert.deepEqual(files('previews/').sort(), previews.sort());
