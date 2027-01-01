@@ -38,6 +38,17 @@ I wrote these exercises, mini-projects and tests during fourteen weeks of full-s
 
 ## See it in action
 
+**New on 1 January 2027 — the demo player grew up.** The deployed showcase now premieres five real exercises in a 30-second KC ✦ LT homepage reel, extends 144 exercise recordings, and traces 133 exercise results back to their source in 18-second tours. This reel is the same one the live homepage plays; select it to open the current player.
+
+<a href="https://kevincusnir.com/fullstack2026">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/course/previews/w01-d1-exercises-xp.webp">
+    <img src="assets/course/demo-reel.gif" width="100%" alt="Thirty-second KC star LT homepage reel premiering five real Fullstack2026 exercises in the current demo player">
+  </picture>
+</a>
+
+*Reel shipped 1 January 2027 with the current player. With reduced motion, a still from the new exercise previews is shown instead. The December tour below stays as the earlier version, for comparison.*
+
 <a href="https://kevincusnir.com/fullstack2026">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/readme/screens/showcase-demo-still.jpg">
@@ -470,7 +481,7 @@ Distributed under the [MIT License](LICENSE).
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LiriothTeltanion/LiriothTeltanion/bf431e9359c02235126bd863726f793f1b528e57/assets/brand/kc-lt-signature-v3b-on-dark.svg">
-    <img src="https://raw.githubusercontent.com/LiriothTeltanion/LiriothTeltanion/bf431e9359c02235126bd863726f793f1b528e57/assets/brand/kc-lt-signature-v3b-on-light.svg" width="160" alt="Kevin Cusnir / Lirioth Teltanion signature">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/readme/kc-lt-signature-v3b-on-dark.svg">
+    <img src="./assets/readme/kc-lt-signature-v3b-on-light.svg" width="160" alt="Kevin Cusnir / Lirioth Teltanion signature">
   </picture>
 </div>
