@@ -13,9 +13,9 @@ I wrote these exercises, mini-projects and tests during fourteen weeks of full-s
 
 **[Run Python](https://kevin-fullstack2026.vercel.app/python-demo/index.html?exercise=Week1Python%2FRemoteLearningPython%2FExercises%2FFibonacci)** · **[Query PostgreSQL](https://kevin-fullstack2026.vercel.app/lab.html?folder=Week6DatabasesAndNodejs%2FDay3DatabaseConcepts2%2FDailyChallenge%2FItemsAndOrders)** · **[Try React](https://kevin-fullstack2026.vercel.app/react/lab-45/index.html)**
 
-[All 277 demos](https://kevincusnir.com/demos) · [My portfolio](https://kevincusnir.com/en/) · [Español](#es) · [עברית](#he)
+[All 277 demos](https://kevincusnir.com/fullstack2026) · [My portfolio](https://kevincusnir.com/en/) · [Español](#es) · [עברית](#he)
 
-**Open all demos:** [Vercel](https://kevin-fullstack2026.vercel.app/code.html?demos=1) · [GitHub Pages](https://liriothteltanion.github.io/Fullstack2026/code.html?demos=1) · [Netlify (alternate; may lag)](https://kevincusnir.netlify.app/code.html?demos=1)
+**Open all demos:** [Vercel](https://kevin-fullstack2026.vercel.app/) · [GitHub Pages](https://liriothteltanion.github.io/Fullstack2026/) · [Netlify (alternate; may lag)](https://kevincusnir.netlify.app/)
 
 </div>
 
@@ -30,7 +30,7 @@ I wrote these exercises, mini-projects and tests during fourteen weeks of full-s
 | Area | What to explore |
 |---|---|
 | **Course** | [Fourteen weeks of code](#-the-course-journey), from Python to React and Redux. |
-| **Try it** | [277 interactive demos](https://kevincusnir.com/demos) · [Exercise showcase](https://kevincusnir.com/fullstack2026) · [Weather app](https://fullstack2026-herolo.onrender.com/) · [Storytelling app](https://fullstack2026-storytelling.onrender.com/) |
+| **Try it** | [277 interactive demos](https://kevincusnir.com/fullstack2026) · [Exercise showcase](https://kevincusnir.com/fullstack2026) · [Weather app](https://fullstack2026-herolo.onrender.com/) · [Storytelling app](https://fullstack2026-storytelling.onrender.com/) |
 | **Practice** | [49 hands-on labs](https://kevin-fullstack2026.vercel.app/live-labs.html) · [Run 34 Node projects locally](tools/live-labs/) · [See sample results](tools/live-labs/#how-to-inspect-a-result) |
 | **Built with** | Python, JavaScript, TypeScript, React, Redux Toolkit, Node.js, Express and PostgreSQL. |
 | **Checks** | More than 100 test files, linting, type checks and a repository audit in GitHub Actions. |
@@ -49,10 +49,10 @@ Recorded on the live site on 27 December 2026.
 
 ### On your phone
 
-[Open the demo library](https://kevincusnir.com/demos), choose **All demos**, search for `Fibonacci` and tap **Open**. Each screenshot also opens the page it shows.
+[Open the demo library](https://kevincusnir.com/fullstack2026), choose **Explore all 277 demos**, search for `Fibonacci` and tap **Open demo**. The first screenshot opens the catalogue; the other two open the exercises.
 
 <p align="center">
-  <a href="https://kevincusnir.com/demos"><img src="assets/readme/screens/mobile-source-library.jpg" width="31%" alt="Source library on a phone with All demos selected and 277 results"></a>
+  <a href="https://kevincusnir.com/fullstack2026"><img src="assets/readme/screens/mobile-source-library.jpg" width="31%" alt="Source library on a phone with All demos selected and 277 results"></a>
   <a href="https://kevin-fullstack2026.vercel.app/python-demo/index.html?exercise=Week1Python%2FRemoteLearningPython%2FExercises%2FFibonacci"><img src="assets/readme/screens/mobile-fibonacci.jpg" width="31%" alt="Python output for input 7 showing the sequence 0, 1, 1, 2, 3, 5, 8"></a>
   <a href="https://kevin-fullstack2026.vercel.app/lab.html?folder=Week6DatabasesAndNodejs%2FDay3DatabaseConcepts2%2FDailyChallenge%2FItemsAndOrders"><img src="assets/readme/screens/mobile-order-totals.jpg" width="31%" alt="PostgreSQL results showing order 1 at 119.90 and order 3 at 62.00"></a>
 </p>
@@ -240,7 +240,7 @@ In the [exercise showcase](https://kevincusnir.com/fullstack2026), choose **Reac
 
 ### Choose an exercise and change the result
 
-The [demo index](https://kevincusnir.com/demos) covers all 277 exercise folders. A demo is one interactive entry point per folder. Some folders have several programs. Each lab identifies what runs locally.
+The [demo index](https://kevincusnir.com/fullstack2026) covers all 277 exercise folders. A demo is one interactive entry point per folder. Some folders have several programs. Each lab identifies what runs locally.
 
 | Exercises | What to try |
 |---|---|
