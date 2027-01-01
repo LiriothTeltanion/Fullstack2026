@@ -3,6 +3,7 @@
 [build]
   publish = "."
   command = "npm run demos:build"
+  ignore = "node tools/netlify-ignore.mjs"
 
 [[headers]]
   for = "/*"
