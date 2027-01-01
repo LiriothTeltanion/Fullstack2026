@@ -19,24 +19,41 @@
       .replace(/[*_#]/g, '').trim();
     return title && title.length < 110 ? title : fallback;
   }
-  // The SVG originates exclusively in the bundled icon module, never a file's content.
-  // Parse in an inert document and reject a non-SVG result before inserting.
+  // Each exercise has its own picture files, named in assets/course/art.json.
   function iconFor(folder) {
     const wrap = textNode('span', '', 'icon-wrap');
     wrap.setAttribute('aria-hidden', 'true');
-    const svg = typeof window.demoIcon === 'function' && window.demoIcon(folder);
-    if (typeof svg === 'string') {
-      const parsed = new DOMParser().parseFromString(svg, 'image/svg+xml');
-      if (parsed.documentElement.localName === 'svg' && parsed.documentElement.namespaceURI === 'http://www.w3.org/2000/svg') {
-        wrap.append(document.importNode(parsed.documentElement, true));
-      }
-    }
-    if (!wrap.hasChildNodes()) wrap.append(textNode('span', '⌘', 'fallback-icon'));
+    const art = state.art.get(folder);
+    if (art) {
+      const icon = new Image(52, 52);
+      icon.alt = '';
+      icon.loading = 'lazy';
+      icon.src = 'assets/course/icons/' + art.id + '.svg';
+      wrap.append(icon);
+    } else wrap.append(textNode('span', '⌘', 'fallback-icon'));
     return wrap;
+  }
+  function showPicture(file) {
+    const art = file.primary && state.art.get(file.folder);
+    window.coursePreviews?.stop();
+    el('shot').hidden = !art;
+    if (!art) return;
+    const link = textNode('a', '', 'preview');
+    link.href = file.demo.href;
+    link.tabIndex = -1;
+    if (art.clip) link.dataset.clip = 'assets/course/previews/' + art.id + '.clip.webp';
+    const still = new Image(720, 450);
+    still.alt = art.alt;
+    still.src = 'assets/course/previews/' + art.id + '.webp';
+    link.append(still);
+    el('shot-picture').replaceChildren(link);
+    el('shot-subject').textContent = art.subject;
+    el('shot-text').textContent = art.alt;
+    window.coursePreviews?.watch(el('shot'));
   }
   const compare = new Intl.Collator('en', { numeric: true }).compare;
   const PAGE = 40;
-  const state = { files: [], matches: [], byPath: new Map(), examples: new Map(), position: 0, folder: '', labs: false, demos: false, routes: new Map() };
+  const state = { files: [], matches: [], byPath: new Map(), examples: new Map(), position: 0, folder: '', labs: false, demos: false, routes: new Map(), art: new Map() };
   let debounce, generation = 0;
   function textNode(tag, value, cls) {
     const element = document.createElement(tag);
@@ -57,8 +74,9 @@
     const primary = !!demo && name === 'README.md' && folder === parent;
     const heading = example ? example[1] : primary ? demoTitle(source, folder) : name;
     const context = (primary ? parts.slice(1, -1) : parts.slice(1)).reverse().map(words).join(' · ');
-    const label = [path, context, type, heading].join(' ').toLowerCase();
-    return { path, source, folder, name, type, week, context, heading, label, code: source.toLowerCase(), example, demo, primary };
+    const subject = state.art.get(parent)?.subject || '';
+    const label = [path, context, type, heading, primary ? subject : ''].join(' ').toLowerCase();
+    return { path, source, folder, name, type, week, context, heading, label, code: source.toLowerCase(), example, demo, demoFolder: parent, primary };
   }
   function filterKinds(selected = el('kind').value) {
     const mode = state.demos ? 'demos' : 'files';
@@ -155,7 +173,8 @@
       const info = textNode('span', '', 'file-info');
       info.append(textNode('small', 'Week ' + file.week + '  /  ' + (state.demos && file.demo ? file.demo.label : file.type + (file.example ? '  /  Run' : file.demo ? '  /  '+file.demo.label : ''))));
       info.append(textNode('b', file.heading));
-      const context = file.context || words(file.folder);
+      const subject = state.demos && state.art.get(file.folder)?.subject;
+      const context = subject || file.context || words(file.folder);
       info.append(textNode('span', context, 'file-context'));
       if (state.demos && file.demo) {
         item.classList.add('has-icon');
@@ -227,7 +246,8 @@
     const icon = el('file-icon');
     icon.hidden = !file.demo;
     icon.replaceChildren();
-    if (file.demo) icon.append(...iconFor(file.folder).childNodes);
+    if (file.demo) icon.append(...iconFor(file.demoFolder).childNodes);
+    showPicture(file);
     el('directory').textContent = file.folder.split('/').join(' / ');
     el('demo').hidden = !file.demo;
     if (file.demo) {
@@ -323,8 +343,11 @@
       return res.json();
     };
     try {
-      const [rows, labs, routes] = await Promise.all([get('lessons.json'), get('assets/course/examples.json'), get('assets/course/demos.json')]);
+      const [rows, labs, routes, art] = await Promise.all([
+        get('lessons.json'), get('assets/course/examples.json'), get('assets/course/demos.json'), get('assets/course/art.json')
+      ]);
       state.routes = new Map(Object.entries(routes));
+      state.art = new Map(Object.entries(art));
       el('demo-count').textContent = number(state.routes.size);
       state.examples = new Map(labs.map(item => [item[0],item]));
       state.files = rows.map(makeFile).sort((a,b) => compare(a.path,b.path));

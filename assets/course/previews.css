@@ -1,0 +1,11 @@
+/* Exercise previews: a still of the exercise running, and its recorded clip on top while it plays. */
+.preview { position: relative; display: block; aspect-ratio: 16 / 10; overflow: hidden; background: #081526; }
+.preview img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: left top; }
+.preview .clip { position: absolute; inset: 0; }
+.preview[data-clip]::after {
+  content: ""; position: absolute; right: 10px; bottom: 10px; width: 30px; height: 30px; border-radius: 50%;
+  border: 1px solid #ffffff40; transition: opacity .2s;
+  background: #061226d9 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M9 6.5v11l9-5.5z' fill='%23eaf5ff'/%3E%3C/svg%3E") center / 22px;
+}
+.preview[data-state="playing"]::after { opacity: 0; }
+@media (prefers-reduced-motion: reduce) { .preview[data-clip]::after { transition: none; } }

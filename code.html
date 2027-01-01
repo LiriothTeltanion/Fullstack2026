@@ -10,7 +10,8 @@
 <meta name="description" content="Search source files and exercise instructions from fourteen weeks of full-stack development. Open interactive demos across every week.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b1029'/%3E%3Ctext x='32' y='42' font-size='28' text-anchor='middle' fill='%2367e8f9' font-family='Segoe UI,Arial' font-weight='800'%3EKC%3C/text%3E%3C/svg%3E">
 <link rel="stylesheet" href="assets/course/reader.css">
-<script defer src="assets/course/demo-icons.js"></script>
+<link rel="stylesheet" href="assets/course/previews.css">
+<script defer src="assets/course/previews.js"></script>
 <script defer src="assets/course/reader.js"></script>
 </head>
 <body>
@@ -68,6 +69,10 @@
           <a id="demo" hidden>▶ Open demo</a>
           <button id="run" type="button" hidden>▶ Run</button>
         </div>
+      </div>
+      <div id="shot" hidden>
+        <div id="shot-picture"></div>
+        <div class="shot-text"><h3 id="shot-subject"></h3><p id="shot-text"></p></div>
       </div>
       <div id="preview" hidden>
         <div class="activity"><span id="preview-title"></span><button id="stop" type="button">Close preview</button></div>

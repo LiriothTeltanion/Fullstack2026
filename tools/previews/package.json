@@ -1,0 +1,10 @@
+{
+  "name": "fullstack2026-previews",
+  "private": true,
+  "type": "module",
+  "description": "Captures the picture on each exercise card from the exercise running in a browser.",
+  "dependencies": {
+    "playwright-core": "1.66.1",
+    "sharp": "0.35.6"
+  }
+}

@@ -223,9 +223,9 @@ aside { background:#09172a; }
 .file b { color:#ecf7ff; margin:4px 0; font-weight:720; }
 .file small { color:#8cd9fb; font-weight:650; font-size:.73rem; line-height:1.2; letter-spacing:.01em; }
 .file .file-context { color:#adbed1; font-size:.76rem; line-height:1.3; overflow-wrap:anywhere; }
-.file.has-icon { display:grid; grid-template-columns:44px minmax(0,1fr); align-items:start; gap:10px; }
-.icon-wrap, .file .icon-wrap { display:grid; align-items:center; justify-items:center; width:44px; height:44px; min-width:0; flex-shrink:0; border-radius:12px; background:#0b233a; border:1px solid #325572; overflow:hidden; color:#a3e7fa; }
-.icon-wrap svg { display:block; width:44px; height:44px; max-width:100%; max-height:100%; }
+.file.has-icon { display:grid; grid-template-columns:52px minmax(0,1fr); align-items:start; gap:10px; }
+.icon-wrap, .file .icon-wrap { display:grid; align-items:center; justify-items:center; width:52px; height:52px; min-width:0; flex-shrink:0; color:#a3e7fa; }
+.icon-wrap img { display:block; width:100%; height:100%; }
 .icon-wrap .fallback-icon { font-size:1.3rem; line-height:1; color:#a3e7fa; }
 .demo-row { border-bottom:1px solid #253d54; gap:4px; padding-block:3px; }
 .demo-row:last-child { border-bottom:0; }
@@ -237,7 +237,12 @@ aside { background:#09172a; }
 #directory { margin:17px 0 10px; color:#a0bfd6; font-size:.75rem; letter-spacing:.012em; }
 .title-row { display:flex; gap:13px; align-items:center; }
 .file-title { min-width:0; }
-.title-row #file-icon { width:50px; height:50px; }
+.title-row #file-icon { width:64px; height:64px; }
+#shot { display:grid; grid-template-columns:minmax(0,1.35fr) minmax(0,1fr); gap:20px; align-items:center; padding:18px 20px; background:#0a1a2c; border-bottom:1px solid #284969; }
+#shot[hidden] { display:none; }
+#shot .preview { border-radius:12px; border:1px solid #325572; }
+#shot h3 { margin:0 0 6px; font-size:1.12rem; line-height:1.3; color:#ecf7ff; }
+#shot p { margin:0; color:#bdd2e6; font-size:.9rem; line-height:1.55; }
 #file-kicker { color:#98d9f0; font-size:.76rem; font-weight:650; margin-bottom:3px; }
 #filename { font-size:clamp(1.15rem,2.8vw,1.85rem); color:#f4fbff; font-weight:740; overflow-wrap:anywhere; }
 .context { padding-top:11px; border-top:1px solid #2d4860; }
@@ -263,6 +268,7 @@ aside { background:#09172a; }
   .file-head { padding:12px; }
 }
 @media (max-width: 600px) {
+  #shot { grid-template-columns:1fr; gap:12px; padding:14px; }
   .shell { width:calc(100% - 24px); }
   .hero { padding-top:22px; }
   .hero-mark { display:none; }
