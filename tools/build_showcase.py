@@ -298,6 +298,7 @@ TEMPLATE = """<!doctype html>
 <title>Fullstack2026 · Exercise Showcase</title>
 <meta name="description" content="Every exercise, daily challenge and mini project from my Developers Institute full-stack bootcamp, with a working browser demo for each exercise.">
 <meta name="color-scheme" content="dark">
+<link rel="stylesheet" href="assets/course/project-links.css">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b1029'/%3E%3Ctext x='32' y='42' font-size='28' text-anchor='middle' fill='%2367e8f9' font-family='Segoe UI,Arial' font-weight='800'%3EKC%3C/text%3E%3C/svg%3E">
 <style>
 :root {
@@ -448,6 +449,12 @@ footer { border-top: 1px solid var(--line); padding: 24px 0 40px; color: var(--m
 <footer>
   <div class="wrap">
     <p>Kevin Cusnir · <a href="https://github.com/LiriothTeltanion">@LiriothTeltanion</a> · <a href="{{REPO}}">Fullstack2026 on GitHub</a></p>
+    <nav class="project-links" aria-label="Kevin Cusnir’s projects and links">
+      <a href="https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/links/" lang="en" hreflang="en">All projects</a>
+      <a href="https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/es/links/" lang="es" hreflang="es">Todos los proyectos</a>
+      <a href="https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/he/links/" lang="he" hreflang="he" dir="rtl">כל הפרויקטים</a>
+      <a href="https://linktr.ee/kevincusnir">Linktree</a>
+    </nav>
     <p>Built with AI-assisted tooling; I reviewed, tested and can explain every change.</p>
   </div>
 </footer>
