@@ -15,6 +15,8 @@ I wrote these exercises, mini-projects and tests during fourteen weeks of full-s
 
 [All 277 demos](https://kevincusnir.netlify.app/code.html?demos=1) · [My portfolio](https://kevincusnir.com/en/) · [Español](#es) · [עברית](#he)
 
+**Open all demos:** [Vercel](https://kevin-fullstack2026.vercel.app/code.html?demos=1) · [GitHub Pages](https://liriothteltanion.github.io/Fullstack2026/code.html?demos=1)
+
 </div>
 
 ## Three exercises you can run in a browser
