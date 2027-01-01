@@ -101,298 +101,1148 @@ const glyphs = Object.freeze({
   "upload": "M6 23v8h26v-8M19 6v20m-8-12 8-8 8 8"
 });
 const topics = Object.freeze({
-  "Week1Python/Day1StartingwithPython/DailyChallenge/BuildUpAString": "text",
-  "Week1Python/Day1StartingwithPython/Exercises/ExercisesXP": "code",
-  "Week1Python/Day1StartingwithPython/Exercises/ExercisesXPGold": "calendar",
-  "Week1Python/Day1StartingwithPython/Exercises/ExercisesXPNinja": "terminal",
-  "Week1Python/Day1StartingwithPython/Exercises/RemoteExercisePasswordChecker": "lock",
-  "Week1Python/Day2ListsIteratingAndFormattingData/DailyChallenge/GoldHappyBirthday": "cake",
-  "Week1Python/Day2ListsIteratingAndFormattingData/DailyChallenge/ListAndStrings": "list",
-  "Week1Python/Day2ListsIteratingAndFormattingData/Exercises/ExercisesXP": "collection",
-  "Week1Python/Day2ListsIteratingAndFormattingData/Exercises/ExercisesXPGold": "repeat",
-  "Week1Python/Day2ListsIteratingAndFormattingData/Exercises/ExercisesXPNinja": "loop",
-  "Week1Python/Day2ListsIteratingAndFormattingData/Exercises/RemoteExerciseTrickyCounter": "count",
-  "Week1Python/Day3Dictionaries/DailyChallenge/CaesarCypher": "cipher",
-  "Week1Python/Day3Dictionaries/DailyChallenge/Dictionaries": "dictionary",
-  "Week1Python/Day3Dictionaries/Exercises/ExercisesXP": "wallet",
-  "Week1Python/Day3Dictionaries/Exercises/ExercisesXPGold": "calendar",
-  "Week1Python/Day3Dictionaries/Exercises/ExercisesXPNinja": "car",
-  "Week1Python/Day3Dictionaries/Exercises/ExercisesXPPlus": "chart",
-  "Week1Python/Day3Dictionaries/Exercises/RemoteExerciseListComprehension": "list",
-  "Week1Python/Day3Dictionaries/Exercises/TimedChallenge1": "reverse",
-  "Week1Python/Day3Dictionaries/Exercises/TimedChallenge2": "math",
-  "Week1Python/Day4Functions/DailyChallenge/CoffeeShopMenuManager": "coffee",
-  "Week1Python/Day4Functions/DailyChallenge/SolveTheMatrix": "grid",
-  "Week1Python/Day4Functions/Exercises/ExercisesXP": "function",
-  "Week1Python/Day4Functions/Exercises/ExercisesXPGold": "calendar",
-  "Week1Python/Day4Functions/Exercises/ExercisesXPNinja": "radio",
-  "Week1Python/Day4Functions/Exercises/TimedChallenge1": "count",
-  "Week1Python/Day5MiniProject/DailyChallenge/AdvancedAlgorithm": "pair",
-  "Week1Python/Day5MiniProject/DailyChallenge/Challenges": "sort",
-  "Week1Python/Day5MiniProject/Exercises/Challenges1": "code",
-  "Week1Python/Day5MiniProject/Exercises/Challenges2": "star",
-  "Week1Python/Day5MiniProject/Exercises/Hangman": "hangman",
-  "Week1Python/Day5MiniProject/Exercises/RemoteExerciseFindDuplicates": "copy",
-  "Week1Python/Day5MiniProject/Exercises/RemoteExerciseOurFirstGUI": "window",
-  "Week1Python/Day5MiniProject/Exercises/TicTacToe": "tictactoe",
-  "Week1Python/RemoteLearningPython/Exercises/Fibonacci": "fibonacci",
-  "Week2OOP/Day1IntroductiontoOOP/DailyChallenge": "farm",
-  "Week2OOP/Day1IntroductiontoOOP/Exercises/ExercisesXP": "paw",
-  "Week2OOP/Day1IntroductiontoOOP/Exercises/ExercisesXPGold": "circle",
-  "Week2OOP/Day1IntroductiontoOOP/Exercises/ExercisesXPNinja": "phone",
-  "Week2OOP/Day2OOPInheritanceEncapsulationPolymorphism/DailyChallenge/DNA": "dna",
-  "Week2OOP/Day2OOPInheritanceEncapsulationPolymorphism/DailyChallenge/Pagination": "pages",
-  "Week2OOP/Day2OOPInheritanceEncapsulationPolymorphism/Exercises/ExercisesXP": "tree",
-  "Week2OOP/Day2OOPInheritanceEncapsulationPolymorphism/Exercises/ExercisesXPGold": "bank",
-  "Week2OOP/Day2OOPInheritanceEncapsulationPolymorphism/Exercises/ExercisesXPNinja": "grid",
-  "Week2OOP/Day3OOPandModules/DailyChallenge/Circle": "circle",
-  "Week2OOP/Day3OOPandModules/DailyChallenge/Translator": "translate",
-  "Week2OOP/Day3OOPandModules/DailyChallenge/UserInfo": "user",
-  "Week2OOP/Day3OOPandModules/Exercises/ExercisesXP": "cube",
-  "Week2OOP/Day3OOPandModules/Exercises/ExercisesXPGold": "clock",
-  "Week2OOP/Day3OOPandModules/Exercises/ExercisesXPNinja": "thermometer",
-  "Week2OOP/Day3OOPandModules/Exercises/RemoteExerciseExtendingList": "list",
-  "Week2OOP/Day4PythonFileIOJSONandAPI/DailyChallenge/TextAnalysis": "text",
-  "Week2OOP/Day4PythonFileIOJSONandAPI/Exercises/ExercisesXP": "file",
-  "Week2OOP/Day4PythonFileIOJSONandAPI/Exercises/ExercisesXPGold": "coffee",
-  "Week2OOP/Day4PythonFileIOJSONandAPI/Exercises/ExercisesXPNinja": "heart",
-  "Week2OOP/Day4PythonFileIOJSONandAPI/Exercises/SysGuessGame": "dice",
-  "Week2OOP/Day4PythonFileIOJSONandAPI/Exercises/TranslatorUsingFiles": "translate",
-  "Week2OOP/Day5MiniProject/DailyChallenge/Modules": "timer",
-  "Week2OOP/Day5MiniProject/DailyChallenge/OOPQuiz": "cards",
-  "Week2OOP/Day5MiniProject/Exercises/AnagramChecker": "text",
-  "Week2OOP/Day5MiniProject/Exercises/RockPaperScissors": "game",
-  "Week2OOP/Day5MiniProject/Exercises/WeatherApp": "weather",
-  "Week2OOP/RemoteLearningOOP/DailyChallenge/AirManagement": "plane",
-  "Week2OOP/RemoteLearningOOP/Exercises/MiniProjectVaccines": "syringe",
-  "Week14MoreTopicsAndInterviews/Day8InterviewAssignments/Exercises/JuniorDeveloperAssignment": "meme",
-  "Week3JavaScriptandDOM/Day1IntroductiontoJavaScript/Exercises/ExercisesXP": "collection",
-  "Week3JavaScriptandDOM/Day1IntroductiontoJavaScript/Exercises/ExercisesXPGold": "branch",
-  "Week3JavaScriptandDOM/Day1IntroductiontoJavaScript/Exercises/ExercisesXPNinja": "chart",
-  "Week3JavaScriptandDOM/Day1IntroductiontoJavaScript/DailyChallenge/DailyChallengeNotBad": "text",
-  "Week3JavaScriptandDOM/Day1IntroductiontoJavaScript/DailyChallenge/DailyChallengeStars": "star",
-  "Week3JavaScriptandDOM/Day1IntroductiontoJavaScript/DailyChallenge/BubbleSort": "sort",
-  "Week3JavaScriptandDOM/Day2FunctionsandDOMIntroduction/Exercises/ExercisesXP": "window",
-  "Week3JavaScriptandDOM/Day2FunctionsandDOMIntroduction/Exercises/ExercisesXPGold": "grid",
-  "Week3JavaScriptandDOM/Day2FunctionsandDOMIntroduction/Exercises/ExercisesXPNinja": "calendar",
-  "Week3JavaScriptandDOM/Day2FunctionsandDOMIntroduction/Exercises/BuildFacebook1": "user",
-  "Week3JavaScriptandDOM/Day2FunctionsandDOMIntroduction/Exercises/BuildFacebook2": "users",
-  "Week3JavaScriptandDOM/Day2FunctionsandDOMIntroduction/DailyChallenge/DailyChallengePlanets": "planet",
-  "Week3JavaScriptandDOM/Day2FunctionsandDOMIntroduction/DailyChallenge/WordsInTheStars": "star",
-  "Week3JavaScriptandDOM/Day3LearningDOMEvents/Exercises/ExercisesXP": "form",
-  "Week3JavaScriptandDOM/Day3LearningDOMEvents/Exercises/ExercisesXPAnimations": "animation",
-  "Week3JavaScriptandDOM/Day3LearningDOMEvents/Exercises/ExercisesXPGold": "form",
-  "Week3JavaScriptandDOM/Day3LearningDOMEvents/Exercises/ExercisesXPNinja": "calculator",
-  "Week3JavaScriptandDOM/Day3LearningDOMEvents/DailyChallenge/Letters": "text",
-  "Week3JavaScriptandDOM/Day3LearningDOMEvents/DailyChallenge/TellTheStory": "book",
-  "Week3JavaScriptandDOM/Day3LearningDOMEvents/Exercises/MiniProjectCreateaSignInForm": "lock",
-  "Week3JavaScriptandDOM/Day4AdvancedJavaScriptFunctions/Exercises/ExercisesXP": "function",
-  "Week3JavaScriptandDOM/Day4AdvancedJavaScriptFunctions/Exercises/ExercisesXPGold": "tree",
-  "Week3JavaScriptandDOM/Day4AdvancedJavaScriptFunctions/Exercises/ExercisesXPNinja": "text",
-  "Week3JavaScriptandDOM/Day4AdvancedJavaScriptFunctions/DailyChallenge/Groceries": "basket",
-  "Week3JavaScriptandDOM/Day5MiniProject/DailyChallenge/TodoList": "todo",
-  "Week3JavaScriptandDOM/Day5MiniProject/Exercises/drumset-mini": "drum",
-  "Week3JavaScriptandDOM/Day5MiniProject/Exercises/MiniProjectColoringGame": "palette",
-  "Week3JavaScriptandDOM/RemoteLearningJSAndDOM/Exercises/OptionalJSExercises": "text",
-  "Week3JavaScriptandDOM/RemoteLearningJSAndDOM/Exercises/ExercisesXP1/exercise1_todo": "todo",
-  "Week3JavaScriptandDOM/RemoteLearningJSAndDOM/Exercises/ExercisesXP1/exercise2_color_guess": "palette",
-  "Week3JavaScriptandDOM/RemoteLearningJSAndDOM/Exercises/ExercisesXP1/exercise3_calculator": "calculator",
-  "Week3JavaScriptandDOM/RemoteLearningJSAndDOM/Exercises/ExercisesXP1/exercise4_whack_a_mole": "game",
-  "Week3JavaScriptandDOM/RemoteLearningJSAndDOM/Exercises/ExercisesXP2/exercise1_timer": "timer",
-  "Week3JavaScriptandDOM/RemoteLearningJSAndDOM/Exercises/ExercisesXP2/exercise2_move_box": "animation",
-  "Week3JavaScriptandDOM/RemoteLearningJSAndDOM/Exercises/ExercisesXP2/exercise3_drag_drop": "drag",
-  "Week4AdvAsynchronousJavaScript/Day1AdvancedArrayMethods/Exercises/ExercisesXP": "form",
-  "Week4AdvAsynchronousJavaScript/Day1AdvancedArrayMethods/Exercises/ExercisesXPNinja": "filter",
-  "Week4AdvAsynchronousJavaScript/Day1AdvancedArrayMethods/Exercises/ExercisesXPNinja2": "game",
-  "Week4AdvAsynchronousJavaScript/Day1AdvancedArrayMethods/DailyChallenge/CarInventory": "car",
-  "Week4AdvAsynchronousJavaScript/Day2AdvancedObjectMethods/Exercises/ExercisesXPGold": "cube",
-  "Week4AdvAsynchronousJavaScript/Day2AdvancedObjectMethods/Exercises/ExercisesXPNinja": "bird",
-  "Week4AdvAsynchronousJavaScript/Day3HTTPAndFormMethodGETAndPOST/Exercises/ExercisesXP": "form",
-  "Week4AdvAsynchronousJavaScript/Day3HTTPAndFormMethodGETAndPOST/Exercises/ExercisesXPGold": "user",
-  "Week4AdvAsynchronousJavaScript/Day3HTTPAndFormMethodGETAndPOST/DailyChallenge/HTMLForm": "form",
-  "Week4AdvAsynchronousJavaScript/Day3HTTPAndFormMethodGETAndPOST/DailyChallenge/TrueOrFalse": "check",
-  "Week4AdvAsynchronousJavaScript/Day3HTTPAndFormMethodGETAndPOST/Exercises/RandomQuoteGenerator": "quote",
-  "Week4AdvAsynchronousJavaScript/Day4AsynchronousJavaScript/Exercises/ExercisesXP": "chain",
-  "Week4AdvAsynchronousJavaScript/Day4AsynchronousJavaScript/Exercises/ExercisesXPGold": "timer",
-  "Week4AdvAsynchronousJavaScript/Day4AsynchronousJavaScript/DailyChallenge/PlayWithWords": "radio",
-  "Week4AdvAsynchronousJavaScript/Day5FetchAndAsyncAwait/Exercises/ExercisesXP": "cloud",
-  "Week4AdvAsynchronousJavaScript/Day5FetchAndAsyncAwait/Exercises/ExercisesXPGold": "cloud",
-  "Week4AdvAsynchronousJavaScript/Day5FetchAndAsyncAwait/Exercises/ExercisesXPNinja": "timer",
-  "Week4AdvAsynchronousJavaScript/Day5FetchAndAsyncAwait/DailyChallenge/GifsReference": "meme",
-  "Week4AdvAsynchronousJavaScript/Day5FetchAndAsyncAwait/DailyChallenge/PromiseAll": "sunrise",
-  "Week5MiniProjectAndTypeScript/Day1MiniProject/DailyChallenge/CurrencyConverter": "money",
-  "Week5MiniProjectAndTypeScript/Day1MiniProject/Exercises/Pokedex": "game",
-  "Week5MiniProjectAndTypeScript/Day1MiniProject/StarWarsWebApp": "planet",
-  "Week13WebDevelopmentBasics/Day1HTMLAndCSS/Exercises/LandingPage": "music",
-  "Week13WebDevelopmentBasics/Day1HTMLAndCSS/DailyChallenge/Avengers": "lightning",
-  "Week13WebDevelopmentBasics/Day2GitAndGitHub/Exercises/LoginPage": "lock",
-  "Week13WebDevelopmentBasics/Day2GitAndGitHub/DailyChallenge/CommandLine": "terminal",
-  "Week13WebDevelopmentBasics/Day2GitAndGitHub/DailyChallenge/MediaQueries": "window",
-  "Week13WebDevelopmentBasics/Day2GitAndGitHub/Exercises/ShoppingWebsite": "basket",
-  "Week13WebDevelopmentBasics/Day3CSSGridAndLayout/DailyChallenge/CSSPatternNinja": "grid",
-  "Week13WebDevelopmentBasics/Day3CSSGridAndLayout/Exercises/MyCV": "user",
-  "Week13WebDevelopmentBasics/Day3CSSGridAndLayout/Exercises/ThreeLandingPages": "window",
-  "Week13WebDevelopmentBasics/Day3CSSGridAndLayout/DailyChallenge/CSSPattern": "grid",
-  "Week13WebDevelopmentBasics/Day3CSSGridAndLayout/Exercises/CSSLayout": "window",
-  "Week13WebDevelopmentBasics/Day4Bootstrap/Exercises/RecreateLandingPage": "todo",
-  "Week13WebDevelopmentBasics/Day4Bootstrap/Exercises/RecreateLandingPage2": "music",
-  "Week13WebDevelopmentBasics/Day4Bootstrap/DailyChallenge/WildAndWackyVegetables": "leaf",
-  "Week13WebDevelopmentBasics/Day4Bootstrap/Exercises/StartupLandingPage": "window",
-  "Week13WebDevelopmentBasics/Day5CodingDay/Exercises/PortfolioProject": "user",
-  "Week13WebDevelopmentBasics/Day5CodingDay/DailyChallenge/CSSAnimation": "animation",
-  "Week13WebDevelopmentBasics/Day5CodingDay/Exercises/RobotAnimation": "robot",
-  "Week4AdvAsynchronousJavaScript/Day1AdvancedArrayMethods/Exercises/ExercisesXPGold": "list",
-  "Week4AdvAsynchronousJavaScript/Day1AdvancedArrayMethods/Exercises/ExercisesXPGold2": "sort",
-  "Week4AdvAsynchronousJavaScript/Day1AdvancedArrayMethods/DailyChallenge/GoWildcats": "game",
-  "Week4AdvAsynchronousJavaScript/Day2AdvancedObjectMethods/Exercises/ExercisesXP": "cube",
-  "Week4AdvAsynchronousJavaScript/Day2AdvancedObjectMethods/DailyChallenge": "video",
-  "Week5MiniProjectAndTypeScript/Day2IntroductionToTypeScriptAndKeyConcepts/Exercises/ExercisesXP": "type",
-  "Week5MiniProjectAndTypeScript/Day2IntroductionToTypeScriptAndKeyConcepts/Exercises/ExercisesXPGold": "type",
-  "Week5MiniProjectAndTypeScript/Day2IntroductionToTypeScriptAndKeyConcepts/Exercises/ExercisesXPNinja": "shield",
-  "Week5MiniProjectAndTypeScript/Day2IntroductionToTypeScriptAndKeyConcepts/DailyChallenge/UnionTypeValidator": "shield",
-  "Week5MiniProjectAndTypeScript/Day3AdvancedTypeScriptConceptsAndApplications/Exercises/ExercisesXP": "tree",
-  "Week5MiniProjectAndTypeScript/Day3AdvancedTypeScriptConceptsAndApplications/Exercises/ExercisesXPGold": "lock",
-  "Week5MiniProjectAndTypeScript/Day3AdvancedTypeScriptConceptsAndApplications/Exercises/ExercisesXPNinja": "chain",
-  "Week5MiniProjectAndTypeScript/Day3AdvancedTypeScriptConceptsAndApplications/DailyChallenge": "book",
-  "Week5MiniProjectAndTypeScript/Day4AdvancedTypeScriptConceptsAndApplications/Exercises/ExercisesXP": "type",
-  "Week5MiniProjectAndTypeScript/Day4AdvancedTypeScriptConceptsAndApplications/Exercises/ExercisesXPGold": "cube",
-  "Week5MiniProjectAndTypeScript/Day4AdvancedTypeScriptConceptsAndApplications/Exercises/ExercisesXPNinja": "tree",
-  "Week5MiniProjectAndTypeScript/Day4AdvancedTypeScriptConceptsAndApplications/DailyChallenge": "filter",
-  "Week5MiniProjectAndTypeScript/RemoteLearningTypeScript/Exercises/ExercisesXP": "type",
-  "Week5MiniProjectAndTypeScript/RemoteLearningTypeScript/Exercises/RecipeFinder": "book",
-  "Week7NodejsAndReact/Day4IntroductionToReact/Exercises/ExercisesXP": "code",
-  "Week7NodejsAndReact/Day4IntroductionToReact/Exercises/ExercisesXPGold": "grid",
-  "Week7NodejsAndReact/Day4IntroductionToReact/DailyChallenge/ReactCarousel": "image",
-  "Week7NodejsAndReact/Day4IntroductionToReact/Exercises/LandingPageUsingReact": "music",
-  "Week7NodejsAndReact/Day5ReactComponentsAndState/Exercises/ExercisesXP": "window",
-  "Week7NodejsAndReact/Day5ReactComponentsAndState/Exercises/ExercisesXPGold": "count",
-  "Week7NodejsAndReact/Day5ReactComponentsAndState/Exercises/ExercisesXPGold2": "form",
-  "Week7NodejsAndReact/Day5ReactComponentsAndState/Exercises/ExercisesXPNinja": "clock",
-  "Week7NodejsAndReact/Day5ReactComponentsAndState/DailyChallenge/VotingApp": "vote",
-  "Week8React/Day1MultipleComponentsAndEvents/Exercises/ExercisesXP": "shield",
-  "Week8React/Day1MultipleComponentsAndEvents/Exercises/ExercisesXPGold": "tree",
-  "Week8React/Day1MultipleComponentsAndEvents/Exercises/ExercisesXPNinja": "clock",
-  "Week8React/Day1MultipleComponentsAndEvents/DailyChallenge/FormContainer": "plane",
-  "Week8React/Day1MultipleComponentsAndEvents/Exercises/ErrorBoundary": "shield",
-  "Week8React/Day2AdvancedReact/Exercises/ExercisesXP": "route",
-  "Week8React/Day2AdvancedReact/Exercises/ExercisesXPGold": "animation",
-  "Week8React/Day2AdvancedReact/Exercises/ExercisesXPNinja": "cloud",
-  "Week8React/Day2AdvancedReact/DailyChallenge/DataAndServer": "server",
-  "Week8React/Day2AdvancedReact/DailyChallenge/Form": "form",
-  "Week8React/Day2AdvancedReact/Exercises/UsersAndPosts": "users",
-  "Week8React/Day3ReactAdvancedHooks/Exercises/ExercisesXP": "function",
-  "Week8React/Day3ReactAdvancedHooks/Exercises/ExercisesXPGold": "basket",
-  "Week8React/Day3ReactAdvancedHooks/Exercises/ExercisesXPNinja": "timer",
-  "Week8React/Day3ReactAdvancedHooks/DailyChallenge/EnhancedTaskManager": "todo",
-  "Week8React/Day3ReactAdvancedHooks/Exercises/HeroloAssignment": "weather",
-  "Week8React/Day4MiniProject/DailyChallenge/Calculator": "calculator",
-  "Week8React/Day4MiniProject/Exercises/RandomQuoteGenerator": "quote",
-  "Week8React/Day4MiniProject/Exercises/SnapShot": "image",
-  "Week9Redux/Day2ReduxOverviewAndConcepts/Exercises/ExercisesXP": "count",
-  "Week9Redux/Day2ReduxOverviewAndConcepts/Exercises/ExercisesXPGold": "basket",
-  "Week9Redux/Day2ReduxOverviewAndConcepts/Exercises/ExercisesXPNinja": "notes",
-  "Week9Redux/Day2ReduxOverviewAndConcepts/DailyChallenge/PlannerApplication": "calendar",
-  "Week9Redux/Day3ReduxToolkitAppStructure/Exercises/ExercisesXP": "todo",
-  "Week9Redux/Day3ReduxToolkitAppStructure/Exercises/ExercisesXPGold": "book",
-  "Week9Redux/Day3ReduxToolkitAppStructure/Exercises/ExercisesXPNinja": "users",
-  "Week9Redux/Day3ReduxToolkitAppStructure/DailyChallenge/PlannerApplication": "calendar",
-  "Week9Redux/Day4ReduxToolkitAsync/Exercises/ExercisesXP": "cloud",
-  "Week9Redux/Day4ReduxToolkitAsync/Exercises/ExercisesXPGold": "users",
-  "Week9Redux/Day4ReduxToolkitAsync/Exercises/ExercisesXPNinja": "cloud",
-  "Week9Redux/Day4ReduxToolkitAsync/DailyChallenge/AgeTracker": "clock",
-  "Week9Redux/Day5ReduxMiniProject/Exercises/ExercisesXP": "money",
-  "Week9Redux/Day5ReduxMiniProject/Exercises/ExercisesXPGold": "quiz",
-  "Week9Redux/Day5ReduxMiniProject/Exercises/ExercisesXPNinja": "kanban",
-  "Week9Redux/Day5ReduxMiniProject/DailyChallenge/ProductivityTracker": "chart",
-  "Week9Redux/RemoteLearningRedux/Exercises/EcommerceProductFilter": "basket",
-  "Week9Redux/RemoteLearningRedux/Exercises/MovieCollectionOrganizer": "video",
-  "Week9Redux/RemoteLearningRedux/Exercises/TodoListManager": "todo",
-  "Week10AdvancedTypeScriptAndAuthentication/Day1UsingTypeScriptWithReact/Exercises/ExercisesXP": "type",
-  "Week10AdvancedTypeScriptAndAuthentication/Day1UsingTypeScriptWithReact/Exercises/ExercisesXPGold": "type",
-  "Week10AdvancedTypeScriptAndAuthentication/Day1UsingTypeScriptWithReact/Exercises/ExercisesXPNinja": "grid",
-  "Week10AdvancedTypeScriptAndAuthentication/Day1UsingTypeScriptWithReact/DailyChallenge/TypeScriptReactTodo": "todo",
-  "Week10AdvancedTypeScriptAndAuthentication/Day1UsingTypeScriptWithReact/DailyChallenge/BookList": "book",
-  "Week10AdvancedTypeScriptAndAuthentication/Day2MiniProject/DailyChallenge/GenericData": "cloud",
-  "Week10AdvancedTypeScriptAndAuthentication/Day2MiniProject/Exercises/PersonalBook": "book",
-  "Week10AdvancedTypeScriptAndAuthentication/Day2MiniProject/Exercises/RecipeBookApp": "coffee",
-  "Week10AdvancedTypeScriptAndAuthentication/Day4TypeScriptAuthenticationProject/Exercises/AdvancedFunctionalities": "lock",
-  "Week10AdvancedTypeScriptAndAuthentication/Day4TypeScriptAuthenticationProject/Exercises/CollaborativeStorytellingApp": "book",
-  "Week10AdvancedTypeScriptAndAuthentication/RemoteLearningAuthAndTypeScript/Exercises/AuthenticationProject": "user",
-  "Week12FinalProject/Day1CapstoneSubmission/CapstoneProject": "rocket",
-  "Week14MoreTopicsAndInterviews/Day1AWSAndJWT/Exercises/JWTWithPERN": "lock",
-  "Week14MoreTopicsAndInterviews/Day2DeployWithRender/Exercises/DeployReactAndNode": "cloud",
-  "Week14MoreTopicsAndInterviews/Day3FullStackDeployment/Exercises/DeployFullStackApp": "server",
-  "Week14MoreTopicsAndInterviews/Day7MiniProjects/Exercises/MemeGenerator": "meme",
-  "Week14MoreTopicsAndInterviews/Day7MiniProjects/Exercises/SearchBookApp": "book",
-  "Week14MoreTopicsAndInterviews/Day7MiniProjects/Exercises/TicTacToe": "tictactoe",
-  "Week14MoreTopicsAndInterviews/Day7MiniProjects/DailyChallenge/LoginAndRegister": "lock",
-  "Week14MoreTopicsAndInterviews/Day7MiniProjects/Exercises/GoogleMap": "map",
-  "Week14MoreTopicsAndInterviews/Day8InterviewAssignments/Exercises/BalinkBookstore": "book",
-  "Week14MoreTopicsAndInterviews/Day8InterviewAssignments/Exercises/TikalAssignment": "planet",
-  "Week6DatabasesAndNodejs/Day1IntroductionToDatabases/Exercises/ExercisesXP": "basket",
-  "Week6DatabasesAndNodejs/Day1IntroductionToDatabases/Exercises/ExercisesXPPlus": "user",
-  "Week6DatabasesAndNodejs/Day1IntroductionToDatabases/Exercises/ExercisesXPGold": "user",
-  "Week6DatabasesAndNodejs/Day1IntroductionToDatabases/DailyChallenge/Actors": "video",
-  "Week6DatabasesAndNodejs/Day2DatabaseConcepts1/Exercises/ExercisesXP": "table",
-  "Week6DatabasesAndNodejs/Day2DatabaseConcepts1/Exercises/ExercisesXPGold": "music",
-  "Week6DatabasesAndNodejs/Day2DatabaseConcepts1/Exercises/ExercisesXPNinja": "video",
-  "Week6DatabasesAndNodejs/Day2DatabaseConcepts1/DailyChallenge/SQLPuzzle": "puzzle",
-  "Week6DatabasesAndNodejs/Day3DatabaseConcepts2/Exercises/ExercisesXP": "video",
-  "Week6DatabasesAndNodejs/Day3DatabaseConcepts2/Exercises/ExercisesXPGold": "video",
-  "Week6DatabasesAndNodejs/Day3DatabaseConcepts2/Exercises/ExercisesXPNinja": "tree",
-  "Week6DatabasesAndNodejs/Day3DatabaseConcepts2/DailyChallenge/ItemsAndOrders": "basket",
-  "Week6DatabasesAndNodejs/Day3DatabaseConcepts2/DailyChallenge/TablesRelationships": "tree",
-  "Week6DatabasesAndNodejs/Day4NodejsIntroduction/Exercises/ExercisesXPGold": "package",
-  "Week6DatabasesAndNodejs/Day4NodejsIntroduction/Exercises/ExercisesXPNinja": "terminal",
-  "Week6DatabasesAndNodejs/Day4NodejsIntroduction/Exercises/MoreNodejsChallenges": "calendar",
-  "Week6DatabasesAndNodejs/Day4NodejsIntroduction/DailyChallenge/NodejsAppAndNPM/task-1": "function",
-  "Week6DatabasesAndNodejs/Day4NodejsIntroduction/Exercises/ExercisesXP/exercise-1-commonjs-products": "basket",
-  "Week6DatabasesAndNodejs/Day4NodejsIntroduction/DailyChallenge/NodejsAppAndNPM/task-2": "palette",
-  "Week6DatabasesAndNodejs/Day4NodejsIntroduction/Exercises/ExercisesXP/exercise-2-esm-average-age": "users",
-  "Week6DatabasesAndNodejs/Day4NodejsIntroduction/DailyChallenge/NodejsAppAndNPM/task-3": "file",
-  "Week6DatabasesAndNodejs/Day4NodejsIntroduction/Exercises/ExercisesXP/exercise-3-file-manager-commonjs": "folder",
-  "Week6DatabasesAndNodejs/Day4NodejsIntroduction/Exercises/ExercisesXP/exercise-4-esm-todo/todoApp": "todo",
-  "Week6DatabasesAndNodejs/Day4NodejsIntroduction/Exercises/ExercisesXP/exercise-5-math-app/math-app": "calculator",
-  "Week6DatabasesAndNodejs/Day4NodejsIntroduction/Exercises/ExercisesXP/exercise-6-npm-beginner-chalk/npm-beginner": "palette",
-  "Week6DatabasesAndNodejs/Day4NodejsIntroduction/Exercises/ExercisesXP/exercise-7-file-explorer/file-explorer": "folder",
-  "Week6DatabasesAndNodejs/Day4NodejsIntroduction/DailyChallenge/NodejsAppAndNPM": "package",
-  "Week6DatabasesAndNodejs/Day5NodejsWebServer/Exercises/ExercisesXP": "book",
-  "Week6DatabasesAndNodejs/Day5NodejsWebServer/Exercises/ExercisesXPGold": "server",
-  "Week6DatabasesAndNodejs/Day5NodejsWebServer/DailyChallenge/EmojiGuessingGame": "game",
-  "Week7NodejsAndReact/Day1RoutesControllersAndMiddleware/Exercises/ExercisesXP": "route",
-  "Week7NodejsAndReact/Day1RoutesControllersAndMiddleware/Exercises/ExercisesXPGold": "shield",
-  "Week7NodejsAndReact/Day1RoutesControllersAndMiddleware/Exercises/ExercisesXPNinja": "user",
-  "Week7NodejsAndReact/Day1RoutesControllersAndMiddleware/DailyChallenge/TriviaQuizGame": "quiz",
-  "Week7NodejsAndReact/Day2SQLQueryBuilder/Exercises/ExercisesXP": "book",
-  "Week7NodejsAndReact/Day2SQLQueryBuilder/Exercises/ExercisesXPGold": "basket",
-  "Week7NodejsAndReact/Day2SQLQueryBuilder/Exercises/ExercisesXPNinja": "table",
-  "Week7NodejsAndReact/Day2SQLQueryBuilder/DailyChallenge/RegistrationAndLogin": "lock",
-  "Week7NodejsAndReact/Day3MiniProject/DailyChallenge/TaskAPI2": "users",
-  "Week7NodejsAndReact/Day3MiniProject/Exercises/MultiplayerStrategy": "game",
-  "Week7NodejsAndReact/Day3MiniProject/Exercises/NotesApp": "notes",
-  "Week7NodejsAndReact/Day3MiniProject/Exercises/RealTimeChatApp": "chat",
-  "Week7NodejsAndReact/Day3MiniProject/Exercises/TaskManagementAPI": "todo",
-  "Week7NodejsAndReact/RemoteLearningNodejs/Exercises/RSSFactsFeed": "rss",
-  "Week10AdvancedTypeScriptAndAuthentication/Day3Authentication/Exercises/ExercisesXP": "lock",
-  "Week11FinalProject/Day1FinalProjectScope/ProjectScope": "book",
-  "Week12FinalProject/Day5DemoDay/DemoDayPresentation": "microphone",
-  "Week14MoreTopicsAndInterviews/Day1AWSAndJWT/Exercises/S3UploadsWithExpress": "upload",
-  "Week14MoreTopicsAndInterviews/Day8InterviewAssignments/Exercises/FSSalesDashboard": "chart"
+ "Week1Python/Day1StartingwithPython/DailyChallenge/BuildUpAString": [
+  "text",
+  "String builder"
+ ],
+ "Week1Python/Day1StartingwithPython/Exercises/ExercisesXP": [
+  "code",
+  "Python fundamentals"
+ ],
+ "Week1Python/Day1StartingwithPython/Exercises/ExercisesXPGold": [
+  "calendar",
+  "Print and month seasons"
+ ],
+ "Week1Python/Day1StartingwithPython/Exercises/ExercisesXPNinja": [
+  "terminal",
+  "Python terminal and logic"
+ ],
+ "Week1Python/Day1StartingwithPython/Exercises/RemoteExercisePasswordChecker": [
+  "lock",
+  "Password validation"
+ ],
+ "Week1Python/Day2ListsIteratingAndFormattingData/DailyChallenge/GoldHappyBirthday": [
+  "cake",
+  "Birthday cake and candles"
+ ],
+ "Week1Python/Day2ListsIteratingAndFormattingData/DailyChallenge/ListAndStrings": [
+  "list",
+  "Lists and repeated letters"
+ ],
+ "Week1Python/Day2ListsIteratingAndFormattingData/Exercises/ExercisesXP": [
+  "collection",
+  "Sets, tuples and loops"
+ ],
+ "Week1Python/Day2ListsIteratingAndFormattingData/Exercises/ExercisesXPGold": [
+  "repeat",
+  "Loop and list challenges"
+ ],
+ "Week1Python/Day2ListsIteratingAndFormattingData/Exercises/ExercisesXPNinja": [
+  "loop",
+  "Advanced Python iteration"
+ ],
+ "Week1Python/Day2ListsIteratingAndFormattingData/Exercises/RemoteExerciseTrickyCounter": [
+  "count",
+  "Directional counter"
+ ],
+ "Week1Python/Day3Dictionaries/DailyChallenge/CaesarCypher": [
+  "cipher",
+  "Caesar cipher"
+ ],
+ "Week1Python/Day3Dictionaries/DailyChallenge/Dictionaries": [
+  "dictionary",
+  "Dictionary character positions"
+ ],
+ "Week1Python/Day3Dictionaries/Exercises/ExercisesXP": [
+  "wallet",
+  "Dictionary and cinema bill"
+ ],
+ "Week1Python/Day3Dictionaries/Exercises/ExercisesXPGold": [
+  "calendar",
+  "Birthday lookups"
+ ],
+ "Week1Python/Day3Dictionaries/Exercises/ExercisesXPNinja": [
+  "car",
+  "Car manufacturers"
+ ],
+ "Week1Python/Day3Dictionaries/Exercises/ExercisesXPPlus": [
+  "chart",
+  "Scores and letter grades"
+ ],
+ "Week1Python/Day3Dictionaries/Exercises/RemoteExerciseListComprehension": [
+  "list",
+  "List comprehension"
+ ],
+ "Week1Python/Day3Dictionaries/Exercises/TimedChallenge1": [
+  "reverse",
+  "Reverse sentence"
+ ],
+ "Week1Python/Day3Dictionaries/Exercises/TimedChallenge2": [
+  "math",
+  "Perfect number"
+ ],
+ "Week1Python/Day4Functions/DailyChallenge/CoffeeShopMenuManager": [
+  "coffee",
+  "Coffee shop menu"
+ ],
+ "Week1Python/Day4Functions/DailyChallenge/SolveTheMatrix": [
+  "grid",
+  "Decode letter matrix"
+ ],
+ "Week1Python/Day4Functions/Exercises/ExercisesXP": [
+  "function",
+  "Reusable functions"
+ ],
+ "Week1Python/Day4Functions/Exercises/ExercisesXPGold": [
+  "calendar",
+  "Retirement and arithmetic"
+ ],
+ "Week1Python/Day4Functions/Exercises/ExercisesXPNinja": [
+  "radio",
+  "Name and Morse translation"
+ ],
+ "Week1Python/Day4Functions/Exercises/TimedChallenge1": [
+  "count",
+  "Character occurrence"
+ ],
+ "Week1Python/Day5MiniProject/DailyChallenge/AdvancedAlgorithm": [
+  "pair",
+  "Two-sum algorithm"
+ ],
+ "Week1Python/Day5MiniProject/DailyChallenge/Challenges": [
+  "sort",
+  "String sorting and longest word"
+ ],
+ "Week1Python/Day5MiniProject/Exercises/Challenges1": [
+  "code",
+  "Python fundamentals review"
+ ],
+ "Week1Python/Day5MiniProject/Exercises/Challenges2": [
+  "star",
+  "Star patterns and sorting"
+ ],
+ "Week1Python/Day5MiniProject/Exercises/Hangman": [
+  "hangman",
+  "Hangman"
+ ],
+ "Week1Python/Day5MiniProject/Exercises/RemoteExerciseFindDuplicates": [
+  "copy",
+  "Find duplicates"
+ ],
+ "Week1Python/Day5MiniProject/Exercises/RemoteExerciseOurFirstGUI": [
+  "window",
+  "First Tkinter window"
+ ],
+ "Week1Python/Day5MiniProject/Exercises/TicTacToe": [
+  "tictactoe",
+  "Tic-tac-toe"
+ ],
+ "Week1Python/RemoteLearningPython/Exercises/Fibonacci": [
+  "fibonacci",
+  "Fibonacci sequence"
+ ],
+ "Week2OOP/Day1IntroductiontoOOP/DailyChallenge": [
+  "farm",
+  "Farm class and animals"
+ ],
+ "Week2OOP/Day1IntroductiontoOOP/Exercises/ExercisesXP": [
+  "paw",
+  "Cat, dog, song and zoo classes"
+ ],
+ "Week2OOP/Day1IntroductiontoOOP/Exercises/ExercisesXPGold": [
+  "circle",
+  "Circle, list and restaurant classes"
+ ],
+ "Week2OOP/Day1IntroductiontoOOP/Exercises/ExercisesXPNinja": [
+  "phone",
+  "Phone calls and messages"
+ ],
+ "Week2OOP/Day2OOPInheritanceEncapsulationPolymorphism/DailyChallenge/DNA": [
+  "dna",
+  "DNA evolution"
+ ],
+ "Week2OOP/Day2OOPInheritanceEncapsulationPolymorphism/DailyChallenge/Pagination": [
+  "pages",
+  "Pagination"
+ ],
+ "Week2OOP/Day2OOPInheritanceEncapsulationPolymorphism/Exercises/ExercisesXP": [
+  "tree",
+  "Inheritance and polymorphism"
+ ],
+ "Week2OOP/Day2OOPInheritanceEncapsulationPolymorphism/Exercises/ExercisesXPGold": [
+  "bank",
+  "Bank account inheritance"
+ ],
+ "Week2OOP/Day2OOPInheritanceEncapsulationPolymorphism/Exercises/ExercisesXPNinja": [
+  "grid",
+  "Conway’s Game of Life"
+ ],
+ "Week2OOP/Day3OOPandModules/DailyChallenge/Circle": [
+  "circle",
+  "Circle geometry"
+ ],
+ "Week2OOP/Day3OOPandModules/DailyChallenge/Translator": [
+  "translate",
+  "French-English translator"
+ ],
+ "Week2OOP/Day3OOPandModules/DailyChallenge/UserInfo": [
+  "user",
+  "User records and sorting"
+ ],
+ "Week2OOP/Day3OOPandModules/Exercises/ExercisesXP": [
+  "cube",
+  "Dunder methods and modules"
+ ],
+ "Week2OOP/Day3OOPandModules/Exercises/ExercisesXPGold": [
+  "clock",
+  "Date, regex and secrets"
+ ],
+ "Week2OOP/Day3OOPandModules/Exercises/ExercisesXPNinja": [
+  "thermometer",
+  "Temperature converter classes"
+ ],
+ "Week2OOP/Day3OOPandModules/Exercises/RemoteExerciseExtendingList": [
+  "list",
+  "Extending built-in list"
+ ],
+ "Week2OOP/Day4PythonFileIOJSONandAPI/DailyChallenge/TextAnalysis": [
+  "text",
+  "Text analysis"
+ ],
+ "Week2OOP/Day4PythonFileIOJSONandAPI/Exercises/ExercisesXP": [
+  "file",
+  "Random sentences and JSON"
+ ],
+ "Week2OOP/Day4PythonFileIOJSONandAPI/Exercises/ExercisesXPGold": [
+  "coffee",
+  "JSON restaurant menu"
+ ],
+ "Week2OOP/Day4PythonFileIOJSONandAPI/Exercises/ExercisesXPNinja": [
+  "heart",
+  "Menu validation and regex"
+ ],
+ "Week2OOP/Day4PythonFileIOJSONandAPI/Exercises/SysGuessGame": [
+  "dice",
+  "Number guessing"
+ ],
+ "Week2OOP/Day4PythonFileIOJSONandAPI/Exercises/TranslatorUsingFiles": [
+  "translate",
+  "Translate text files"
+ ],
+ "Week2OOP/Day5MiniProject/DailyChallenge/Modules": [
+  "timer",
+  "Page load timer"
+ ],
+ "Week2OOP/Day5MiniProject/DailyChallenge/OOPQuiz": [
+  "cards",
+  "Object-oriented quiz and deck"
+ ],
+ "Week2OOP/Day5MiniProject/Exercises/AnagramChecker": [
+  "text",
+  "Anagram checker"
+ ],
+ "Week2OOP/Day5MiniProject/Exercises/RockPaperScissors": [
+  "game",
+  "Rock paper scissors"
+ ],
+ "Week2OOP/Day5MiniProject/Exercises/WeatherApp": [
+  "weather",
+  "Weather application"
+ ],
+ "Week2OOP/RemoteLearningOOP/DailyChallenge/AirManagement": [
+  "plane",
+  "Airline management"
+ ],
+ "Week2OOP/RemoteLearningOOP/Exercises/MiniProjectVaccines": [
+  "syringe",
+  "Vaccine priority queue"
+ ],
+ "Week14MoreTopicsAndInterviews/Day8InterviewAssignments/Exercises/JuniorDeveloperAssignment": [
+  "meme",
+  "Meme REST API"
+ ],
+ "Week3JavaScriptandDOM/Day1IntroductiontoJavaScript/Exercises/ExercisesXP": [
+  "collection",
+  "JavaScript arrays and loops"
+ ],
+ "Week3JavaScriptandDOM/Day1IntroductiontoJavaScript/Exercises/ExercisesXPGold": [
+  "branch",
+  "Conditionals and objects"
+ ],
+ "Week3JavaScriptandDOM/Day1IntroductiontoJavaScript/Exercises/ExercisesXPNinja": [
+  "chart",
+  "BMI and grade comparison"
+ ],
+ "Week3JavaScriptandDOM/Day1IntroductiontoJavaScript/DailyChallenge/DailyChallengeNotBad": [
+  "text",
+  "Replace not bad"
+ ],
+ "Week3JavaScriptandDOM/Day1IntroductiontoJavaScript/DailyChallenge/DailyChallengeStars": [
+  "star",
+  "Star triangle"
+ ],
+ "Week3JavaScriptandDOM/Day1IntroductiontoJavaScript/DailyChallenge/BubbleSort": [
+  "sort",
+  "Bubble sort"
+ ],
+ "Week3JavaScriptandDOM/Day2FunctionsandDOMIntroduction/Exercises/ExercisesXP": [
+  "window",
+  "Functions and DOM"
+ ],
+ "Week3JavaScriptandDOM/Day2FunctionsandDOMIntroduction/Exercises/ExercisesXPGold": [
+  "grid",
+  "String methods and table diagonal"
+ ],
+ "Week3JavaScriptandDOM/Day2FunctionsandDOMIntroduction/Exercises/ExercisesXPNinja": [
+  "calendar",
+  "Calendar and JavaScript functions"
+ ],
+ "Week3JavaScriptandDOM/Day2FunctionsandDOMIntroduction/Exercises/BuildFacebook1": [
+  "user",
+  "Single-account mock newsfeed"
+ ],
+ "Week3JavaScriptandDOM/Day2FunctionsandDOMIntroduction/Exercises/BuildFacebook2": [
+  "users",
+  "Multi-account mock newsfeed"
+ ],
+ "Week3JavaScriptandDOM/Day2FunctionsandDOMIntroduction/DailyChallenge/DailyChallengePlanets": [
+  "planet",
+  "Solar system and moons"
+ ],
+ "Week3JavaScriptandDOM/Day2FunctionsandDOMIntroduction/DailyChallenge/WordsInTheStars": [
+  "star",
+  "Words in a star frame"
+ ],
+ "Week3JavaScriptandDOM/Day3LearningDOMEvents/Exercises/ExercisesXP": [
+  "form",
+  "Articles, forms and events"
+ ],
+ "Week3JavaScriptandDOM/Day3LearningDOMEvents/Exercises/ExercisesXPAnimations": [
+  "animation",
+  "Timers and moving boxes"
+ ],
+ "Week3JavaScriptandDOM/Day3LearningDOMEvents/Exercises/ExercisesXPGold": [
+  "form",
+  "Dynamic form construction"
+ ],
+ "Week3JavaScriptandDOM/Day3LearningDOMEvents/Exercises/ExercisesXPNinja": [
+  "calculator",
+  "Tip calculator and email validation"
+ ],
+ "Week3JavaScriptandDOM/Day3LearningDOMEvents/DailyChallenge/Letters": [
+  "text",
+  "Letters-only input"
+ ],
+ "Week3JavaScriptandDOM/Day3LearningDOMEvents/DailyChallenge/TellTheStory": [
+  "book",
+  "Mad Libs story builder"
+ ],
+ "Week3JavaScriptandDOM/Day3LearningDOMEvents/Exercises/MiniProjectCreateaSignInForm": [
+  "lock",
+  "Sign-in and registration forms"
+ ],
+ "Week3JavaScriptandDOM/Day4AdvancedJavaScriptFunctions/Exercises/ExercisesXP": [
+  "function",
+  "Scope and arrow functions"
+ ],
+ "Week3JavaScriptandDOM/Day4AdvancedJavaScriptFunctions/Exercises/ExercisesXPGold": [
+  "tree",
+  "Closures and currying"
+ ],
+ "Week3JavaScriptandDOM/Day4AdvancedJavaScriptFunctions/Exercises/ExercisesXPNinja": [
+  "text",
+  "Merge words function"
+ ],
+ "Week3JavaScriptandDOM/Day4AdvancedJavaScriptFunctions/DailyChallenge/Groceries": [
+  "basket",
+  "Groceries and references"
+ ],
+ "Week3JavaScriptandDOM/Day5MiniProject/DailyChallenge/TodoList": [
+  "todo",
+  "To-do list"
+ ],
+ "Week3JavaScriptandDOM/Day5MiniProject/Exercises/drumset-mini": [
+  "drum",
+  "Browser drum kit"
+ ],
+ "Week3JavaScriptandDOM/Day5MiniProject/Exercises/MiniProjectColoringGame": [
+  "palette",
+  "Pixel coloring board"
+ ],
+ "Week3JavaScriptandDOM/RemoteLearningJSAndDOM/Exercises/OptionalJSExercises": [
+  "text",
+  "Optional string exercises"
+ ],
+ "Week3JavaScriptandDOM/RemoteLearningJSAndDOM/Exercises/ExercisesXP1/exercise1_todo": [
+  "todo",
+  "Filtered to-do list"
+ ],
+ "Week3JavaScriptandDOM/RemoteLearningJSAndDOM/Exercises/ExercisesXP1/exercise2_color_guess": [
+  "palette",
+  "Color guessing"
+ ],
+ "Week3JavaScriptandDOM/RemoteLearningJSAndDOM/Exercises/ExercisesXP1/exercise3_calculator": [
+  "calculator",
+  "Pocket calculator"
+ ],
+ "Week3JavaScriptandDOM/RemoteLearningJSAndDOM/Exercises/ExercisesXP1/exercise4_whack_a_mole": [
+  "game",
+  "Whack-a-mole hamster"
+ ],
+ "Week3JavaScriptandDOM/RemoteLearningJSAndDOM/Exercises/ExercisesXP2/exercise1_timer": [
+  "timer",
+  "Timer practice"
+ ],
+ "Week3JavaScriptandDOM/RemoteLearningJSAndDOM/Exercises/ExercisesXP2/exercise2_move_box": [
+  "animation",
+  "Move the box"
+ ],
+ "Week3JavaScriptandDOM/RemoteLearningJSAndDOM/Exercises/ExercisesXP2/exercise3_drag_drop": [
+  "drag",
+  "Drag and drop"
+ ],
+ "Week4AdvAsynchronousJavaScript/Day1AdvancedArrayMethods/Exercises/ExercisesXP": [
+  "form",
+  "Forms and JSON"
+ ],
+ "Week4AdvAsynchronousJavaScript/Day1AdvancedArrayMethods/Exercises/ExercisesXPNinja": [
+  "filter",
+  "Map, filter and reduce"
+ ],
+ "Week4AdvAsynchronousJavaScript/Day1AdvancedArrayMethods/Exercises/ExercisesXPNinja2": [
+  "game",
+  "Array methods on games"
+ ],
+ "Week4AdvAsynchronousJavaScript/Day1AdvancedArrayMethods/DailyChallenge/CarInventory": [
+  "car",
+  "Car inventory"
+ ],
+ "Week4AdvAsynchronousJavaScript/Day2AdvancedObjectMethods/Exercises/ExercisesXPGold": [
+  "cube",
+  "Object reports and spread"
+ ],
+ "Week4AdvAsynchronousJavaScript/Day2AdvancedObjectMethods/Exercises/ExercisesXPNinja": [
+  "bird",
+  "Classes and bird constructors"
+ ],
+ "Week4AdvAsynchronousJavaScript/Day3HTTPAndFormMethodGETAndPOST/Exercises/ExercisesXP": [
+  "form",
+  "GET, POST and JSON"
+ ],
+ "Week4AdvAsynchronousJavaScript/Day3HTTPAndFormMethodGETAndPOST/Exercises/ExercisesXPGold": [
+  "user",
+  "Form result page"
+ ],
+ "Week4AdvAsynchronousJavaScript/Day3HTTPAndFormMethodGETAndPOST/DailyChallenge/HTMLForm": [
+  "form",
+  "HTML name form"
+ ],
+ "Week4AdvAsynchronousJavaScript/Day3HTTPAndFormMethodGETAndPOST/DailyChallenge/TrueOrFalse": [
+  "check",
+  "Truthy validation"
+ ],
+ "Week4AdvAsynchronousJavaScript/Day3HTTPAndFormMethodGETAndPOST/Exercises/RandomQuoteGenerator": [
+  "quote",
+  "Random quote generator"
+ ],
+ "Week4AdvAsynchronousJavaScript/Day4AsynchronousJavaScript/Exercises/ExercisesXP": [
+  "chain",
+  "Promise basics"
+ ],
+ "Week4AdvAsynchronousJavaScript/Day4AsynchronousJavaScript/Exercises/ExercisesXPGold": [
+  "timer",
+  "Timed promises"
+ ],
+ "Week4AdvAsynchronousJavaScript/Day4AsynchronousJavaScript/DailyChallenge/PlayWithWords": [
+  "radio",
+  "Word sorting and Morse promises"
+ ],
+ "Week4AdvAsynchronousJavaScript/Day5FetchAndAsyncAwait/Exercises/ExercisesXP": [
+  "cloud",
+  "Fetch API practice"
+ ],
+ "Week4AdvAsynchronousJavaScript/Day5FetchAndAsyncAwait/Exercises/ExercisesXPGold": [
+  "cloud",
+  "REST requests"
+ ],
+ "Week4AdvAsynchronousJavaScript/Day5FetchAndAsyncAwait/Exercises/ExercisesXPNinja": [
+  "timer",
+  "Fetch caching and timeouts"
+ ],
+ "Week4AdvAsynchronousJavaScript/Day5FetchAndAsyncAwait/DailyChallenge/GifsReference": [
+  "meme",
+  "Giphy random GIF"
+ ],
+ "Week4AdvAsynchronousJavaScript/Day5FetchAndAsyncAwait/DailyChallenge/PromiseAll": [
+  "sunrise",
+  "Parallel sunrise requests"
+ ],
+ "Week5MiniProjectAndTypeScript/Day1MiniProject/DailyChallenge/CurrencyConverter": [
+  "money",
+  "Currency conversion"
+ ],
+ "Week5MiniProjectAndTypeScript/Day1MiniProject/Exercises/Pokedex": [
+  "game",
+  "Pokédex"
+ ],
+ "Week5MiniProjectAndTypeScript/Day1MiniProject/StarWarsWebApp": [
+  "planet",
+  "Star Wars character finder"
+ ],
+ "Week13WebDevelopmentBasics/Day1HTMLAndCSS/Exercises/LandingPage": [
+  "music",
+  "Music practice landing"
+ ],
+ "Week13WebDevelopmentBasics/Day1HTMLAndCSS/DailyChallenge/Avengers": [
+  "lightning",
+  "Thor CSS artwork"
+ ],
+ "Week13WebDevelopmentBasics/Day2GitAndGitHub/Exercises/LoginPage": [
+  "lock",
+  "Study Hub login"
+ ],
+ "Week13WebDevelopmentBasics/Day2GitAndGitHub/DailyChallenge/CommandLine": [
+  "terminal",
+  "Command line file operations"
+ ],
+ "Week13WebDevelopmentBasics/Day2GitAndGitHub/DailyChallenge/MediaQueries": [
+  "window",
+  "Responsive Avengers layout"
+ ],
+ "Week13WebDevelopmentBasics/Day2GitAndGitHub/Exercises/ShoppingWebsite": [
+  "basket",
+  "Shopping website"
+ ],
+ "Week13WebDevelopmentBasics/Day3CSSGridAndLayout/DailyChallenge/CSSPatternNinja": [
+  "grid",
+  "CSS pattern gallery"
+ ],
+ "Week13WebDevelopmentBasics/Day3CSSGridAndLayout/Exercises/MyCV": [
+  "user",
+  "Curriculum vitae"
+ ],
+ "Week13WebDevelopmentBasics/Day3CSSGridAndLayout/Exercises/ThreeLandingPages": [
+  "window",
+  "Three business landing pages"
+ ],
+ "Week13WebDevelopmentBasics/Day3CSSGridAndLayout/DailyChallenge/CSSPattern": [
+  "grid",
+  "CSS square pattern"
+ ],
+ "Week13WebDevelopmentBasics/Day3CSSGridAndLayout/Exercises/CSSLayout": [
+  "window",
+  "Responsive project layout"
+ ],
+ "Week13WebDevelopmentBasics/Day4Bootstrap/Exercises/RecreateLandingPage": [
+  "todo",
+  "Tempo habit tracker landing"
+ ],
+ "Week13WebDevelopmentBasics/Day4Bootstrap/Exercises/RecreateLandingPage2": [
+  "music",
+  "Neon Nights festival landing"
+ ],
+ "Week13WebDevelopmentBasics/Day4Bootstrap/DailyChallenge/WildAndWackyVegetables": [
+  "leaf",
+  "Vegetable information layout"
+ ],
+ "Week13WebDevelopmentBasics/Day4Bootstrap/Exercises/StartupLandingPage": [
+  "window",
+  "Creative studio landing"
+ ],
+ "Week13WebDevelopmentBasics/Day5CodingDay/Exercises/PortfolioProject": [
+  "user",
+  "Portfolio page"
+ ],
+ "Week13WebDevelopmentBasics/Day5CodingDay/DailyChallenge/CSSAnimation": [
+  "animation",
+  "CSS transitions"
+ ],
+ "Week13WebDevelopmentBasics/Day5CodingDay/Exercises/RobotAnimation": [
+  "robot",
+  "CSS robot animation"
+ ],
+ "Week4AdvAsynchronousJavaScript/Day1AdvancedArrayMethods/Exercises/ExercisesXPGold": [
+  "list",
+  "Array destructuring"
+ ],
+ "Week4AdvAsynchronousJavaScript/Day1AdvancedArrayMethods/Exercises/ExercisesXPGold2": [
+  "sort",
+  "Array filters and deduplication"
+ ],
+ "Week4AdvAsynchronousJavaScript/Day1AdvancedArrayMethods/DailyChallenge/GoWildcats": [
+  "game",
+  "Wildcats team scores"
+ ],
+ "Week4AdvAsynchronousJavaScript/Day2AdvancedObjectMethods/Exercises/ExercisesXP": [
+  "cube",
+  "Destructuring and classes"
+ ],
+ "Week4AdvAsynchronousJavaScript/Day2AdvancedObjectMethods/DailyChallenge": [
+  "video",
+  "Video objects"
+ ],
+ "Week5MiniProjectAndTypeScript/Day2IntroductionToTypeScriptAndKeyConcepts/Exercises/ExercisesXP": [
+  "type",
+  "TypeScript fundamentals"
+ ],
+ "Week5MiniProjectAndTypeScript/Day2IntroductionToTypeScriptAndKeyConcepts/Exercises/ExercisesXPGold": [
+  "type",
+  "Typed parameters and tuples"
+ ],
+ "Week5MiniProjectAndTypeScript/Day2IntroductionToTypeScriptAndKeyConcepts/Exercises/ExercisesXPNinja": [
+  "shield",
+  "Generics and safe parsing"
+ ],
+ "Week5MiniProjectAndTypeScript/Day2IntroductionToTypeScriptAndKeyConcepts/DailyChallenge/UnionTypeValidator": [
+  "shield",
+  "Union type validator"
+ ],
+ "Week5MiniProjectAndTypeScript/Day3AdvancedTypeScriptConceptsAndApplications/Exercises/ExercisesXP": [
+  "tree",
+  "TypeScript classes and interfaces"
+ ],
+ "Week5MiniProjectAndTypeScript/Day3AdvancedTypeScriptConceptsAndApplications/Exercises/ExercisesXPGold": [
+  "lock",
+  "Abstract classes and access modifiers"
+ ],
+ "Week5MiniProjectAndTypeScript/Day3AdvancedTypeScriptConceptsAndApplications/Exercises/ExercisesXPNinja": [
+  "chain",
+  "Generic repository and events"
+ ],
+ "Week5MiniProjectAndTypeScript/Day3AdvancedTypeScriptConceptsAndApplications/DailyChallenge": [
+  "book",
+  "Library system"
+ ],
+ "Week5MiniProjectAndTypeScript/Day4AdvancedTypeScriptConceptsAndApplications/Exercises/ExercisesXP": [
+  "type",
+  "Advanced TypeScript practice"
+ ],
+ "Week5MiniProjectAndTypeScript/Day4AdvancedTypeScriptConceptsAndApplications/Exercises/ExercisesXPGold": [
+  "cube",
+  "Intersection guards and generics"
+ ],
+ "Week5MiniProjectAndTypeScript/Day4AdvancedTypeScriptConceptsAndApplications/Exercises/ExercisesXPNinja": [
+  "tree",
+  "Conditional and mapped types"
+ ],
+ "Week5MiniProjectAndTypeScript/Day4AdvancedTypeScriptConceptsAndApplications/DailyChallenge": [
+  "filter",
+  "Union type guards"
+ ],
+ "Week5MiniProjectAndTypeScript/RemoteLearningTypeScript/Exercises/ExercisesXP": [
+  "type",
+  "TypeScript console practice"
+ ],
+ "Week5MiniProjectAndTypeScript/RemoteLearningTypeScript/Exercises/RecipeFinder": [
+  "book",
+  "Recipe finder"
+ ],
+ "Week7NodejsAndReact/Day4IntroductionToReact/Exercises/ExercisesXP": [
+  "code",
+  "React JSX fundamentals"
+ ],
+ "Week7NodejsAndReact/Day4IntroductionToReact/Exercises/ExercisesXPGold": [
+  "grid",
+  "React props and planet list"
+ ],
+ "Week7NodejsAndReact/Day4IntroductionToReact/DailyChallenge/ReactCarousel": [
+  "image",
+  "Destination photo carousel"
+ ],
+ "Week7NodejsAndReact/Day4IntroductionToReact/Exercises/LandingPageUsingReact": [
+  "music",
+  "Neon Notes landing"
+ ],
+ "Week7NodejsAndReact/Day5ReactComponentsAndState/Exercises/ExercisesXP": [
+  "window",
+  "React state and effects"
+ ],
+ "Week7NodejsAndReact/Day5ReactComponentsAndState/Exercises/ExercisesXPGold": [
+  "count",
+  "React counter and controlled form"
+ ],
+ "Week7NodejsAndReact/Day5ReactComponentsAndState/Exercises/ExercisesXPGold2": [
+  "form",
+  "Validated controlled fields"
+ ],
+ "Week7NodejsAndReact/Day5ReactComponentsAndState/Exercises/ExercisesXPNinja": [
+  "clock",
+  "Clock and custom validation"
+ ],
+ "Week7NodejsAndReact/Day5ReactComponentsAndState/DailyChallenge/VotingApp": [
+  "vote",
+  "Programming language voting"
+ ],
+ "Week8React/Day1MultipleComponentsAndEvents/Exercises/ExercisesXP": [
+  "shield",
+  "Component lifecycle and errors"
+ ],
+ "Week8React/Day1MultipleComponentsAndEvents/Exercises/ExercisesXPGold": [
+  "tree",
+  "Lift state to parent"
+ ],
+ "Week8React/Day1MultipleComponentsAndEvents/Exercises/ExercisesXPNinja": [
+  "clock",
+  "Class-based compass clock"
+ ],
+ "Week8React/Day1MultipleComponentsAndEvents/DailyChallenge/FormContainer": [
+  "plane",
+  "Travel sign-up form"
+ ],
+ "Week8React/Day1MultipleComponentsAndEvents/Exercises/ErrorBoundary": [
+  "shield",
+  "React error boundary"
+ ],
+ "Week8React/Day2AdvancedReact/Exercises/ExercisesXP": [
+  "route",
+  "Routing, JSON and POST"
+ ],
+ "Week8React/Day2AdvancedReact/Exercises/ExercisesXPGold": [
+  "animation",
+  "Lifecycle and color hooks"
+ ],
+ "Week8React/Day2AdvancedReact/Exercises/ExercisesXPNinja": [
+  "cloud",
+  "Custom fetch hook"
+ ],
+ "Week8React/Day2AdvancedReact/DailyChallenge/DataAndServer": [
+  "server",
+  "React-Express greeting"
+ ],
+ "Week8React/Day2AdvancedReact/DailyChallenge/Form": [
+  "form",
+  "Country autocomplete form"
+ ],
+ "Week8React/Day2AdvancedReact/Exercises/UsersAndPosts": [
+  "users",
+  "Users and posts"
+ ],
+ "Week8React/Day3ReactAdvancedHooks/Exercises/ExercisesXP": [
+  "function",
+  "Context, refs and reducer"
+ ],
+ "Week8React/Day3ReactAdvancedHooks/Exercises/ExercisesXPGold": [
+  "basket",
+  "Shopping cart and storage hooks"
+ ],
+ "Week8React/Day3ReactAdvancedHooks/Exercises/ExercisesXPNinja": [
+  "timer",
+  "React memo and debounce"
+ ],
+ "Week8React/Day3ReactAdvancedHooks/DailyChallenge/EnhancedTaskManager": [
+  "todo",
+  "Enhanced task manager"
+ ],
+ "Week8React/Day3ReactAdvancedHooks/Exercises/HeroloAssignment": [
+  "weather",
+  "Herolo weather forecast"
+ ],
+ "Week8React/Day4MiniProject/DailyChallenge/Calculator": [
+  "calculator",
+  "React calculator"
+ ],
+ "Week8React/Day4MiniProject/Exercises/RandomQuoteGenerator": [
+  "quote",
+  "React random quotes"
+ ],
+ "Week8React/Day4MiniProject/Exercises/SnapShot": [
+  "image",
+  "Snapshot photo gallery"
+ ],
+ "Week9Redux/Day2ReduxOverviewAndConcepts/Exercises/ExercisesXP": [
+  "count",
+  "Redux counter and todos"
+ ],
+ "Week9Redux/Day2ReduxOverviewAndConcepts/Exercises/ExercisesXPGold": [
+  "basket",
+  "Shopping cart and coupons"
+ ],
+ "Week9Redux/Day2ReduxOverviewAndConcepts/Exercises/ExercisesXPNinja": [
+  "notes",
+  "Undoable sticky notes"
+ ],
+ "Week9Redux/Day2ReduxOverviewAndConcepts/DailyChallenge/PlannerApplication": [
+  "calendar",
+  "Redux day planner"
+ ],
+ "Week9Redux/Day3ReduxToolkitAppStructure/Exercises/ExercisesXP": [
+  "todo",
+  "Redux Toolkit counter and todos"
+ ],
+ "Week9Redux/Day3ReduxToolkitAppStructure/Exercises/ExercisesXPGold": [
+  "book",
+  "Book inventory genre filter"
+ ],
+ "Week9Redux/Day3ReduxToolkitAppStructure/Exercises/ExercisesXPNinja": [
+  "users",
+  "Normalized users and posts"
+ ],
+ "Week9Redux/Day3ReduxToolkitAppStructure/DailyChallenge/PlannerApplication": [
+  "calendar",
+  "Redux Toolkit day planner"
+ ],
+ "Week9Redux/Day4ReduxToolkitAsync/Exercises/ExercisesXP": [
+  "cloud",
+  "Async thunks for posts and users"
+ ],
+ "Week9Redux/Day4ReduxToolkitAsync/Exercises/ExercisesXPGold": [
+  "users",
+  "User directory with posts"
+ ],
+ "Week9Redux/Day4ReduxToolkitAsync/Exercises/ExercisesXPNinja": [
+  "cloud",
+  "RTK Query"
+ ],
+ "Week9Redux/Day4ReduxToolkitAsync/DailyChallenge/AgeTracker": [
+  "clock",
+  "Async age counter"
+ ],
+ "Week9Redux/Day5ReduxMiniProject/Exercises/ExercisesXP": [
+  "money",
+  "Shekel expense tracker"
+ ],
+ "Week9Redux/Day5ReduxMiniProject/Exercises/ExercisesXPGold": [
+  "quiz",
+  "Timed Redux quiz"
+ ],
+ "Week9Redux/Day5ReduxMiniProject/Exercises/ExercisesXPNinja": [
+  "kanban",
+  "Kanban task board"
+ ],
+ "Week9Redux/Day5ReduxMiniProject/DailyChallenge/ProductivityTracker": [
+  "chart",
+  "Category productivity tracker"
+ ],
+ "Week9Redux/RemoteLearningRedux/Exercises/EcommerceProductFilter": [
+  "basket",
+  "Shop product filtering"
+ ],
+ "Week9Redux/RemoteLearningRedux/Exercises/MovieCollectionOrganizer": [
+  "video",
+  "Movie collection"
+ ],
+ "Week9Redux/RemoteLearningRedux/Exercises/TodoListManager": [
+  "todo",
+  "TodoMVC task manager"
+ ],
+ "Week10AdvancedTypeScriptAndAuthentication/Day1UsingTypeScriptWithReact/Exercises/ExercisesXP": [
+  "type",
+  "Typed React components"
+ ],
+ "Week10AdvancedTypeScriptAndAuthentication/Day1UsingTypeScriptWithReact/Exercises/ExercisesXPGold": [
+  "type",
+  "Typed reducer and theme"
+ ],
+ "Week10AdvancedTypeScriptAndAuthentication/Day1UsingTypeScriptWithReact/Exercises/ExercisesXPNinja": [
+  "grid",
+  "Generic sortable data table"
+ ],
+ "Week10AdvancedTypeScriptAndAuthentication/Day1UsingTypeScriptWithReact/DailyChallenge/TypeScriptReactTodo": [
+  "todo",
+  "Typed React todo"
+ ],
+ "Week10AdvancedTypeScriptAndAuthentication/Day1UsingTypeScriptWithReact/DailyChallenge/BookList": [
+  "book",
+  "Typed book list"
+ ],
+ "Week10AdvancedTypeScriptAndAuthentication/Day2MiniProject/DailyChallenge/GenericData": [
+  "cloud",
+  "Generic Redux data fetcher"
+ ],
+ "Week10AdvancedTypeScriptAndAuthentication/Day2MiniProject/Exercises/PersonalBook": [
+  "book",
+  "Personal reading list"
+ ],
+ "Week10AdvancedTypeScriptAndAuthentication/Day2MiniProject/Exercises/RecipeBookApp": [
+  "coffee",
+  "Recipe book"
+ ],
+ "Week10AdvancedTypeScriptAndAuthentication/Day4TypeScriptAuthenticationProject/Exercises/AdvancedFunctionalities": [
+  "lock",
+  "Advanced authentication"
+ ],
+ "Week10AdvancedTypeScriptAndAuthentication/Day4TypeScriptAuthenticationProject/Exercises/CollaborativeStorytellingApp": [
+  "book",
+  "Collaborative storytelling"
+ ],
+ "Week10AdvancedTypeScriptAndAuthentication/RemoteLearningAuthAndTypeScript/Exercises/AuthenticationProject": [
+  "user",
+  "Protected user profile"
+ ],
+ "Week12FinalProject/Day1CapstoneSubmission/CapstoneProject": [
+  "rocket",
+  "PERN capstone starter"
+ ],
+ "Week14MoreTopicsAndInterviews/Day1AWSAndJWT/Exercises/JWTWithPERN": [
+  "lock",
+  "JWT and PERN authentication"
+ ],
+ "Week14MoreTopicsAndInterviews/Day2DeployWithRender/Exercises/DeployReactAndNode": [
+  "cloud",
+  "React and Node deployment"
+ ],
+ "Week14MoreTopicsAndInterviews/Day3FullStackDeployment/Exercises/DeployFullStackApp": [
+  "server",
+  "Full-stack guestbook deployment"
+ ],
+ "Week14MoreTopicsAndInterviews/Day7MiniProjects/Exercises/MemeGenerator": [
+  "meme",
+  "Meme generator"
+ ],
+ "Week14MoreTopicsAndInterviews/Day7MiniProjects/Exercises/SearchBookApp": [
+  "book",
+  "Google Books search"
+ ],
+ "Week14MoreTopicsAndInterviews/Day7MiniProjects/Exercises/TicTacToe": [
+  "tictactoe",
+  "React tic-tac-toe"
+ ],
+ "Week14MoreTopicsAndInterviews/Day7MiniProjects/DailyChallenge/LoginAndRegister": [
+  "lock",
+  "Login and registration"
+ ],
+ "Week14MoreTopicsAndInterviews/Day7MiniProjects/Exercises/GoogleMap": [
+  "map",
+  "Map coordinates and marker"
+ ],
+ "Week14MoreTopicsAndInterviews/Day8InterviewAssignments/Exercises/BalinkBookstore": [
+  "book",
+  "Readroom bookstore"
+ ],
+ "Week14MoreTopicsAndInterviews/Day8InterviewAssignments/Exercises/TikalAssignment": [
+  "planet",
+  "Star Wars population"
+ ],
+ "Week6DatabasesAndNodejs/Day1IntroductionToDatabases/Exercises/ExercisesXP": [
+  "basket",
+  "Items and customers SQL"
+ ],
+ "Week6DatabasesAndNodejs/Day1IntroductionToDatabases/Exercises/ExercisesXPPlus": [
+  "user",
+  "Student table"
+ ],
+ "Week6DatabasesAndNodejs/Day1IntroductionToDatabases/Exercises/ExercisesXPGold": [
+  "user",
+  "Student query practice"
+ ],
+ "Week6DatabasesAndNodejs/Day1IntroductionToDatabases/DailyChallenge/Actors": [
+  "video",
+  "Film actors database"
+ ],
+ "Week6DatabasesAndNodejs/Day2DatabaseConcepts1/Exercises/ExercisesXP": [
+  "table",
+  "SQL items and customers"
+ ],
+ "Week6DatabasesAndNodejs/Day2DatabaseConcepts1/Exercises/ExercisesXPGold": [
+  "music",
+  "Music store SQL"
+ ],
+ "Week6DatabasesAndNodejs/Day2DatabaseConcepts1/Exercises/ExercisesXPNinja": [
+  "video",
+  "DVD rental queries"
+ ],
+ "Week6DatabasesAndNodejs/Day2DatabaseConcepts1/DailyChallenge/SQLPuzzle": [
+  "puzzle",
+  "SQL NULL puzzle"
+ ],
+ "Week6DatabasesAndNodejs/Day3DatabaseConcepts2/Exercises/ExercisesXP": [
+  "video",
+  "Film language relations"
+ ],
+ "Week6DatabasesAndNodejs/Day3DatabaseConcepts2/Exercises/ExercisesXPGold": [
+  "video",
+  "DVD rental totals"
+ ],
+ "Week6DatabasesAndNodejs/Day3DatabaseConcepts2/Exercises/ExercisesXPNinja": [
+  "tree",
+  "Multi-table film queries"
+ ],
+ "Week6DatabasesAndNodejs/Day3DatabaseConcepts2/DailyChallenge/ItemsAndOrders": [
+  "basket",
+  "Items and orders"
+ ],
+ "Week6DatabasesAndNodejs/Day3DatabaseConcepts2/DailyChallenge/TablesRelationships": [
+  "tree",
+  "One-to-one table relations"
+ ],
+ "Week6DatabasesAndNodejs/Day4NodejsIntroduction/Exercises/ExercisesXPGold": [
+  "package",
+  "Node packages and text"
+ ],
+ "Week6DatabasesAndNodejs/Day4NodejsIntroduction/Exercises/ExercisesXPNinja": [
+  "terminal",
+  "Node streams and files"
+ ],
+ "Week6DatabasesAndNodejs/Day4NodejsIntroduction/Exercises/MoreNodejsChallenges": [
+  "calendar",
+  "Calendar date calculations"
+ ],
+ "Week6DatabasesAndNodejs/Day4NodejsIntroduction/DailyChallenge/NodejsAppAndNPM/task-1": [
+  "function",
+  "Node greeting module"
+ ],
+ "Week6DatabasesAndNodejs/Day4NodejsIntroduction/Exercises/ExercisesXP/exercise-1-commonjs-products": [
+  "basket",
+  "CommonJS product search"
+ ],
+ "Week6DatabasesAndNodejs/Day4NodejsIntroduction/DailyChallenge/NodejsAppAndNPM/task-2": [
+  "palette",
+  "Chalk colored message"
+ ],
+ "Week6DatabasesAndNodejs/Day4NodejsIntroduction/Exercises/ExercisesXP/exercise-2-esm-average-age": [
+  "users",
+  "ESM average age"
+ ],
+ "Week6DatabasesAndNodejs/Day4NodejsIntroduction/DailyChallenge/NodejsAppAndNPM/task-3": [
+  "file",
+  "Read text file"
+ ],
+ "Week6DatabasesAndNodejs/Day4NodejsIntroduction/Exercises/ExercisesXP/exercise-3-file-manager-commonjs": [
+  "folder",
+  "CommonJS file manager"
+ ],
+ "Week6DatabasesAndNodejs/Day4NodejsIntroduction/Exercises/ExercisesXP/exercise-4-esm-todo/todoApp": [
+  "todo",
+  "Node todo application"
+ ],
+ "Week6DatabasesAndNodejs/Day4NodejsIntroduction/Exercises/ExercisesXP/exercise-5-math-app/math-app": [
+  "calculator",
+  "Math module"
+ ],
+ "Week6DatabasesAndNodejs/Day4NodejsIntroduction/Exercises/ExercisesXP/exercise-6-npm-beginner-chalk/npm-beginner": [
+  "palette",
+  "Terminal colors"
+ ],
+ "Week6DatabasesAndNodejs/Day4NodejsIntroduction/Exercises/ExercisesXP/exercise-7-file-explorer/file-explorer": [
+  "folder",
+  "File copy and listing"
+ ],
+ "Week6DatabasesAndNodejs/Day4NodejsIntroduction/DailyChallenge/NodejsAppAndNPM": [
+  "package",
+  "Node modules and NPM"
+ ],
+ "Week6DatabasesAndNodejs/Day5NodejsWebServer/Exercises/ExercisesXP": [
+  "book",
+  "Blog and book APIs"
+ ],
+ "Week6DatabasesAndNodejs/Day5NodejsWebServer/Exercises/ExercisesXPGold": [
+  "server",
+  "Express server challenges"
+ ],
+ "Week6DatabasesAndNodejs/Day5NodejsWebServer/DailyChallenge/EmojiGuessingGame": [
+  "game",
+  "Emoji guessing game"
+ ],
+ "Week7NodejsAndReact/Day1RoutesControllersAndMiddleware/Exercises/ExercisesXP": [
+  "route",
+  "Express route and books API"
+ ],
+ "Week7NodejsAndReact/Day1RoutesControllersAndMiddleware/Exercises/ExercisesXPGold": [
+  "shield",
+  "Middleware and post guard"
+ ],
+ "Week7NodejsAndReact/Day1RoutesControllersAndMiddleware/Exercises/ExercisesXPNinja": [
+  "user",
+  "Emoji greeting form"
+ ],
+ "Week7NodejsAndReact/Day1RoutesControllersAndMiddleware/DailyChallenge/TriviaQuizGame": [
+  "quiz",
+  "Trivia quiz"
+ ],
+ "Week7NodejsAndReact/Day2SQLQueryBuilder/Exercises/ExercisesXP": [
+  "book",
+  "SQL-backed blog and books"
+ ],
+ "Week7NodejsAndReact/Day2SQLQueryBuilder/Exercises/ExercisesXPGold": [
+  "basket",
+  "Knex store queries"
+ ],
+ "Week7NodejsAndReact/Day2SQLQueryBuilder/Exercises/ExercisesXPNinja": [
+  "table",
+  "Knex migrations and seed"
+ ],
+ "Week7NodejsAndReact/Day2SQLQueryBuilder/DailyChallenge/RegistrationAndLogin": [
+  "lock",
+  "Registration and login"
+ ],
+ "Week7NodejsAndReact/Day3MiniProject/DailyChallenge/TaskAPI2": [
+  "users",
+  "User management API"
+ ],
+ "Week7NodejsAndReact/Day3MiniProject/Exercises/MultiplayerStrategy": [
+  "game",
+  "Territory multiplayer strategy"
+ ],
+ "Week7NodejsAndReact/Day3MiniProject/Exercises/NotesApp": [
+  "notes",
+  "Local terminal notes"
+ ],
+ "Week7NodejsAndReact/Day3MiniProject/Exercises/RealTimeChatApp": [
+  "chat",
+  "Real-time chat"
+ ],
+ "Week7NodejsAndReact/Day3MiniProject/Exercises/TaskManagementAPI": [
+  "todo",
+  "Persistent task API"
+ ],
+ "Week7NodejsAndReact/RemoteLearningNodejs/Exercises/RSSFactsFeed": [
+  "rss",
+  "RSS facts feed"
+ ],
+ "Week10AdvancedTypeScriptAndAuthentication/Day3Authentication/Exercises/ExercisesXP": [
+  "lock",
+  "Persistent JWT authentication"
+ ],
+ "Week11FinalProject/Day1FinalProjectScope/ProjectScope": [
+  "book",
+  "Ivrit Sheli scope"
+ ],
+ "Week12FinalProject/Day5DemoDay/DemoDayPresentation": [
+  "microphone",
+  "Demo Day presentation"
+ ],
+ "Week14MoreTopicsAndInterviews/Day1AWSAndJWT/Exercises/S3UploadsWithExpress": [
+  "upload",
+  "S3 file uploads"
+ ],
+ "Week14MoreTopicsAndInterviews/Day8InterviewAssignments/Exercises/FSSalesDashboard": [
+  "chart",
+  "Sales dashboard"
+ ]
 });
 const colors = ['#61d5ff','#85aaff','#7de5be','#ffd483','#ff9d98','#c3afff'];
 const escape = value => String(value).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const words = value => value.replace(/([a-z0-9])([A-Z])/g,'$1 $2').replace(/[-_]+/g,' ');
+// Distinct lesson subjects and tier marks are curated, not synthesized from filenames.
+const weekNames = ['','Python','Object-oriented Python','JavaScript and DOM','Asynchronous JavaScript','TypeScript','Databases and Node.js','Node.js and React','React','Redux','TypeScript and authentication','Final project','Capstone and Demo Day','Web foundations','Deployment and interviews'];
+const tierName = folder => /Ninja/.test(folder) ? 'Ninja' : /Gold/.test(folder) ? 'Gold' : /Plus/.test(folder) ? 'Plus' : /ExercisesXP/.test(folder) ? 'XP' : folder.includes('/DailyChallenge') ? 'Daily challenge' : folder.includes('MiniProject') ? 'Project' : folder.includes('Remote') ? 'Remote exercise' : 'Exercise';
+const marks = {
+  'Ninja':'M33 35l2-4 2 4 2-4 2 4',
+  'Gold':'M33 37l4-4 4 4-4 3z',
+  'Plus':'M37 33v7m-3.5-3.5h7',
+  'XP':'M34 38h6m-5-4h4',
+  'Daily challenge':'M37 30l1.4 4 4.1 1-3.6 2.3.4 4.1-3.3-2.3-3.3 2.3.4-4.1-3.6-2.3 4.1-1z',
+  'Project':'M33 39l4-7 4 7z',
+  'Remote exercise':'M33 38a4 4 0 018 0m-6 0a2 2 0 014 0',
+  'Exercise':'M34 34h5v5h-5z'
+};
 window.demoIcon = function demoIcon(folder) {
   if (typeof folder !== 'string' || !Object.hasOwn(topics,folder)) return '';
-  const glyph=topics[folder], parts=folder.split('/');
+  const [glyph, subject] = topics[folder], parts=folder.split('/');
   const week=Number(/^Week(\d+)/.exec(parts[0])?.[1] || 1);
   const day=Number(/^Day(\d+)/.exec(parts[1])?.[1] || 0);
-  const challenge=folder.includes('/DailyChallenge');
-  const tier=/Ninja/.test(folder)?3:/Gold|Plus/.test(folder)?2:1;
-  const color=colors[(week+day+tier-1)%colors.length];
-  const title=escape(words(parts[parts.length-1])+' — '+words(parts[1])+', '+words(glyph)+' illustration');
-  const accent=challenge?'<path d="M36 6l1.5 3.5L41 11l-3.5 1.5L36 16l-1.5-3.5L31 11l3.5-1.5z" fill="#ffd483" stroke="none"/>':
-    Array.from({length:tier},(_,i)=>'<circle cx="'+(34+i*3)+'" cy="38" r="1.1" fill="'+color+'" stroke="none"/>').join('');
-  return '<svg xmlns="http://www.w3.org/2000/svg" class="demo-icon" width="44" height="44" viewBox="0 0 44 44" role="img" aria-label="'+title+'" focusable="false"><title>'+title+'</title><rect x="1.5" y="1.5" width="41" height="41" rx="11" fill="#0d1b30" stroke="'+color+'" stroke-opacity=".42"/><path d="M2 31v5a6 6 0 006 6h22" fill="none" stroke="'+color+'" stroke-opacity=".22"/><g transform="translate(4 4)" fill="none" stroke="'+color+'" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="'+glyphs[glyph]+'"/></g>'+accent+'</svg>';
+  const level=tierName(folder);
+  const color=colors[(week+day+(level==='Ninja'?2:level==='Gold'?1:0))%colors.length];
+  const badge = level==='Gold'||level==='Daily challenge'?'#ffd483':level==='Ninja'?'#c3afff':level==='Project'?'#7de5be':color;
+  const title=escape(subject+' · '+weekNames[week]+(day?' · Day '+day:' · Remote study')+' · '+level);
+  const mark=marks[level];
+  // Subject glyph remains large at 40–44 CSS pixels; tier badge is separate.
+  return '<svg xmlns="http://www.w3.org/2000/svg" class="demo-icon" width="44" height="44" viewBox="0 0 44 44" role="img" aria-label="'+title+'" focusable="false"><title>'+title+'</title>'
+    +'<rect x="1.5" y="1.5" width="41" height="41" rx="11" fill="#0b192c" stroke="'+color+'" stroke-opacity=".60"/>'
+    +'<rect x="4" y="4" width="36" height="36" rx="8" fill="'+color+'" fill-opacity=".07"/>'
+    +'<path d="M5 15V9a4 4 0 014-4h9M6 34v1a4 4 0 004 4h13" fill="none" stroke="'+color+'" stroke-opacity=".24"/>'
+    +'<g transform="translate(4 3)" fill="none" stroke="'+color+'" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="'+glyphs[glyph]+'"/></g>'
+    +'<circle cx="36.8" cy="36.8" r="6.4" fill="#0a1626" stroke="'+badge+'" stroke-opacity=".74"/>'
+    +'<path d="'+mark+'" fill="none" stroke="'+badge+'" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>'
+    +'</svg>';
 };
 })();

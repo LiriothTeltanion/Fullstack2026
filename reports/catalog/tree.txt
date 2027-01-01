@@ -1,8 +1,8 @@
 Fullstack2026 canonical Git-index tree
 Regenerated: 2027-01-01
-Base HEAD: 8f2cc568169becb87c6660dd36e8cfba0c09cea0
-Source-index SHA-256 (generated outputs excluded): cfc29d52031ff975954a17b1f2b0089b9e8f914d357b0d6824cc9bdef1d623ac
-Indexed files: 3417
+Base HEAD: 75cc90d4bd01ac8d1e7bfa0e84671de5b5f42f49
+Source-index SHA-256 (generated outputs excluded): cc0667c83ca357683825a91daeb9c9998066e1ac05bce5f00dc3cae10d9ea654
+Indexed files: 3418
 
 .
 ├── .github
@@ -605,6 +605,7 @@ Indexed files: 3417
 │   ├── js
 │   │   ├── book_list.test.mjs
 │   │   ├── calculator.test.mjs
+│   │   ├── demo_icons.test.mjs
 │   │   ├── herolo_open_meteo.test.mjs
 │   │   ├── math_helpers.test.mjs
 │   │   ├── netlify_ignore.test.mjs
