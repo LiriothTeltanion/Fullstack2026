@@ -45,8 +45,18 @@ class CourseDemoTests(unittest.TestCase):
             ("Week8React/Day4MiniProject/DailyChallenge/Calculator", "src/utils/calculate.js"),
         ):
             with self.subTest(folder=folder):
-                link = f"](https://kevincusnir.netlify.app/{registry[folder]['href']})"
+                link = f"](https://kevin-fullstack2026.vercel.app/{registry[folder]['href']})"
                 for section in (intro, spanish, hebrew):
                     self.assertIn(link, section)
                 self.assertIn(f"]({folder}/{source})", intro)
                 self.assertTrue((ROOT / folder / source).is_file())
+
+    def test_readme_shortcuts_keep_primary_and_alternate_hosts_distinct(self):
+        readme = (ROOT / "README.md").read_text(encoding="utf-8")
+        self.assertIn("[All 277 demos](https://kevincusnir.com/demos)", readme)
+        self.assertIn('href="https://kevincusnir.com/demos"><img src="assets/readme/screens/mobile-source-library.jpg"', readme)
+        self.assertIn("[Vercel](https://kevin-fullstack2026.vercel.app/code.html?demos=1)", readme)
+        self.assertIn("[GitHub Pages](https://liriothteltanion.github.io/Fullstack2026/code.html?demos=1)", readme)
+        alternate = "[Netlify (alternate; may lag)](https://kevincusnir.netlify.app/code.html?demos=1)"
+        self.assertIn(alternate, readme)
+        self.assertNotIn("https://kevincusnir.netlify.app/", readme.replace(alternate, ""))

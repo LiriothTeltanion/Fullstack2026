@@ -10,6 +10,8 @@
 <meta name="description" content="Search source files and exercise instructions from fourteen weeks of full-stack development. Open interactive demos across every week.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b1029'/%3E%3Ctext x='32' y='42' font-size='28' text-anchor='middle' fill='%2367e8f9' font-family='Segoe UI,Arial' font-weight='800'%3EKC%3C/text%3E%3C/svg%3E">
 <link rel="stylesheet" href="assets/course/reader.css">
+<link rel="stylesheet" href="assets/course/previews.css">
+<script defer src="assets/course/previews.js"></script>
 <script defer src="assets/course/reader.js"></script>
 </head>
 <body>
@@ -20,16 +22,29 @@
   <span class="credit">Kevin Cusnir <b aria-hidden="true">/</b> Fullstack2026</span>
 </header>
 <main>
-  <div class="headline"><div><h1>Source <span>library</span></h1><p>Search 14 weeks of code, instructions and notes.</p></div>
-    <div class="lab-tabs"><button id="demos" type="button" aria-pressed="false">▶ All demos <strong id="demo-count"></strong></button>
-    <button id="examples" type="button" aria-pressed="false"><span aria-hidden="true">▶</span> Inline previews <strong id="labs"></strong></button></div>
-  </div>
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero-top">
+      <div><p class="eyebrow"><span></span> Fullstack2026 · Interactive code atlas</p>
+        <h1 id="hero-title">Source <span>library</span></h1>
+        <p class="hero-caption">Explore real programs, run interactive exercises and study every source file across 14 weeks.</p>
+      </div>
+      <div class="hero-mark" aria-hidden="true">
+        <svg width="88" height="64" viewBox="0 0 88 64" fill="none"><rect x="7" y="4" width="74" height="56" rx="12" fill="#081c36" stroke="#5ac9f6"/><path d="M24 22 14 32 24 42M64 22 74 32 64 42M51 16 37 48" stroke="#9fe8ff" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/></svg>
+        <span>KC ✦ LT</span>
+      </div>
+    </div>
+    <div class="lab-tabs" aria-label="Library views" role="group">
+      <button id="demos" type="button" aria-pressed="false"><span class="mode-icon" aria-hidden="true">▷</span><span class="mode-copy"><b>All demos</b><small>Ready to explore</small></span><strong id="demo-count">…</strong></button>
+      <button id="all-files" type="button" aria-pressed="true"><span class="mode-icon" aria-hidden="true">⌘</span><span class="mode-copy"><b>All source files</b><small>Code and instructions</small></span><strong id="file-count">…</strong></button>
+      <button id="examples" type="button" aria-pressed="false"><span class="mode-icon" aria-hidden="true">▣</span><span class="mode-copy"><b>Inline previews</b><small>Isolated in this reader</small></span><strong id="labs">…</strong></button>
+    </div>
+  </section>
   <div class="filters" role="search">
-    <label class="search"><svg viewBox="0 0 24 24" width="23" height="23" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 7 7"/></svg>
-      <input id="q" type="search" placeholder="Search paths, prompts and code…" aria-label="Search paths, prompts and code" autocomplete="off">
+    <label class="search"><svg viewBox="0 0 24 24" width="25" height="25" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 7 7"/></svg>
+      <span class="search-content"><span>Find an exercise or code</span><input id="q" type="search" placeholder="e.g. calculator, SQL, Python…" aria-label="Search paths, prompts and code" autocomplete="off"></span>
     </label>
-    <select id="week" aria-label="Week"><option value="">All weeks</option></select>
-    <select id="kind" aria-label="File type"><option value="">All file types</option></select>
+    <label class="filter-field"><span>Curriculum</span><select id="week" aria-label="Week"><option value="">All weeks</option></select></label>
+    <label class="filter-field"><span id="kind-filter-label">language / format</span><select id="kind" aria-label="File type"><option value="">All file types</option></select></label>
     <button id="reset" type="button">Reset</button>
   </div>
   <div class="summary"><p id="total" role="status">Loading the source index…</p>
@@ -37,7 +52,7 @@
   <div id="failure" hidden><h2>Couldn’t load the source index</h2><p>Check the connection and try again. For a local checkout, run <code>npm run dev</code> first.</p><button id="retry">Try again</button></div>
   <div id="nothing" hidden><h2>No matching files</h2><p>Try one word or reset the filters to search the entire course.</p><button id="clear">Clear filters</button></div>
   <div class="workspace" id="workspace" hidden>
-    <aside aria-label="Matching files"><div class="list-head"><b>Files</b><span id="ordinal"></span></div><div id="results"></div></aside>
+    <aside aria-label="Matching files"><div class="list-head"><b id="list-label">Source files</b><span id="ordinal"></span></div><div id="results"></div></aside>
     <article aria-labelledby="filename" id="reader" tabindex="-1">
       <div class="file-head">
         <div class="nav">
@@ -47,13 +62,17 @@
           <a id="github" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
         </div>
         <div id="directory"></div>
-        <h2 id="filename"></h2>
+        <div class="title-row"><span id="file-icon" class="icon-wrap" hidden></span><div class="file-title"><p id="file-kicker"></p><h2 id="filename"></h2></div></div>
         <div class="context">
           <span id="meta"></span>
           <button id="siblings" type="button">Same folder</button>
           <a id="demo" hidden>▶ Open demo</a>
           <button id="run" type="button" hidden>▶ Run</button>
         </div>
+      </div>
+      <div id="shot" hidden>
+        <div id="shot-picture"></div>
+        <div class="shot-text"><h3 id="shot-subject"></h3><p id="shot-text"></p></div>
       </div>
       <div id="preview" hidden>
         <div class="activity"><span id="preview-title"></span><button id="stop" type="button">Close preview</button></div>
@@ -71,7 +90,7 @@
     <a href="https://kevincusnir.com/he/links/" lang="he" hreflang="he" dir="rtl">כל הפרויקטים</a>
     <a href="https://linktr.ee/kevincusnir">Linktree</a>
   </nav>
-  Fullstack2026 &nbsp; / &nbsp; Search runs in this browser. Server-based projects include setup instructions in their repositories.
+  <span class="footer-signature">KC ✦ LT</span> &nbsp; · &nbsp; Fullstack2026 &nbsp; / &nbsp; Search runs in this browser. Server-based projects include setup instructions in their repositories.
 </footer>
 </div>
 </body>

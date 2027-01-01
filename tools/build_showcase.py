@@ -142,6 +142,28 @@ def demo_routes(repo: Path) -> dict[str, dict]:
             routes[folder] = {"href": href, "label": label}
     return routes
 
+
+def card_art(repo: Path, folders: set[str]) -> dict[str, dict]:
+    """Every exercise has its own icon and its own picture, taken while it runs."""
+    art = json.loads((repo / "assets/course/art.json").read_text(encoding="utf-8"))
+    if set(art) != folders:
+        raise ValueError(f"Exercises without art, or art without exercise: {sorted(set(art) ^ folders)}")
+    if len({entry["id"] for entry in art.values()}) != len(art):
+        raise ValueError("Two exercises share an icon and a preview.")
+    for folder, entry in art.items():
+        name = entry["id"]
+        if not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", name):
+            raise ValueError(f"Invalid art id: {name}")
+        if not entry["subject"].strip() or not entry["alt"].strip():
+            raise ValueError(f"Describe the picture of {folder}")
+        for file in (f"icons/{name}.svg", f"previews/{name}.webp"):
+            if not (repo / "assets/course" / file).is_file():
+                raise FileNotFoundError(f"{folder}: assets/course/{file}")
+        if entry["clip"] != (repo / f"assets/course/previews/{name}.clip.webp").is_file():
+            raise ValueError(f"Clip entry and file disagree: {folder}")
+    return art
+
+
 def collect(repo: Path) -> dict:
     files = tracked_files(repo)
     display = json.loads((repo / ".learning/display-map.json").read_text(encoding="utf-8"))
@@ -153,6 +175,7 @@ def collect(repo: Path) -> dict:
     by_day = {day["path"]: day for week in weeks for day in week["days"]}
     total = demos = todo = 0
     routes = demo_routes(repo)
+    art = card_art(repo, set(routes))
     for readme in sorted(f for f in files if f.startswith("Week") and f.endswith("/README.md")):
         text = (repo / readme).read_text(encoding="utf-8")
         is_todo = "**Status:** to do" in text
@@ -196,6 +219,7 @@ def collect(repo: Path) -> dict:
                     "demo": True,
                     "original": has_demo,
                     "lab": routes.pop(folder),
+                    "art": art[folder],
                     "needs_key": any(f.startswith(folder + "/") and f.endswith("config.example.js") for f in files),
                 }
             )
@@ -213,10 +237,15 @@ def collect(repo: Path) -> dict:
 
 
 def render_card(item: dict) -> str:
+    art = item.get("art")
     title = item["name"] or item["kind"]
-    subtitle = item["kind"] if item["name"] else ""
+    # "Exercises XP" repeats on most days, so those cards say what the exercise is about.
+    subtitle = item["kind"] if item["name"] else art["subject"] if art else ""
     tags = "".join(f'<li class="tag">{html.escape(tag)}</li>' for tag in item["tags"])
-    search = " ".join([item["kind"], item["name"], item["intro"], " ".join(item["tags"]), item["path"]]).lower()
+    subject = art["subject"] if art else ""
+    search = " ".join(
+        [item["kind"], item["name"], subject, item["intro"], " ".join(item["tags"]), item["path"]]
+    ).lower()
     filters = " ".join(tag.lower().replace("/", "-").replace(".", "") for tag in item["tags"])
     filters += " todo" if item["todo"] else " done"
     if item["demo"]:
@@ -240,9 +269,22 @@ def render_card(item: dict) -> str:
     folder = quote(item["path"], safe="/")
     links.insert(1, f'<a class="btn local-link" href="code.html?folder={folder}">Browse files</a>')
     css = "card todo-card" if item["todo"] else "card"
+    picture = ""
+    icon = f'<span class="kind-emoji" aria-hidden="true">{item["emoji"]}</span>'
+    if art:
+        clip = f' data-clip="assets/course/previews/{art["id"]}.clip.webp"' if art["clip"] else ""
+        picture = (
+            f'<a class="preview" href="{html.escape(item["lab"]["href"])}" tabindex="-1"{clip}>'
+            f'<img src="assets/course/previews/{art["id"]}.webp" alt="{html.escape(art["alt"])}"'
+            ' width="720" height="450" loading="lazy" decoding="async"></a>'
+        )
+        icon = (
+            f'<img class="card-icon" src="assets/course/icons/{art["id"]}.svg" alt=""'
+            ' width="56" height="56" loading="lazy" decoding="async">'
+        )
     return (
-        f'<article class="{css}" data-search="{html.escape(search)}" data-filters="{html.escape(filters)}">'
-        f'<header class="card-head"><span class="kind-emoji" aria-hidden="true">{item["emoji"]}</span>'
+        f'<article class="{css}" data-search="{html.escape(search)}" data-filters="{html.escape(filters)}" data-folder="{html.escape(item["path"])}">'
+        f'{picture}<header class="card-head">{icon}'
         f'<div><h4>{html.escape(title)}</h4>'
         + (f'<p class="kind">{html.escape(subtitle)}</p>' if subtitle else "")
         + f'</div></header>{body}<div class="actions">{"".join(links)}</div></article>'
@@ -296,9 +338,10 @@ TEMPLATE = """<!doctype html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Fullstack2026 · Exercise Showcase</title>
-<meta name="description" content="Every exercise, daily challenge and mini project from my Developers Institute full-stack bootcamp, with a working browser demo for each exercise.">
+<meta name="description" content="Explore Kevin Cusnir's Developers Institute coursework: fourteen weeks of exercises, source code and interactive browser demos.">
 <meta name="color-scheme" content="dark">
 <link rel="stylesheet" href="assets/course/project-links.css">
+<link rel="stylesheet" href="assets/course/previews.css">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b1029'/%3E%3Ctext x='32' y='42' font-size='28' text-anchor='middle' fill='%2367e8f9' font-family='Segoe UI,Arial' font-weight='800'%3EKC%3C/text%3E%3C/svg%3E">
 <style>
 :root {
@@ -399,26 +442,187 @@ footer { border-top: 1px solid var(--line); padding: 24px 0 40px; color: var(--m
   #result-count { margin-left: 0; width: 100%; font-size: .82rem; }
   .week { scroll-margin-top: 190px; }
 }
+/* Studio edition: course atlas, native controls and a shared color system. */
+:root {
+  --bg: #050c19; --panel: #0c192c; --panel-2: #10243c; --line: #294565;
+  --text: #eaf5ff; --muted: #b2c7df; --cyan: #78e8f6; --cyan-2: #41cfe2;
+  --violet: #a2c5ff; --green: #8be8c5; --radius: 18px;
+}
+body { background-image: radial-gradient(850px 530px at 78% -12%,#15568b42,transparent 74%), linear-gradient(#12294642 1px,transparent 1px),linear-gradient(90deg,#12294642 1px,transparent 1px); background-size:auto,40px 40px,40px 40px; background-attachment:scroll; }
+.wrap { width:min(1240px, calc(100% - 48px)); }
+.hero { text-align:left; padding:30px 0 24px; }
+.hero-frame { position:relative; display:grid; grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr); align-items:center; gap:8px; padding:clamp(24px,4.2vw,56px); border-radius:28px; border:1px solid #385f81; background:linear-gradient(125deg,#0c1e34 0%,#0e2843 56%,#101f39 100%); box-shadow:0 18px 68px #0005,inset 0 1px #8bc9ff26; }
+.signature { display:flex; align-items:center; gap:10px; font-size:.7rem; letter-spacing:.11em; font-weight:750; color:#b8cfe8; margin-bottom:28px; }
+.brand-mark { display:grid; place-items:center; min-width:36px; height:36px; border:1px solid #5e9ccb; border-radius:10px; color:#a6edfb; letter-spacing:.03em; font-weight:850; font-size:1rem; background:linear-gradient(135deg,#28517a,#0e253e); }
+.brand-dot { color:#74d6f4; padding:0 .25em; }
+.hero .eyebrow { letter-spacing:.16em; font-size:.68rem; font-weight:800; color:#8ecde9; margin:0 0 10px; }
+.hero h1 { font-size:clamp(2rem,4vw,3.8rem); line-height:1.05; letter-spacing:-.055em; margin:0 0 18px; font-weight:850; }
+.hero h1 span { background-image:linear-gradient(105deg,#b8f3ff,#60aeff 72%,#89e9d1); }
+.hero .hero-description { color:#c4d8ec; font-size:clamp(.98rem,1.6vw,1.1rem); margin:0; max-width:52ch; }
+.library { justify-content:flex-start; gap:10px; margin:24px 0 12px; }
+.library a { backdrop-filter:none; padding:12px 15px; min-height:48px; border-radius:11px; font-size:.9rem; border-color:#47769b; }
+.library a:first-child { background:linear-gradient(105deg,#a2effb,#8be8c5); color:#061829; border:none; }
+.library a:hover { box-shadow:0 6px 20px #62d9ff30; }
+.archive-links { display:flex; flex-wrap:wrap; gap:8px 20px; }
+.source-repo { display:inline-block; font-size:.84rem; color:#bfd9f4; text-underline-offset:.2em; }
+.hero-art { min-width:0; }
+.hero-art svg { width:100%; height:auto; display:block; }
+.stats { display:grid; grid-template-columns:repeat(auto-fit,minmax(180px,1fr)); gap:10px; margin:15px 0 22px; }
+.stats li { border-radius:16px; background:linear-gradient(120deg,#10263f,#0c1c30); padding:14px 19px; display:flex; flex-direction:column; align-items:flex-start; border-color:#315479; font-weight:650; font-size:.83rem; color:#b9d3eb; }
+.stats strong { font-size:2rem; color:#b7f3ff; letter-spacing:-.04em; line-height:1.1; margin-bottom:5px; }
+.weeknav { justify-content:flex-start; margin:0; gap:7px; }
+.weeknav a { background:#0c1d32; border-color:#315273; padding:8px 13px; font-size:.8rem; line-height:1.4; min-height:38px; display:flex; align-items:center; border-radius:10px; }
+.hero .course-note { max-width:none; color:#b2c7df; font-size:.84rem; margin:0 0 16px; }
+.hero .weeknav-title { max-width:none; margin:0 0 8px; text-transform:uppercase; color:#9cc5e8; font-size:.72rem; letter-spacing:.14em; font-weight:750; }
+.toolbar { background:#071426f0; border-color:#304966; padding:14px 0; }
+.toolbar .wrap { gap:8px; }
+.search input { min-height:48px; border-color:#3b6186; background:#10243b; border-radius:11px; }
+.search input::placeholder { color:#a5bcd5; }
+.source-search { min-height:48px; background:#173451; border-color:#436589; border-radius:11px; }
+.chips { flex-basis:100%; gap:6px; }
+.chip { border-radius:9px; padding:8px 13px; font-size:.82rem; min-height:40px; color:#c3d4e8; border-color:#315473; }
+.chip[aria-pressed="true"] { background:linear-gradient(100deg,#a8effb,#83dfd6); color:#071b2d; font-weight:800; }
+#result-count { color:#a4c8ed; font-size:.8rem; }
+main { padding-top:6px; scroll-margin-top:180px; }
+.week { margin:28px 0 40px; scroll-margin-top:180px; }
+.week h2 { font-size:clamp(1.35rem,2.5vw,1.75rem); letter-spacing:-.025em; font-weight:800; border-bottom:1px solid #335373; padding:9px 0 15px; }
+.count { background:#153b53; border:1px solid #467d97; color:#a6f0f8; min-width:31px; text-align:center; letter-spacing:0; }
+.day h3 { color:#b4d8fa; font-size:.98rem; display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:22px 0 11px; }
+.day-meta { margin:0; border-left:1px solid #41668e; padding-left:9px; color:#9ab9d7; }
+.grid { grid-template-columns: repeat(auto-fill,minmax(min(100%,284px),1fr)); gap:12px; }
+.card { --accent:#63ddec; border-color:#284969; border-top-color:var(--accent); border-radius:16px; padding:17px; gap:11px; background:linear-gradient(150deg,#122a43,#0b192b 77%); backdrop-filter:none; min-width:0; }
+.card[data-filters~="python"] { --accent:#a4d7ff; }
+.card[data-filters~="javascript"] { --accent:#f8cf76; }
+.card[data-filters~="typescript"] { --accent:#88bafc; }
+.card[data-filters~="react"] { --accent:#73e5ec; }
+.card[data-filters~="sql"] { --accent:#91e2b5; }
+.card[data-filters~="nodejs"] { --accent:#85dbb7; }
+.card h4 { font-size:1.07rem; line-height:1.27; font-weight:750; overflow-wrap:anywhere; }
+.card-head { gap:11px; align-items:center; }
+.kind-emoji { display:grid; place-items:center; flex:none; width:44px; height:44px; font-size:1.3rem; line-height:1; border-radius:12px; border:1px solid #426685; background:#18334f; }
+.card-icon { display:block; flex:none; width:56px; height:56px; }
+.card .preview { margin:-17px -17px 2px; border-radius:14px 14px 0 0; border-bottom:1px solid #284969; }
+#result-count { margin-left:0; flex:1; }
+#moving-previews { padding:6px 12px; }
+#moving-previews[aria-pressed="true"] { background:#123a4c; color:#a6f0f8; border-color:#4c93a8; font-weight:650; }
+@media(min-width:1150px){ .chips { flex:1 1 0; } #result-count { flex:none; } }
+#moving-previews::after { content:": off"; }
+#moving-previews[aria-pressed="true"]::after { content:": on"; }
+.kind { color:#9cc5e4; font-size:.76rem; }
+.intro { color:#c4d8e9; font-size:.9rem; line-height:1.6; overflow-wrap:anywhere; }
+.tag { border-color:#365b7c; color:#c0dfff; background:#142c46; font-size:.72rem; }
+.actions { gap:6px; }
+.actions .btn { border-color:#355473; padding:7px 11px; font-size:.79rem; border-radius:9px; min-height:44px; }
+.actions .btn-primary { color:#08182b; border-color:transparent; font-weight:800; background:linear-gradient(110deg,#9eeeff,#89e5ca); }
+.actions .btn-primary:hover { background:#c0fcff; }
+.card:hover,.card:focus-within { border-color:var(--accent); box-shadow:0 7px 24px #030b1659; transform:none; }
+.archive-art { margin-bottom:30px; padding:22px; border:1px solid #294565; border-radius:18px; background:#0c1c30; }
+.archive-art h2 { margin:0; font-size:1.2rem; color:#cce7fb; }
+.archive-art p { margin:4px 0 14px; color:#b2c7df; font-size:.86rem; }
+.archive-art img { width:100%; height:auto; display:block; border-radius:12px; }
+.archive-art img + img { margin-top:14px; }
+footer { background:#071426; border-color:#2e4a66; padding:30px 0; }
+@media(max-width:900px){ .hero-frame { grid-template-columns:1fr; gap:10px; } .hero-art { max-width:540px; justify-self:center; } .hero h1 { font-size:clamp(2.2rem,6vw,3.5rem); } }
+@media(max-width:600px){
+  .wrap { width:calc(100% - 28px); }
+  .hero { padding-top:14px; }
+  .hero-frame { padding:20px 18px 14px; border-radius:21px; }
+  .signature { margin-bottom:18px; font-size:.65rem; letter-spacing:.08em; }
+  .hero .eyebrow { font-size:.62rem; letter-spacing:.11em; }
+  .hero h1 { font-size:clamp(1.9rem,9vw,2.8rem); }
+  .library a { width:100%; justify-content:space-between; }
+  .hero-art { width:100%; }
+  .stats { grid-template-columns:repeat(3,minmax(0,1fr)); gap:6px; }
+  .stats li { padding:11px 9px; font-size:.69rem; line-height:1.3; }
+  .stats strong { font-size:1.7rem; }
+  .weeknav { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:5px; }
+  .weeknav a { padding:5px 6px; justify-content:center; font-size:.75rem; min-height:44px; text-align:center; }
+  .toolbar { padding:9px 0; }
+  .toolbar .search { min-width:0; flex:1 1 100px; }
+  .source-search { padding:7px 11px; min-height:44px; font-size:.8rem; }
+  .chips { flex-wrap:nowrap; overflow-x:auto; width:100%; gap:5px; padding:3px 2px 5px; }
+  .chip { flex:0 0 auto; min-height:44px; }
+  .week { scroll-margin-top:185px; }
+  .week h2 { font-size:1.25rem; display:block; }
+  .week h2 .count,.week h2 .todo { display:inline-block; vertical-align:middle; margin-left:5px; }
+  .card { padding:15px; }
+  .card .preview { margin:-15px -15px 2px; }
+  #result-count { width:auto; }
+  .actions .btn-primary { flex:1 0 100%; justify-content:center; }
+}
+@media(prefers-reduced-motion:reduce){ * { scroll-behavior:auto!important; } }
 </style>
 </head>
 <body>
 <a class="skip" href="#exercises">Skip to the exercises</a>
 <div class="wrap hero">
-  <img src="assets/readme/hero/root-banner.svg" alt="Fullstack2026 course map: fourteen of fourteen weeks lit and marked, from Python, OOP and JavaScript to React, Redux, authentication, the capstone and deployment. Each week has its exercises or project in this repository." width="1200" height="420">
-  <h1><span>Fullstack2026</span> · Exercise Showcase</h1>
-  <p>Every exercise, daily challenge and mini project from my Developers Institute full-stack bootcamp, all fourteen weeks, day by day. Each card opens a working demo. Try Python, edit a PostgreSQL query or explore a React project. Server exercises use local services and sample data where indicated. Dashed cards are the ones I still have to do.</p>
-  <nav class="library" aria-label="Explore the source library">
-    <a href="code.html">Search code &amp; instructions <span aria-hidden="true">↗</span></a>
-    <a href="code.html?demos=1">Browse runnable exercises <span aria-hidden="true">▶</span></a>
-  </nav>
+<header class="hero-frame">
+  <div class="hero-copy">
+    <div class="signature"><span class="brand-mark" aria-hidden="true">KC</span><span>KEVIN CUSNIR <span class="brand-dot">&#9670;</span> LIRIOTH TELTANION</span></div>
+    <p class="eyebrow">DEVELOPERS INSTITUTE &nbsp; / &nbsp; COURSE ARCHIVE</p>
+    <h1><span>Fullstack2026</span><br>Build. Learn. Explore.</h1>
+    <p class="hero-description">Fourteen weeks of real coursework, from the first Python function to React, SQL and a full-stack capstone. Explore the code, revisit a lesson or launch an interactive demo.</p>
+    <nav class="library" aria-label="Explore the course archive">
+      <a href="#exercises" id="all-demos">Explore all {{DEMOS}} demos <span aria-hidden="true">&rarr;</span></a>
+      <a href="code.html">Search source &amp; lessons <span aria-hidden="true">&nearr;</span></a>
+    </nav>
+    <div class="archive-links"><a class="source-repo" href="{{REPO}}">Original GitHub repository <span aria-hidden="true">&nearr;</span></a>
+    <a class="source-repo" href="code.html?demos=1">Runnable source library <span aria-hidden="true">&nearr;</span></a></div>
+  </div>
+  <div class="hero-art" aria-hidden="true">
+    <svg viewBox="0 0 540 390" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <linearGradient id="route" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#60a5fa"/><stop offset="1" stop-color="#6ee7d4"/></linearGradient>
+        <radialGradient id="core"><stop stop-color="#58d1ff" stop-opacity=".28"/><stop offset="1" stop-color="#0c1e40" stop-opacity="0"/></radialGradient>
+        <pattern id="fine-grid" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M22 0H0V22" stroke="#345486" stroke-width=".6" opacity=".4"/></pattern>
+      </defs>
+      <rect x="16" y="16" width="508" height="358" rx="26" fill="#071427" stroke="#29466c"/>
+      <rect x="16" y="16" width="508" height="358" rx="26" fill="url(#fine-grid)"/>
+      <circle cx="270" cy="195" r="174" fill="url(#core)"/>
+      <g transform="translate(270 195) rotate(-28)">
+        <ellipse rx="208" ry="110" stroke="#6383b4" stroke-opacity=".45" stroke-width="1" stroke-dasharray="3 7"/>
+        <ellipse rx="170" ry="88" stroke="#467cab" stroke-opacity=".7" stroke-width="1.2"/>
+        <ellipse rx="127" ry="65" stroke="#4fc8d3" stroke-opacity=".6" stroke-width="1.2" stroke-dasharray="1 5"/>
+        <path d="M-208 0C-208-61-115-110 0-110S208-61 208 0" stroke="url(#route)" stroke-width="2.4"/>
+        <path d="M-170 0C-170 48-94 88 0 88S170 48 170 0" stroke="url(#route)" stroke-width="2.4" stroke-opacity=".7"/>
+      </g>
+      <g fill="#9eefff" stroke="#0b2845" stroke-width="2">
+        <circle cx="91" cy="246" r="6"/><circle cx="69" cy="199" r="4"/><circle cx="96" cy="149" r="4"/><circle cx="151" cy="79" r="5"/>
+        <circle cx="243" cy="56" r="5"/><circle cx="343" cy="63" r="5"/><circle cx="432" cy="88" r="6"/><circle cx="459" cy="139" r="4"/>
+        <circle cx="438" cy="219" r="5"/><circle cx="402" cy="273" r="5"/><circle cx="337" cy="313" r="5"/><circle cx="260" cy="330" r="5"/>
+        <circle cx="188" cy="318" r="4"/><circle cx="119" cy="291" r="6"/>
+      </g>
+      <g transform="translate(270 195)">
+        <path d="M0-78 68-39V39L0 78-68 39V-39Z" fill="#102c4b" stroke="#5dbce5" stroke-width="1.5"/>
+        <path d="M0-78 68-39 0 0-68-39Z" fill="#1b4d7d" stroke="#65d8ef"/>
+        <path d="M-68-39 0 0V78L-68 39Z" fill="#112843" stroke="#65d8ef"/>
+        <path d="M68-39 0 0V78L68 39Z" fill="#153a62" stroke="#65d8ef"/>
+        <path d="m-46-39 46-26 46 26L0-12Z" fill="#3ec8e7" fill-opacity=".25"/>
+        <path d="m-40-13-13 8 13 22m20-20L-7 18-20 26M15 42l11-28 10-6" stroke="#a5f3fc" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g font-family="Segoe UI, sans-serif" font-size="12" font-weight="700" letter-spacing="1" fill="#e9f7ff">
+        <rect x="35" y="36" width="81" height="29" rx="8" fill="#153355" stroke="#466e9f"/><text x="48" y="55">PYTHON</text>
+        <path d="M116 51h21l14 28" stroke="#79c7eb" fill="none" stroke-dasharray="3 4"/>
+        <rect x="405" y="37" width="96" height="29" rx="8" fill="#153355" stroke="#466e9f"/><text x="419" y="56">JS &amp; TS</text>
+        <path d="M450 66v24" stroke="#79c7eb" fill="none" stroke-dasharray="3 4"/>
+        <rect x="35" y="310" width="82" height="29" rx="8" fill="#123b48" stroke="#60bcca"/><text x="49" y="329">REACT</text>
+        <path d="M117 324l29-20 42 14" stroke="#79c7eb" fill="none" stroke-dasharray="3 4"/>
+        <rect x="434" y="282" width="66" height="29" rx="8" fill="#123b48" stroke="#60bcca"/><text x="451" y="301">SQL</text>
+        <path d="M434 294h-16l-16-21" stroke="#79c7eb" fill="none" stroke-dasharray="3 4"/>
+      </g>
+      <text x="270" y="355" fill="#b4d5f2" font-family="Segoe UI, sans-serif" font-size="10" letter-spacing="3" text-anchor="middle">14 WEEKS &nbsp; / &nbsp; ONE JOURNEY</text>
+    </svg>
+  </div>
+</header>
   <ul class="stats">
     <li><strong>{{TOTAL}}</strong> exercises</li>
     <li><strong>{{DEMOS}}</strong> interactive demos</li>
     <li><strong>{{WEEKS}}</strong> weeks</li>
     <li><strong>{{TODO}}</strong> still to do</li>
   </ul>
+  <p class="course-note">Server exercises use local services and sample data where indicated. Dashed cards are the ones I still have to do.</p>
+  <p class="weeknav-title">Course roadmap</p>
   <ul class="weeknav" aria-label="Jump to a week">{{NAV}}</ul>
-  <img class="pulse" src="assets/readme/folder-pulse.svg" alt="" width="1000" height="120">
 </div>
 <div class="toolbar" role="search">
   <div class="wrap">
@@ -440,12 +644,19 @@ footer { border-top: 1px solid var(--line); padding: 24px 0 40px; color: var(--m
       <button class="chip" type="button" data-filter="sql" aria-pressed="false">SQL</button>
     </div>
     <span id="result-count" aria-live="polite"></span>
+    <button class="chip" type="button" id="moving-previews" aria-pressed="false" hidden>Moving previews</button>
   </div>
 </div>
 <main id="exercises" class="wrap">
 {{SECTIONS}}
 <p class="empty" id="empty" hidden>No exercise matches that search.</p>
 </main>
+<aside class="wrap archive-art" aria-labelledby="archive-art-title">
+  <h2 id="archive-art-title">Original course atlas</h2>
+  <p>The original visual record of the fourteen-week learning journey.</p>
+  <img src="assets/readme/hero/root-banner.svg" alt="The original Fullstack2026 course map, fourteen weeks from Python to capstone and deployment." width="1200" height="420" loading="lazy">
+  <img src="assets/readme/folder-pulse.svg" alt="" width="1000" height="120" loading="lazy">
+</aside>
 <footer>
   <div class="wrap">
     <p>Kevin Cusnir · <a href="https://github.com/LiriothTeltanion">@LiriothTeltanion</a> · <a href="{{REPO}}">Fullstack2026 on GitHub</a></p>
@@ -458,13 +669,14 @@ footer { border-top: 1px solid var(--line); padding: 24px 0 40px; color: var(--m
     <p>Built with AI-assisted tooling; I reviewed, tested and can explain every change.</p>
   </div>
 </footer>
+<script src="assets/course/previews.js"></script>
 <script>
 (() => {
   const cards = [...document.querySelectorAll(".card")];
   const weeks = [...document.querySelectorAll(".week")];
   const days = [...document.querySelectorAll(".day")];
   const input = document.getElementById("q");
-  const chips = [...document.querySelectorAll(".chip")];
+  const chips = [...document.querySelectorAll(".chip[data-filter]")];
   const count = document.getElementById("result-count");
   const empty = document.getElementById("empty");
   let filter = "all";
@@ -485,6 +697,19 @@ footer { border-top: 1px solid var(--line); padding: 24px 0 40px; color: var(--m
     empty.hidden = shown !== 0;
   }
   input.addEventListener("input", apply);
+  document.getElementById("all-demos").addEventListener("click", () => {
+    input.value = "";
+    chips.find(chip => chip.dataset.filter === "demo").click();
+  });
+  for (const link of document.querySelectorAll(".weeknav a")) {
+    link.addEventListener("click", () => {
+      const week = document.querySelector(link.getAttribute("href"));
+      if (week?.hidden) {
+        input.value = "";
+        chips.find(chip => chip.dataset.filter === "all").click();
+      }
+    });
+  }
   for (const chip of chips) {
     chip.addEventListener("click", () => {
       filter = chip.dataset.filter;
