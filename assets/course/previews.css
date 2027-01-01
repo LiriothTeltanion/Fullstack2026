@@ -1,4 +1,4 @@
-/* Exercise previews: a still of the exercise running, and its recorded clip on top while it plays. */
+/* Exercise previews: the original still, plus a recorded clip or a real screenshot tour. */
 .preview { position: relative; display: block; aspect-ratio: 16 / 10; overflow: hidden; background: #081526; }
 .preview img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: left top; }
 .preview .clip { position: absolute; inset: 0; }
@@ -13,7 +13,7 @@
   width: auto; height: auto; padding: 3px 8px; border-radius: 5px;
   font: 600 11px/1.35 system-ui, sans-serif; font-variant-numeric: tabular-nums;
   color: #edfbff; background: #051327e8; border: 1px solid #a5eeff5c;
-  pointer-events: none;
+  pointer-events: none; z-index: 2;
 }
 .preview[data-state]::before {
   content: ""; position: absolute; inset: auto 0 0; height: 3px; z-index: 1;
@@ -21,16 +21,30 @@
   box-shadow: 0 0 5px #061829; transform-origin: left; pointer-events: none;
   animation: preview-sweep var(--preview-time) linear infinite;
 }
-.preview[data-state="exploring"] > img {
+.preview[data-state="exploring"] > img:first-child {
   animation: preview-camera var(--preview-time) ease-in-out infinite;
 }
+/* Source images retain the whole screenshot and are never represented as live interactions. */
+.preview .story-slide {
+  position: absolute; inset: 0; object-fit: contain; object-position: center;
+  opacity: 0; background: #081526; transition: opacity .65s ease; pointer-events: none;
+}
+.preview .story-slide.is-visible { opacity: 1; }
+.preview[data-tour]::before { animation-name: preview-tour-sweep; }
+.preview[data-tour] > img:first-child { animation: preview-camera var(--story-step, 6s) ease-in-out infinite; }
+@keyframes preview-tour-sweep { from { transform: scaleX(0); } to { transform: scaleX(1); } }
 @keyframes preview-sweep { from { transform: scaleX(0); } to { transform: scaleX(1); } }
 @keyframes preview-camera {
   0%, 100% { transform: none; }
   36% { transform: translate(1.5%, 1.5%) scale(1.065); }
   68% { transform: translate(-1.5%, -1%) scale(1.08); }
 }
-@media (prefers-reduced-motion: reduce) { .preview[data-clip]::after { transition: none; } }
+@media (prefers-reduced-motion: reduce) {
+  .preview[data-clip]::after, .preview .story-slide { transition: none; }
+  .preview[data-state]::before, .preview[data-state] > img:first-child,
+  .preview[data-tour] > img:first-child { animation: none; }
+  .preview .story-slide { display: none; }
+}
 
 #shot #moving-previews { margin-top: 12px; font-size: .84rem; min-height: 40px; }
 #shot #moving-previews::after { content: ": off"; }

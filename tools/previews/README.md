@@ -43,3 +43,18 @@ the scripted interactions, then the result and a settled frame. Playback targets
 8–14 seconds, never shorter than the original. The encoder tries higher quality
 first at 480 × 300, then reduces quality and, only when necessary, resolution.
 It checks decoded pixels for motion, duration and a strict limit of 200,000 bytes.
+
+## Three-frame source tours
+
+The 133 cards without a recording keep their original result. Hover or focus a
+card to see the result and two separate source views, six seconds each. On
+touchscreens the centred card plays. These are screenshots, not recorded input.
+Only the active card requests the two additional WebPs. Missing frames fall back
+to the available views. Reduced motion keeps the original result still.
+
+Run `node tools/previews/source-frames.mjs` after installing the preview tools
+above. Set `SOURCE_PREVIEW_OUT` to an empty review folder to inspect output
+before adding changes. Check filenames and line numbers against the exercise,
+then run `node --test tests/js/course_art.test.mjs tests/js/course_previews.test.mjs`.
+The two siblings use the original basename with `.code1.webp` and `.code2.webp`.
+Track both in Git so that the static export includes them on every host.

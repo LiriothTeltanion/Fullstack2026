@@ -1,5 +1,5 @@
 // Play recorded clips over the original stills. Where no clip exists, a
-// clearly labelled camera move explores the screenshot, never a fake interaction.
+// labelled tour of real screenshots (exercise + source) replaces the clip.
 // Mouse or keyboard: while the card is hovered or holds the focus.
 // Touch screens: while the card rests in the middle of the screen, one at a time.
 // Clips are fetched only when they are about to play. People who ask for reduced motion
@@ -17,22 +17,29 @@
     // Storage can be blocked. The choice then lasts until the page closes.
   }
   let current = null;
-  const moving = () => (choice ? choice === "on" : !calm.matches);
+  const moving = () => !calm.matches && choice !== "off";
 
   const CACHE_LIMIT = 6;
   const STILL_MS = 12000;
+  const SLIDE_MS = 6000;
   let wait;
   function stop() {
     clearTimeout(wait);
     if (!current) return;
-    const { preview, image, url, controller } = current;
+    const { preview, image, url, controller, slides, slideURLs, slideTimer } = current;
     current = null;
     controller.abort();
+    clearTimeout(slideTimer);
     image?.remove();
+    for (const slide of slides || []) slide.remove();
+    for (const slideURL of slideURLs || []) URL.revokeObjectURL(slideURL);
     if (url) URL.revokeObjectURL(url);
     delete preview.dataset.state;
     delete preview.dataset.caption;
+    delete preview.dataset.slide;
+    delete preview.dataset.tour;
     preview.style.removeProperty("--preview-time");
+    preview.style.removeProperty("--story-step");
   }
 
   // Read actual WebP frame delays, not a nominal FPS. Skip padded RIFF chunks.
@@ -70,8 +77,63 @@
 
   function show(preview, state, ms, label) {
     preview.style.setProperty("--preview-time", ms + "ms");
-    preview.dataset.caption = label + " / " + Number((ms / 1000).toFixed(1)) + " s";
+    preview.dataset.caption = label + " / " + ms / 1000 + " s";
     preview.dataset.state = state;
+  }
+
+  async function tour(turn) {
+    const { preview, controller } = turn;
+    const still = preview.querySelector("img");
+    if (!still) return;
+    const base = (still.currentSrc || still.src).replace(/\.webp(?:[?#].*)?$/, "");
+    if (!base || base === (still.currentSrc || still.src)) return;
+    turn.slides = [];
+    turn.slideURLs = [];
+    // Only this hovered/focused/centred exercise fetches its two source images.
+    const results = await Promise.all(["code1", "code2"].map(async name => {
+      let url;
+      try {
+        const response = await fetch(base + "." + name + ".webp", { signal: controller.signal });
+        if (!response.ok) return null;
+        const blob = await response.blob();
+        if (controller.signal.aborted || current !== turn) return null;
+        url = URL.createObjectURL(blob);
+        turn.slideURLs.push(url);
+        const slide = new Image();
+        slide.alt = "";
+        slide.setAttribute("aria-hidden", "true");
+        slide.className = "story-slide";
+        slide.dataset.slideName = name;
+        slide.src = url;
+        await slide.decode();
+        return slide;
+      } catch {
+        return null;
+      }
+    }));
+    if (current !== turn) return;
+    turn.slides = results.filter(Boolean);
+    if (!turn.slides.length) return; // Keep the original screenshot zoom.
+    preview.append(...turn.slides);
+    const labels = { exercise: "Exercise", code1: "Source 1", code2: "Source 2" };
+    const frames = [null, ...turn.slides];
+    // A partial tour remains readable (9 s per scene for two scenes).
+    const step = Math.max(SLIDE_MS, 18000 / frames.length);
+    const cycle = frames.length * step;
+    preview.style.setProperty("--story-step", step + "ms");
+    preview.dataset.tour = "true";
+    let index = 0;
+    const advance = () => {
+      if (current !== turn) return;
+      const slide = frames[index];
+      const key = slide?.dataset.slideName || "exercise";
+      preview.dataset.slide = key;
+      for (const item of turn.slides) item.classList.toggle("is-visible", item === slide);
+      show(preview, "exploring", cycle, "Still tour / " + labels[key]);
+      index = (index + 1) % frames.length;
+      turn.slideTimer = setTimeout(advance, step);
+    };
+    advance();
   }
 
   async function play(preview) {
@@ -82,6 +144,7 @@
     current = turn;
     if (!preview.dataset.clip) {
       show(preview, "exploring", STILL_MS, "Still zoom");
+      void tour(turn);
       return;
     }
     try {
@@ -168,7 +231,7 @@
       }
       preview.setAttribute("aria-description", preview.dataset.clip
         ? "Recorded preview. Open the exercise."
-        : "Still screenshot. Open the exercise.");
+        : "Still screenshot and source tour, when available. Open the exercise.");
       if (touch.matches) middle.observe(preview);
     }
   }
@@ -185,7 +248,9 @@
   function label() {
     if (!button) return;
     button.hidden = false;
+    button.disabled = calm.matches;
     button.setAttribute("aria-pressed", String(moving()));
+    button.title = calm.matches ? "Disabled by your reduced-motion preference" : "";
   }
   button?.addEventListener("click", () => {
     choice = moving() ? "off" : "on";
