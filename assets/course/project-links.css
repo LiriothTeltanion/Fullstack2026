@@ -1,0 +1,42 @@
+/* The two catalogue pages share a small, keyboard-friendly footer. */
+.project-links {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: .3rem 1.25rem;
+  margin-block: 1rem;
+  padding: .45rem .9rem;
+  background: #101938;
+  border: 1px solid #354675;
+  border-radius: .85rem;
+}
+.project-links a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  color: var(--cyan);
+  text-underline-offset: .22em;
+  text-decoration: underline;
+  font-weight: 600;
+}
+.project-links a:is(:hover, :focus-visible) {
+  color: #fff;
+  text-decoration-thickness: 2px;
+}
+@supports (backdrop-filter: blur(9px)) {
+  @media (prefers-reduced-transparency: no-preference) {
+    .project-links {
+      background: rgb(24 39 83 / 46%);
+      backdrop-filter: blur(9px);
+    }
+  }
+}
+@media (max-width: 560px) {
+  .project-links {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: .2rem .65rem;
+    text-align: center;
+  }
+}

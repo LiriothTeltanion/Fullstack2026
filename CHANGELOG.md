@@ -8,6 +8,7 @@ does not reinterpret early work as production-ready code.
 
 ### Added
 
+- Added English, Spanish and Hebrew project links and Linktree to the README, exercise showcase and source library footers.
 - Linked three browser exercises to their source and expected results in the README. Added direct Spanish and Hebrew navigation and checks against the demo registry.
 - Added a runnable entry point for each of the 277 exercise folders, including 65 Python labs, 75 web labs, 88 React and TypeScript clients, and 49 database, Node and capstone activities.
 - Connected the source reader to the matching demo, including nested files. Preserved original pages and the ten inline previews.

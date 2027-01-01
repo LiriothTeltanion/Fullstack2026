@@ -439,6 +439,8 @@ En la calculadora, suma `0.1` y `0.2`. Luego divide entre cero y comprueba que e
 
 Full-stack development · automation · creative software
 
+**[All projects](https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/links/) · [Proyectos](https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/es/links/) · [כל הפרויקטים](https://kevin-cv-online-20260710.kevincusnir.chatgpt.site/he/links/)** · [Linktree](https://linktr.ee/kevincusnir)
+
 Built with AI-assisted tooling; I reviewed, tested and can explain every change.
 
 [![GitHub profile](https://img.shields.io/badge/GitHub-LiriothTeltanion-181717?style=for-the-badge&logo=github)](https://github.com/LiriothTeltanion)

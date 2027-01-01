@@ -15,6 +15,23 @@ class CourseDemoTests(unittest.TestCase):
         )
         self.assertGreaterEqual(int(result.stdout.split()[1]), 277)
 
+    def test_course_footers_keep_the_three_directory_routes_and_linktree(self):
+        base = "https://kevin-cv-online-20260710.kevincusnir.chatgpt.site"
+        routes = {"en": "/links/", "es": "/es/links/", "he": "/he/links/"}
+        linktree = "https://linktr.ee/kevincusnir"
+        readme = (ROOT / "README.md").read_text(encoding="utf-8")
+        for url in (linktree, *(base + route for route in routes.values())):
+            self.assertEqual(readme.count(f"]({url})"), 1)
+        for page in ("index.html", "code.html"):
+            with self.subTest(page=page):
+                source = (ROOT / page).read_text(encoding="utf-8")
+                footer = source.split("<footer>", 1)[1].split("</footer>", 1)[0]
+                self.assertIn('href="assets/course/project-links.css"', source)
+                self.assertIn(f'href="{linktree}"', footer)
+                for locale, route in routes.items():
+                    self.assertIn(f'href="{base}{route}" lang="{locale}" hreflang="{locale}"', footer)
+                self.assertIn('hreflang="he" dir="rtl"', footer)
+
     def test_readme_examples_follow_the_demo_registry(self):
         """A renumbered React bundle can still return 200 for a different exercise."""
         registry = json.loads((ROOT / "assets/course/demos.json").read_text(encoding="utf-8"))
