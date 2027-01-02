@@ -1,5 +1,6 @@
-// Play recorded clips over the original stills. Where no clip exists, a
-// labelled tour of real screenshots (exercise + source) replaces the clip.
+// Play the recording of an exercise over its still. Exercises whose result is mostly text
+// then show the original result and both windows of their source code. Earlier takes remain in rotation. If a recording cannot load,
+// a labelled tour of the real screenshots (exercise + source) takes its place.
 // Mouse or keyboard: while the card is hovered or holds the focus.
 // Touch screens: while the card rests in the middle of the screen, one at a time.
 // Clips are fetched only when they are about to play. People who ask for reduced motion
@@ -77,11 +78,12 @@
 
   function show(preview, state, ms, label) {
     preview.style.setProperty("--preview-time", ms + "ms");
-    preview.dataset.caption = label + " / " + ms / 1000 + " s";
+    preview.dataset.caption = label + " / " + Math.round(ms / 100) / 10 + " s";
     preview.dataset.state = state;
   }
 
-  async function tour(turn) {
+  // Fetch the two source pictures of one exercise and lay them, still hidden, over its preview.
+  async function loadSlides(turn) {
     const { preview, controller } = turn;
     const still = preview.querySelector("img");
     if (!still) return;
@@ -113,27 +115,101 @@
     }));
     if (current !== turn) return;
     turn.slides = results.filter(Boolean);
-    if (!turn.slides.length) return; // Keep the original screenshot zoom.
     preview.append(...turn.slides);
-    const labels = { exercise: "Exercise", code1: "Source 1", code2: "Source 2" };
+  }
+  const labels = { exercise: "Exercise", code1: "Source 1", code2: "Source 2" };
+
+  function stillTour(turn, clip) {
+    const { preview } = turn;
     const frames = [null, ...turn.slides];
-    // A partial tour remains readable (9 s per scene for two scenes).
     const step = Math.max(SLIDE_MS, 18000 / frames.length);
     const cycle = frames.length * step;
     preview.style.setProperty("--story-step", step + "ms");
     preview.dataset.tour = "true";
+    turn.image?.remove();
+    turn.image = null;
     let index = 0;
     const advance = () => {
       if (current !== turn) return;
-      const slide = frames[index];
+      if (index === frames.length) {
+        if (clip) {
+          // Restart the recording from its actual beginning after all three stills.
+          startClip(turn, clip.blob).then(started => {
+            if (!started) return;
+            delete preview.dataset.tour;
+            delete preview.dataset.slide;
+            turn.slides.forEach(slide => slide.classList.toggle("is-visible", false));
+            show(preview, "playing", clip.ms, "Clip");
+            turn.slideTimer = setTimeout(() => stillTour(turn, clip), clip.ms);
+          }).catch(() => {
+            if (current === turn) stillTour(turn);
+          });
+          return;
+        }
+        index = 0;
+      }
+      const slide = frames[index++];
       const key = slide?.dataset.slideName || "exercise";
       preview.dataset.slide = key;
       for (const item of turn.slides) item.classList.toggle("is-visible", item === slide);
       show(preview, "exploring", cycle, "Still tour / " + labels[key]);
-      index = (index + 1) % frames.length;
       turn.slideTimer = setTimeout(advance, step);
     };
     advance();
+  }
+
+  async function tour(turn) {
+    show(turn.preview, "exploring", STILL_MS, "Still zoom");
+    await loadSlides(turn);
+    if (current === turn && turn.slides?.length) stillTour(turn);
+  }
+
+  // A new object URL starts the recording from its first frame every time.
+  async function startClip(turn, blob) {
+    const url = URL.createObjectURL(blob);
+    const image = new Image();
+    image.className = "clip";
+    image.alt = "";
+    image.src = url;
+    try {
+      await image.decode();
+    } catch (error) {
+      URL.revokeObjectURL(url);
+      throw error;
+    }
+    if (current !== turn) {
+      URL.revokeObjectURL(url);
+      return false;
+    }
+    // The first slide, if any, stays above the recording.
+    if (turn.slides?.length) turn.slides[0].before(image);
+    else turn.preview.append(image);
+    turn.image?.remove();
+    if (turn.url) URL.revokeObjectURL(turn.url);
+    Object.assign(turn, { image, url });
+    return true;
+  }
+
+  // Fetch an earlier take only if the visitor watches the entire new one.
+  // No hidden requests for neighbouring cards, even on a touch screen.
+  async function firstCut(turn, clip) {
+    const { preview, controller } = turn;
+    try {
+      const first = await load(preview.dataset.firstCut, controller.signal);
+      if (current !== turn) return;
+      let old = true;
+      const swap = async () => {
+        const take = old ? first : clip;
+        if (current !== turn || !(await startClip(turn, take.blob))) return;
+        show(preview, old ? "original" : "playing", take.ms, old ? "First take" : "Clip");
+        if (!clip) return;
+        old = !old;
+        turn.slideTimer = setTimeout(() => swap().catch(() => {}), take.ms);
+      };
+      await swap();
+    } catch {
+      // The latest successful take or the original screenshot stays visible.
+    }
   }
 
   async function play(preview) {
@@ -142,26 +218,28 @@
     stop();
     const turn = { preview, controller: new AbortController() };
     current = turn;
-    if (!preview.dataset.clip) {
-      show(preview, "exploring", STILL_MS, "Still zoom");
-      void tour(turn);
+    if (!preview.dataset.clip) return tour(turn);
+    let clip;
+    try {
+      clip = await load(preview.dataset.clip, turn.controller.signal);
+      if (current !== turn || !(await startClip(turn, clip.blob))) return;
+    } catch {
+      if (current !== turn) return;
+      if (preview.dataset.source !== undefined) return tour(turn);
+      if (preview.dataset.firstCut) return firstCut(turn);
+      stop();
       return;
     }
-    try {
-      const { blob, ms } = await load(preview.dataset.clip, turn.controller.signal);
-      if (current !== turn) return;
-      // A new object URL starts the animation from its first frame every time.
-      turn.url = URL.createObjectURL(blob);
-      turn.image = new Image();
-      turn.image.className = "clip";
-      turn.image.alt = "";
-      turn.image.src = turn.url;
-      await turn.image.decode();
-      if (current !== turn) return;
-      preview.append(turn.image);
-      show(preview, "playing", ms, "Clip");
-    } catch {
-      if (current === turn) stop();
+    show(preview, "playing", clip.ms, "Clip");
+    if (preview.dataset.source !== undefined) {
+      // Delay the transition until both the clip and the screenshot requests finish.
+      const ready = loadSlides(turn);
+      turn.slideTimer = setTimeout(async () => {
+        await ready;
+        if (current === turn && turn.slides?.length) stillTour(turn, clip);
+      }, clip.ms);
+    } else if (preview.dataset.firstCut && !navigator.connection?.saveData) {
+      turn.slideTimer = setTimeout(() => firstCut(turn, clip), clip.ms);
     }
   }
 
@@ -230,7 +308,8 @@
         preview.tabIndex = 0;
       }
       preview.setAttribute("aria-description", preview.dataset.clip
-        ? "Recorded preview. Open the exercise."
+        ? "Recorded preview" + (preview.dataset.source === undefined ? "" : " and source code") +
+          ". Open the exercise."
         : "Still screenshot and source tour, when available. Open the exercise.");
       if (touch.matches) middle.observe(preview);
     }

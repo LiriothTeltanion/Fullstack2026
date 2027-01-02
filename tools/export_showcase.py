@@ -14,7 +14,8 @@ from verify_demos import verify
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "_site"
-SHELL = {"assets/course/demo-reel.gif", "index.html", "404.html", "code.html", "lab.html", "live-labs.html",
+SHELL = {"assets/course/reel/exercises.webm", "assets/course/reel/exercises.mp4",
+         "assets/course/demo-reel.gif", "index.html", "404.html", "code.html", "lab.html", "live-labs.html",
          "vanilla.html", "assets/readme/folder-pulse.svg", "assets/readme/hero/root-banner.svg"}
 BROWSER = {".js", ".mjs", ".css", ".svg", ".json", ".jpg", ".png", ".html", ".wav", ".webp"}
 RUNTIMES = {

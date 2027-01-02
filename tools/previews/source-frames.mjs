@@ -111,7 +111,7 @@ async function toWebp(page,html){
  throw new Error('Source frame exceeds 60 KB');
 }
 const filter=process.argv[2]??'';
-const queue=Object.entries(art).filter(([folder,a])=>!a.clip&&folder.includes(filter));
+const queue=Object.entries(art).filter(([folder,a])=>a.source&&folder.includes(filter));
 const planned=queue.map(([folder,a])=>({folder,a,excerpts:select(folder)}));
 const browser=await chromium.launch(process.env.CHROME_PATH?{executablePath:process.env.CHROME_PATH,args:['--hide-scrollbars']}:{channel:'chrome',args:['--hide-scrollbars']});
 fs.mkdirSync(out,{recursive:true});

@@ -161,7 +161,37 @@ def card_art(repo: Path, folders: set[str]) -> dict[str, dict]:
                 raise FileNotFoundError(f"{folder}: assets/course/{file}")
         if entry["clip"] != (repo / f"assets/course/previews/{name}.clip.webp").is_file():
             raise ValueError(f"Clip entry and file disagree: {folder}")
+        for part in ("code1", "code2"):
+            if entry.get("source", False) != (repo / f"assets/course/previews/{name}.{part}.webp").is_file():
+                raise ValueError(f"Source entry and file disagree: {folder}")
+        if entry.get("firstCut", False) != (repo / f"assets/course/first-cuts/{name}.clip.webp").is_file():
+            raise ValueError(f"First take and file disagree: {folder}")
+        if not entry["clip"] and not entry.get("source"):
+            raise ValueError(f"Missing motion and source tour: {folder}")
     return art
+
+
+def chapter_buttons(repo: Path, art: dict, routes: dict) -> str:
+    """Associate every filmed scene with its existing, verified demo destination."""
+    chapters = json.loads((repo / "assets/course/reel/chapters.json").read_text(encoding="utf-8"))
+    by_id = {item["id"]: folder for folder, item in art.items()}
+    buttons = []
+    last = -1
+    for number, entry in enumerate(chapters, 1):
+        start = float(entry["start"])
+        if not last < start < 70.56 or (number == 1 and start != 0):
+            raise ValueError("Invalid chapter start")
+        last = start
+        icon = entry["id"]
+        target = html.escape(routes[by_id[icon]]["href"])
+        title = html.escape(entry["title"])
+        current = ' aria-current="true"' if number == 1 else ""
+        buttons.append(
+            f'<button type="button" data-start="{start}" data-href="{target}"{current}>'
+            f'<img src="assets/course/icons/{icon}.svg" width="30" height="30" alt="">'
+            f'<span>{title}</span></button>'
+        )
+    return "".join(buttons)
 
 
 def collect(repo: Path) -> dict:
@@ -176,6 +206,7 @@ def collect(repo: Path) -> dict:
     total = demos = todo = 0
     routes = demo_routes(repo)
     art = card_art(repo, set(routes))
+    chapters = chapter_buttons(repo, art, routes)
     for readme in sorted(f for f in files if f.startswith("Week") and f.endswith("/README.md")):
         text = (repo / readme).read_text(encoding="utf-8")
         is_todo = "**Status:** to do" in text
@@ -233,7 +264,7 @@ def collect(repo: Path) -> dict:
     for week in weeks:
         week["done"] = sum(1 for day in week["days"] for item in day["items"] if not item["todo"])
         week["todo"] = sum(1 for day in week["days"] for item in day["items"] if item["todo"])
-    return {"weeks": weeks, "total": total, "demos": demos, "todo": todo}
+    return {"weeks": weeks, "total": total, "demos": demos, "todo": todo, "chapters": chapters}
 
 
 def render_card(item: dict) -> str:
@@ -273,6 +304,9 @@ def render_card(item: dict) -> str:
     icon = f'<span class="kind-emoji" aria-hidden="true">{item["emoji"]}</span>'
     if art:
         clip = f' data-clip="assets/course/previews/{art["id"]}.clip.webp"' if art["clip"] else ""
+        clip += " data-source" if art.get("source") else ""
+        if art.get("firstCut"):
+            clip += f' data-first-cut="assets/course/first-cuts/{art["id"]}.clip.webp"'
         picture = (
             f'<a class="preview" href="{html.escape(item["lab"]["href"])}" tabindex="-1"{clip}>'
             f'<img src="assets/course/previews/{art["id"]}.webp" alt="{html.escape(art["alt"])}"'
@@ -327,6 +361,7 @@ def render(data: dict) -> str:
         .replace("{{TODO}}", str(data["todo"]))
         .replace("{{WEEKS}}", str(len(data["weeks"])))
         .replace("{{NAV}}", "".join(nav))
+        .replace("{{CHAPTERS}}", data["chapters"])
         .replace("{{SECTIONS}}", "".join(sections))
         .replace("{{REPO}}", REPO_URL)
     )
@@ -477,6 +512,27 @@ body { background-image: radial-gradient(850px 530px at 78% -12%,#15568b42,trans
 .reel-controls button[hidden] { display:none; }
 .reel-controls :focus-visible { outline:3px solid #7af9dc; outline-offset:3px; }
 .reel-controls :hover { background:#143559; }
+#watch-film { background:linear-gradient(110deg,#073457,#194252); border-color:#6ce9ef; color:#c4ffff; }
+#watch-film::before { content:""; border:6px solid transparent; border-left:9px solid #8ef4ee; }
+#cinema { position:fixed; margin:auto; color:#e3f5ff; background:#07172a; border:1px solid #39718b; border-radius:18px; padding:14px; width:min(92vw, 920px); max-height:94dvh; }
+#cinema::backdrop { background:#030c1cd9; }
+#cinema video { display:block; margin:10px auto; width:100%; height:auto; max-height:51dvh; background:#030c1c; border-radius:8px; }
+.cinema-head { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; }
+.cinema-head h2 { font-size:clamp(1rem,2vw,1.25rem); margin:0; }
+#cinema button,#cinema a { display:flex; align-items:center; min-height:44px; padding:6px 10px; border:1px solid #335878; border-radius:10px; color:#c2eafa; background:#102741; font:600 .85rem/1.3 system-ui; cursor:pointer; }
+#cinema :focus-visible { outline:3px solid #90ffea; outline-offset:2px; }
+#chapters { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,168px),1fr)); gap:6px; margin-top:10px; }
+#chapters img { width:30px; height:30px; border-radius:0; }
+#chapters button { gap:7px; text-align:left; }
+#cinema #open-scene,#chapters [aria-current] { border-color:#7bf3dc; color:#09243a; background:linear-gradient(100deg,#9bf8e5,#a2daf8); }
+#cinema button:hover,#cinema a:hover { border-color:#99eff2; }
+@media(max-width:515px) {
+  #chapters { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  #chapters button { padding:5px; font-size:.77rem; overflow-wrap:anywhere; }
+  #chapters img { width:24px; height:24px; }
+  #cinema { padding:10px; }
+  .reel-controls #watch-film { order:3; width:100%; justify-content:center; }
+}
 .hero-art svg { width:100%; height:auto; display:block; }
 .stats { display:grid; grid-template-columns:repeat(auto-fit,minmax(180px,1fr)); gap:10px; margin:15px 0 22px; }
 .stats li { border-radius:16px; background:linear-gradient(120deg,#10263f,#0c1c30); padding:14px 19px; display:flex; flex-direction:column; align-items:flex-start; border-color:#315479; font-weight:650; font-size:.83rem; color:#b9d3eb; }
@@ -628,10 +684,27 @@ footer { background:#071426; border-color:#2e4a66; padding:30px 0; }
     </div>
     <div class="reel-controls">
       <button type="button" hidden id="reel-switch" aria-controls="reel-screen">Play reel · 30 s</button>
+      <a id="watch-film" href="assets/course/reel/exercises.mp4" aria-haspopup="dialog">12 demos &#183; 1:11</a>
       <a href="assets/course/demo-reel.gif" target="_blank" rel="noopener">Full size ↗</a>
     </div>
   </div>
 </header>
+  <dialog id="cinema" aria-labelledby="cinema-title">
+    <div class="cinema-head">
+      <h2 id="cinema-title">Fullstack 2026 / In motion</h2>
+      <form method="dialog"><button autofocus>Close</button></form>
+    </div>
+    <video id="film" controls muted playsinline preload="none" width="1120" height="700"
+           poster="assets/course/reel/poster.webp" aria-label="Twelve silent exercise recordings. Select a chapter below.">
+      <source src="assets/course/reel/exercises.webm" type="video/webm">
+      <source src="assets/course/reel/exercises.mp4" type="video/mp4">
+    </video>
+    <div class="cinema-head">
+      <a id="open-scene" href="#exercises">Open demo</a>
+      <a href="assets/course/reel/exercises.mp4">Full film (MP4)</a>
+    </div>
+    <div id="chapters" role="group" aria-label="Jump to a chapter">{{CHAPTERS}}</div>
+  </dialog>
   <ul class="stats">
     <li><strong>{{TOTAL}}</strong> exercises</li>
     <li><strong>{{DEMOS}}</strong> interactive demos</li>
@@ -688,6 +761,7 @@ footer { background:#071426; border-color:#2e4a66; padding:30px 0; }
   </div>
 </footer>
 <script src="assets/course/previews.js"></script>
+<script src="assets/course/cinema.js"></script>
 <script>
 (() => {
   const reel = document.getElementById("demo-reel");

@@ -38,6 +38,8 @@ I wrote these exercises, mini-projects and tests during fourteen weeks of full-s
 
 ## See it in action
 
+**2 January 2027 · [Watch twelve demos](https://kevincusnir.com/fullstack2026)** — Choose **12 demos · 1:11** in the header. Jump to a chapter, then open its working exercise. On a card, hover or use the keyboard to see the extended cut followed by the original take or the code behind the result. The gallery now has 273 recordings; four other exercises use their result and two source views.
+
 **New on 1 January 2027 — the demo player grew up.** The deployed showcase now premieres five real exercises in a 30-second KC ✦ LT homepage reel, extends 144 exercise recordings, and traces 133 exercise results back to their source in 18-second tours. This reel is the same one the live homepage plays; select it to open the current player.
 
 <a href="https://kevincusnir.com/fullstack2026">
