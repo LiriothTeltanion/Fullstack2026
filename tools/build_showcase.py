@@ -161,7 +161,39 @@ def card_art(repo: Path, folders: set[str]) -> dict[str, dict]:
                 raise FileNotFoundError(f"{folder}: assets/course/{file}")
         if entry["clip"] != (repo / f"assets/course/previews/{name}.clip.webp").is_file():
             raise ValueError(f"Clip entry and file disagree: {folder}")
+        for part in ("code1", "code2"):
+            if entry.get("source", False) != (repo / f"assets/course/previews/{name}.{part}.webp").is_file():
+                raise ValueError(f"Source entry and file disagree: {folder}")
+        if not entry["clip"] and not entry.get("source"):
+            raise ValueError(f"Nothing moves in the preview of {folder}")
     return art
+
+
+def render_reel(repo: Path) -> dict[str, str]:
+    """The chapters of the film in the page header, written by tools/previews/reel.mjs."""
+    chapters = json.loads((repo / "assets/course/reel/chapters.json").read_text(encoding="utf-8"))
+    routes = demo_routes(repo)
+    art = {entry["id"]: folder for folder, entry in card_art(repo, set(routes)).items()}
+    buttons = []
+    for place, chapter in enumerate(chapters):
+        title, meta = html.escape(chapter["title"]), html.escape(chapter["meta"])
+        href = html.escape(routes[art[chapter["id"]]]["href"])
+        current = ' aria-current="true"' if place == 0 else ""
+        buttons.append(
+            f'<li><button type="button" data-start="{chapter["start"]}" data-title="{title}"'
+            f' data-meta="{meta}" data-href="{href}" aria-label="Show {title}"{current}>'
+            f'<img src="assets/course/icons/{chapter["id"]}.svg" alt="" width="44" height="44"></button></li>'
+        )
+    first = chapters[0]
+    names = ", ".join(chapter["title"] for chapter in chapters[:-1]) + " and " + chapters[-1]["title"]
+    return {
+        "{{REEL_CHAPTERS}}": "".join(buttons),
+        "{{REEL_COUNT}}": str(len(chapters)),
+        "{{REEL_TITLE}}": html.escape(first["title"]),
+        "{{REEL_META}}": html.escape(first["meta"]),
+        "{{REEL_HREF}}": html.escape(routes[art[first["id"]]]["href"]),
+        "{{REEL_ALT}}": html.escape(f"Recordings of {len(chapters)} exercises while they run: {names}."),
+    }
 
 
 def collect(repo: Path) -> dict:
@@ -273,6 +305,7 @@ def render_card(item: dict) -> str:
     icon = f'<span class="kind-emoji" aria-hidden="true">{item["emoji"]}</span>'
     if art:
         clip = f' data-clip="assets/course/previews/{art["id"]}.clip.webp"' if art["clip"] else ""
+        clip += " data-source" if art.get("source") else ""
         picture = (
             f'<a class="preview" href="{html.escape(item["lab"]["href"])}" tabindex="-1"{clip}>'
             f'<img src="assets/course/previews/{art["id"]}.webp" alt="{html.escape(art["alt"])}"'
@@ -282,8 +315,9 @@ def render_card(item: dict) -> str:
             f'<img class="card-icon" src="assets/course/icons/{art["id"]}.svg" alt=""'
             ' width="56" height="56" loading="lazy" decoding="async">'
         )
+    anchor = f' id="{art["id"]}"' if art else ""
     return (
-        f'<article class="{css}" data-search="{html.escape(search)}" data-filters="{html.escape(filters)}" data-folder="{html.escape(item["path"])}">'
+        f'<article class="{css}"{anchor} data-search="{html.escape(search)}" data-filters="{html.escape(filters)}" data-folder="{html.escape(item["path"])}">'
         f'{picture}<header class="card-head">{icon}'
         f'<div><h4>{html.escape(title)}</h4>'
         + (f'<p class="kind">{html.escape(subtitle)}</p>' if subtitle else "")
@@ -291,7 +325,7 @@ def render_card(item: dict) -> str:
     )
 
 
-def render(data: dict) -> str:
+def render(data: dict, reel: dict[str, str]) -> str:
     nav = []
     sections = []
     for week in data["weeks"]:
@@ -315,6 +349,8 @@ def render(data: dict) -> str:
             f'<h2 id="{anchor}-title">{html.escape(week["title"])}{badges}</h2>' + "".join(days) + "</section>"
         )
     page = TEMPLATE
+    for name, value in reel.items():
+        page = page.replace(name, value)
     if data["todo"] == 0:
         page = page.replace("    <li><strong>{{TODO}}</strong> still to do</li>\n", "")
         page = page.replace(
@@ -451,7 +487,7 @@ footer { border-top: 1px solid var(--line); padding: 24px 0 40px; color: var(--m
 body { background-image: radial-gradient(850px 530px at 78% -12%,#15568b42,transparent 74%), linear-gradient(#12294642 1px,transparent 1px),linear-gradient(90deg,#12294642 1px,transparent 1px); background-size:auto,40px 40px,40px 40px; background-attachment:scroll; }
 .wrap { width:min(1240px, calc(100% - 48px)); }
 .hero { text-align:left; padding:30px 0 24px; }
-.hero-frame { position:relative; display:grid; grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr); align-items:center; gap:8px; padding:clamp(24px,4.2vw,56px); border-radius:28px; border:1px solid #385f81; background:linear-gradient(125deg,#0c1e34 0%,#0e2843 56%,#101f39 100%); box-shadow:0 18px 68px #0005,inset 0 1px #8bc9ff26; }
+.hero-frame { position:relative; display:grid; grid-template-columns:minmax(0,.78fr) minmax(0,1.22fr); align-items:center; gap:clamp(20px,3vw,40px); padding:clamp(24px,3.6vw,46px); border-radius:28px; border:1px solid #385f81; background:linear-gradient(125deg,#0c1e34 0%,#0e2843 56%,#101f39 100%); box-shadow:0 18px 68px #0005,inset 0 1px #8bc9ff26; }
 .signature { display:flex; align-items:center; gap:10px; font-size:.7rem; letter-spacing:.11em; font-weight:750; color:#b8cfe8; margin-bottom:28px; }
 .brand-mark { display:grid; place-items:center; min-width:36px; height:36px; border:1px solid #5e9ccb; border-radius:10px; color:#a6edfb; letter-spacing:.03em; font-weight:850; font-size:1rem; background:linear-gradient(135deg,#28517a,#0e253e); }
 .brand-dot { color:#74d6f4; padding:0 .25em; }
@@ -466,18 +502,24 @@ body { background-image: radial-gradient(850px 530px at 78% -12%,#15568b42,trans
 .archive-links { display:flex; flex-wrap:wrap; gap:8px 20px; }
 .source-repo { display:inline-block; font-size:.84rem; color:#bfd9f4; text-underline-offset:.2em; }
 .hero-art { min-width:0; width:100%; }
-.reel-screen { display:grid; place-items:center; aspect-ratio:1120/576; background:#081426; border-radius:16px; box-shadow:0 14px 32px #02081070,0 0 0 1px #6097ac; overflow:hidden; }
-.reel-screen > * { grid-area:1/1; }
-.hero-art .reel-screen svg { width:100%; height:100%; max-height:100%; position:absolute; inset:0; }
-.reel-screen { position:relative; }
-.hero-art .reel-screen img { border-radius:0; }
-.reel-screen [hidden],.hero-art .reel-screen svg[hidden] { display:none; }
-.reel-controls { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:6px; margin-top:12px; }
-.reel-controls button,.reel-controls a { font:600 .84rem/1.3 system-ui; padding:10px 12px; min-height:44px; display:inline-flex; align-items:center; color:#cbf5ff; border:1px solid #468797; border-radius:12px; background:#0a2036; cursor:pointer; }
-.reel-controls button[hidden] { display:none; }
-.reel-controls :focus-visible { outline:3px solid #7af9dc; outline-offset:3px; }
-.reel-controls :hover { background:#143559; }
-.hero-art svg { width:100%; height:auto; display:block; }
+.reel-screen { position:relative; aspect-ratio:1120/700; border-radius:16px; overflow:hidden; background:#081426; box-shadow:0 0 0 1px #6097ac,0 18px 44px #020810a6; }
+.reel-screen video { display:block; width:100%; height:100%; object-fit:cover; }
+#reel-toggle { position:absolute; right:12px; bottom:12px; width:46px; height:46px; border-radius:50%; border:1px solid #a5eeff80; background:#061226d9; cursor:pointer; }
+#reel-toggle::before { content:""; position:absolute; inset:14px 13px 14px 17px; background:#eaf5ff; clip-path:polygon(0 0,100% 50%,0 100%); }
+#reel-toggle[data-playing]::before { inset:15px; clip-path:polygon(0 0,34% 0,34% 100%,0 100%,0 0,66% 0,100% 0,100% 100%,66% 100%,66% 0); }
+#reel-toggle:hover { background:#123a5c; }
+.reel-now { display:flex; align-items:center; justify-content:space-between; gap:12px; margin:14px 0 10px; }
+.reel-now p { margin:0; display:grid; line-height:1.35; }
+.reel-now strong { color:#f0f8ff; font-size:1.12rem; letter-spacing:-.01em; }
+.reel-now span { color:#9ed8ec; font-size:.84rem; }
+.reel-now a { flex:none; font-size:.84rem; font-weight:650; color:#cbf5ff; text-decoration:none; padding:11px 14px; border:1px solid #468797; border-radius:11px; background:#0a2036; }
+.reel-now a:hover { background:#143559; }
+.reel-chapters { list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat({{REEL_COUNT}},minmax(0,1fr)); gap:6px; }
+.reel-chapters button { position:relative; display:block; width:100%; padding:0 0 9px; border:0; background:none; cursor:pointer; }
+.reel-chapters img { display:block; width:100%; height:auto; opacity:.6; transition:opacity .25s,transform .25s; }
+.reel-chapters button:hover img,.reel-chapters [aria-current] img { opacity:1; transform:translateY(-3px); }
+.reel-chapters button::after { content:""; position:absolute; inset:auto 0 0; height:4px; border-radius:2px; background:linear-gradient(90deg,#7ee6d0,#7ee6d0) 0/var(--done,0%) 100% no-repeat #2b4f73; }
+.hero-art :focus-visible { outline:3px solid #7af9dc; outline-offset:3px; border-radius:11px; }
 .stats { display:grid; grid-template-columns:repeat(auto-fit,minmax(180px,1fr)); gap:10px; margin:15px 0 22px; }
 .stats li { border-radius:16px; background:linear-gradient(120deg,#10263f,#0c1c30); padding:14px 19px; display:flex; flex-direction:column; align-items:flex-start; border-color:#315479; font-weight:650; font-size:.83rem; color:#b9d3eb; }
 .stats strong { font-size:2rem; color:#b7f3ff; letter-spacing:-.04em; line-height:1.1; margin-bottom:5px; }
@@ -526,6 +568,8 @@ main { padding-top:6px; scroll-margin-top:180px; }
 .actions .btn { border-color:#355473; padding:7px 11px; font-size:.79rem; border-radius:9px; min-height:44px; }
 .actions .btn-primary { color:#08182b; border-color:transparent; font-weight:800; background:linear-gradient(110deg,#9eeeff,#89e5ca); }
 .actions .btn-primary:hover { background:#c0fcff; }
+.card { scroll-margin-top:190px; }
+.card:target { border-color:#7ee6d0; box-shadow:0 0 0 3px #7ee6d0,0 12px 34px #030b16a6; }
 .card:hover,.card:focus-within { border-color:var(--accent); box-shadow:0 7px 24px #030b1659; transform:none; }
 .archive-art { margin-bottom:30px; padding:22px; border:1px solid #294565; border-radius:18px; background:#0c1c30; }
 .archive-art h2 { margin:0; font-size:1.2rem; color:#cce7fb; }
@@ -533,7 +577,7 @@ main { padding-top:6px; scroll-margin-top:180px; }
 .archive-art img { width:100%; height:auto; display:block; border-radius:12px; }
 .archive-art img + img { margin-top:14px; }
 footer { background:#071426; border-color:#2e4a66; padding:30px 0; }
-@media(max-width:900px){ .hero-frame { grid-template-columns:1fr; gap:10px; } .hero-art { max-width:540px; justify-self:center; } .hero h1 { font-size:clamp(2.2rem,6vw,3.5rem); } }
+@media(max-width:900px){ .hero-frame { grid-template-columns:1fr; gap:24px; } .hero-art { max-width:720px; justify-self:center; } .hero h1 { font-size:clamp(2.2rem,6vw,3.5rem); } }
 @media(max-width:600px){
   .wrap { width:calc(100% - 28px); }
   .hero { padding-top:14px; }
@@ -542,7 +586,7 @@ footer { background:#071426; border-color:#2e4a66; padding:30px 0; }
   .hero .eyebrow { font-size:.62rem; letter-spacing:.11em; }
   .hero h1 { font-size:clamp(1.9rem,9vw,2.8rem); }
   .library a { width:100%; justify-content:space-between; }
-  .hero-art { width:100%; }
+  .reel-chapters { grid-template-columns:repeat(6,minmax(0,1fr)); gap:10px 8px; }
   .stats { grid-template-columns:repeat(3,minmax(0,1fr)); gap:6px; }
   .stats li { padding:11px 9px; font-size:.69rem; line-height:1.3; }
   .stats strong { font-size:1.7rem; }
@@ -578,59 +622,23 @@ footer { background:#071426; border-color:#2e4a66; padding:30px 0; }
       <a href="code.html">Search source &amp; lessons <span aria-hidden="true">&nearr;</span></a>
     </nav>
     <div class="archive-links"><a class="source-repo" href="{{REPO}}">Original GitHub repository <span aria-hidden="true">&nearr;</span></a>
-    <a class="source-repo" href="code.html?demos=1">Runnable source library <span aria-hidden="true">&nearr;</span></a></div>
+    <a class="source-repo" href="code.html?demos=1">Runnable source library <span aria-hidden="true">&nearr;</span></a>
+    <a class="source-repo" href="live-labs.html">49 hands-on labs <span aria-hidden="true">&nearr;</span></a></div>
   </div>
-  <div class="hero-art">
-    <div class="reel-screen" id="reel-screen">
-    <img id="demo-reel" width="1120" height="576" hidden alt="A 30-second tour of pixel drawing, a calculator, task API, tic-tac-toe and a sales dashboard.">
-    <svg id="course-orbit" aria-hidden="true" viewBox="0 0 540 390" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <defs>
-        <linearGradient id="route" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#60a5fa"/><stop offset="1" stop-color="#6ee7d4"/></linearGradient>
-        <radialGradient id="core"><stop stop-color="#58d1ff" stop-opacity=".28"/><stop offset="1" stop-color="#0c1e40" stop-opacity="0"/></radialGradient>
-        <pattern id="fine-grid" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M22 0H0V22" stroke="#345486" stroke-width=".6" opacity=".4"/></pattern>
-      </defs>
-      <rect x="16" y="16" width="508" height="358" rx="26" fill="#071427" stroke="#29466c"/>
-      <rect x="16" y="16" width="508" height="358" rx="26" fill="url(#fine-grid)"/>
-      <circle cx="270" cy="195" r="174" fill="url(#core)"/>
-      <g transform="translate(270 195) rotate(-28)">
-        <ellipse rx="208" ry="110" stroke="#6383b4" stroke-opacity=".45" stroke-width="1" stroke-dasharray="3 7"/>
-        <ellipse rx="170" ry="88" stroke="#467cab" stroke-opacity=".7" stroke-width="1.2"/>
-        <ellipse rx="127" ry="65" stroke="#4fc8d3" stroke-opacity=".6" stroke-width="1.2" stroke-dasharray="1 5"/>
-        <path d="M-208 0C-208-61-115-110 0-110S208-61 208 0" stroke="url(#route)" stroke-width="2.4"/>
-        <path d="M-170 0C-170 48-94 88 0 88S170 48 170 0" stroke="url(#route)" stroke-width="2.4" stroke-opacity=".7"/>
-      </g>
-      <g fill="#9eefff" stroke="#0b2845" stroke-width="2">
-        <circle cx="91" cy="246" r="6"/><circle cx="69" cy="199" r="4"/><circle cx="96" cy="149" r="4"/><circle cx="151" cy="79" r="5"/>
-        <circle cx="243" cy="56" r="5"/><circle cx="343" cy="63" r="5"/><circle cx="432" cy="88" r="6"/><circle cx="459" cy="139" r="4"/>
-        <circle cx="438" cy="219" r="5"/><circle cx="402" cy="273" r="5"/><circle cx="337" cy="313" r="5"/><circle cx="260" cy="330" r="5"/>
-        <circle cx="188" cy="318" r="4"/><circle cx="119" cy="291" r="6"/>
-      </g>
-      <g transform="translate(270 195)">
-        <path d="M0-78 68-39V39L0 78-68 39V-39Z" fill="#102c4b" stroke="#5dbce5" stroke-width="1.5"/>
-        <path d="M0-78 68-39 0 0-68-39Z" fill="#1b4d7d" stroke="#65d8ef"/>
-        <path d="M-68-39 0 0V78L-68 39Z" fill="#112843" stroke="#65d8ef"/>
-        <path d="M68-39 0 0V78L68 39Z" fill="#153a62" stroke="#65d8ef"/>
-        <path d="m-46-39 46-26 46 26L0-12Z" fill="#3ec8e7" fill-opacity=".25"/>
-        <path d="m-40-13-13 8 13 22m20-20L-7 18-20 26M15 42l11-28 10-6" stroke="#a5f3fc" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-      </g>
-      <g font-family="Segoe UI, sans-serif" font-size="12" font-weight="700" letter-spacing="1" fill="#e9f7ff">
-        <rect x="35" y="36" width="81" height="29" rx="8" fill="#153355" stroke="#466e9f"/><text x="48" y="55">PYTHON</text>
-        <path d="M116 51h21l14 28" stroke="#79c7eb" fill="none" stroke-dasharray="3 4"/>
-        <rect x="405" y="37" width="96" height="29" rx="8" fill="#153355" stroke="#466e9f"/><text x="419" y="56">JS &amp; TS</text>
-        <path d="M450 66v24" stroke="#79c7eb" fill="none" stroke-dasharray="3 4"/>
-        <rect x="35" y="310" width="82" height="29" rx="8" fill="#123b48" stroke="#60bcca"/><text x="49" y="329">REACT</text>
-        <path d="M117 324l29-20 42 14" stroke="#79c7eb" fill="none" stroke-dasharray="3 4"/>
-        <rect x="434" y="282" width="66" height="29" rx="8" fill="#123b48" stroke="#60bcca"/><text x="451" y="301">SQL</text>
-        <path d="M434 294h-16l-16-21" stroke="#79c7eb" fill="none" stroke-dasharray="3 4"/>
-      </g>
-      <text x="270" y="355" fill="#b4d5f2" font-family="Segoe UI, sans-serif" font-size="10" letter-spacing="3" text-anchor="middle">14 WEEKS &nbsp; / &nbsp; ONE JOURNEY</text>
-    </svg>
+  <section class="hero-art" id="reel" aria-label="Exercises running">
+    <div class="reel-screen">
+      <video id="reel-film" width="1120" height="700" muted loop playsinline preload="none" poster="assets/course/reel/poster.webp" aria-label="{{REEL_ALT}}">
+        <source src="assets/course/reel/exercises.webm" type="video/webm">
+        <source src="assets/course/reel/exercises.mp4" type="video/mp4">
+      </video>
+      <button type="button" id="reel-toggle" aria-label="Play the film" hidden></button>
     </div>
-    <div class="reel-controls">
-      <button type="button" hidden id="reel-switch" aria-controls="reel-screen">Play reel · 30 s</button>
-      <a href="assets/course/demo-reel.gif" target="_blank" rel="noopener">Full size ↗</a>
+    <div class="reel-now">
+      <p><strong id="reel-title">{{REEL_TITLE}}</strong><span id="reel-meta">{{REEL_META}}</span></p>
+      <a id="reel-open" href="{{REEL_HREF}}">▶ Open this exercise</a>
     </div>
-  </div>
+    <ol class="reel-chapters" aria-label="Choose one of {{REEL_COUNT}} exercises">{{REEL_CHAPTERS}}</ol>
+  </section>
 </header>
   <ul class="stats">
     <li><strong>{{TOTAL}}</strong> exercises</li>
@@ -688,36 +696,9 @@ footer { background:#071426; border-color:#2e4a66; padding:30px 0; }
   </div>
 </footer>
 <script src="assets/course/previews.js"></script>
+<script src="assets/course/reel.js"></script>
 <script>
 (() => {
-  const reel = document.getElementById("demo-reel");
-  const orbit = document.getElementById("course-orbit");
-  const toggle = document.getElementById("reel-switch");
-  const reduced = matchMedia("(prefers-reduced-motion: reduce)");
-  function renderReel(play) {
-    if (play) reel.src = "assets/course/demo-reel.gif";
-    else reel.removeAttribute("src");
-    reel.hidden = !play;
-    orbit.toggleAttribute("hidden", play);
-    toggle.textContent = play ? "Stop reel · Show map" : "Play reel · 30 s";
-  }
-  reel.addEventListener("error", () => {
-    if (!reel.hidden) renderReel(false);
-  });
-  toggle.hidden = false;
-  toggle.addEventListener("click", () => renderReel(reel.hidden));
-  reduced.addEventListener("change", () => {
-    if (reduced.matches) renderReel(false);
-  });
-  renderReel(!reduced.matches && !navigator.connection?.saveData &&
-    localStorageMotionAllowed());
-  function localStorageMotionAllowed() {
-    try { return localStorage.getItem("fullstack2026-moving-previews") !== "off"; }
-    catch { return true; }
-  }
-  document.getElementById("moving-previews").addEventListener("click", event => {
-    if (event.currentTarget.getAttribute("aria-pressed") === "false") renderReel(false);
-  });
   const cards = [...document.querySelectorAll(".card")];
   const weeks = [...document.querySelectorAll(".week")];
   const days = [...document.querySelectorAll(".day")];
@@ -780,7 +761,7 @@ def main() -> int:
     args = parser.parse_args()
     repo = Path(args.repo).resolve()
     data = collect(repo)
-    page = render(data)
+    page = render(data, render_reel(repo))
     demo_index = repo / "assets/course/demos.json"
     payload = (json.dumps(demo_routes(repo), ensure_ascii=False, indent=2) + "\n").encode("utf-8")
     target = repo / OUTPUT

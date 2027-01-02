@@ -455,12 +455,6 @@ export default {
     viewport: [1180, 1250],
     width: 1120,
     offset: [10, 180],
-    async run({ page, frame }) {
-      for (let i = 0; i < 6; i++) {
-        await frame(260);
-        await page.waitForTimeout(120);
-      }
-    },
   },
   [W13 + "Day4Bootstrap/DailyChallenge/WildAndWackyVegetables"]: {
     alt: "Vegetable page whose sidebar search has filtered the table down to two matches to roast.",

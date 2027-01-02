@@ -19,7 +19,7 @@
       "new_or_reused": "materially_revised",
       "dimensions": "1200x420",
       "view_box": "0 0 1200 420",
-      "placement": "root README hero",
+      "placement": "exercise showcase, original course atlas",
       "caption": "Fourteen-week course observatory with every week lit and labelled by topic.",
       "credit": "Kevin Cusnir / Lirioth Teltanion, with AI-assisted implementation",
       "alt_text": "Fullstack2026 course map: fourteen of fourteen weeks lit and marked, from Python, OOP and JavaScript to React, Redux, authentication, the capstone and deployment. Each week has its exercises or project in this repository.",

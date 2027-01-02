@@ -101,6 +101,7 @@ export default {
     alt: "Book list built by JavaScript with two covers, the book already read is written in red.",
     subject: "Shopping bills and book list",
     ...view({ frame: 640, height: 640, y: 232 }),
+    film: true,
     async run({ app }) {
       await button(app, "Run 7").click();
       await toBottom(app);
@@ -249,19 +250,12 @@ export default {
   [day3 + "Exercises/MiniProjectCreateaSignInForm"]: {
     alt: "Sign In form filled in next to the red panel that slides over to hide the other form.",
     ...view({ frame: 880, height: 700, y: 77 }),
-    async run({ page, app, frame }) {
+    async run({ app, frame }) {
+      await frame(700);
       await app.fill("#signup-name", "Maya Levi");
       await app.fill("#signup-email", "maya@example.com");
-      await frame(900);
-      // A picture takes longer than a step of the slide, so film one moment of each slide.
-      for (const moment of [0, 90, 180, 270, 360]) {
-        await app.click("#toSignIn");
-        await page.waitForTimeout(moment);
-        await frame(110);
-        await page.waitForTimeout(900);
-        if (moment < 360) await app.click("#toSignUp");
-        await page.waitForTimeout(900);
-      }
+      await app.click("#toSignIn");
+      await frame(1500);
       await app.fill("#signin-email", "maya@example.com");
       await app.fill("#signin-password", "demo-pass-1");
       await frame(1600);
@@ -270,6 +264,7 @@ export default {
   [day4 + "Exercises/ExercisesXP"]: {
     alt: "Juice bar exercise where nested functions wrote the sentence for a large juice.",
     ...view({ frame: 640, height: 450, y: 2 }),
+    film: true,
     async run({ app }) {
       await button(app, "Make juice").click();
       await toBottom(app);
@@ -288,8 +283,16 @@ export default {
     alt: "Console showing that a copied string stays John while the shared groceries object changes.",
     ...consoleLines(456),
     console: true,
-    async run({ app }) {
+    async run({ app, page, frame }) {
       await app.click("#btn2");
+      for (let line = 0; line <= 8; line++) {
+        await page.locator("#log").evaluate((log, top) => {
+          log.style.maxHeight = "none";
+          log.parentElement.dataset.offset = String(top);
+        }, line * 19);
+        await frame(line ? 260 : 1300);
+      }
+      await frame(1000);
     },
   },
   [day5 + "DailyChallenge/TodoList"]: {

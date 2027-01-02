@@ -6,9 +6,20 @@ import vm from 'node:vm';
 
 const script = readFileSync(new URL('../../assets/course/previews.js', import.meta.url), 'utf8');
 
+// The smallest container with one animation frame: previews.js reads the length from it.
+function recording(ms) {
+  const bytes = Buffer.alloc(12 + 8 + 16);
+  bytes.write('RIFF', 0);
+  bytes.writeUInt32LE(bytes.length - 8, 4);
+  bytes.write('WEBPANMF', 8);
+  bytes.writeUInt32LE(16, 16);
+  bytes.writeUInt32LE(ms, 32);
+  return bytes.buffer.slice(bytes.byteOffset, bytes.byteOffset + bytes.length);
+}
+
 // Exercise the actual browser controller with deterministic time and image
 // loading. No real network, viewport or wall-clock animation is required here.
-function harness({ reduced = false, saved = null, missing = [], touch = false, hold = false } = {}) {
+function harness({ reduced = false, saved = null, missing = [], touch = false, hold = false, data = {} } = {}) {
   let now = 0, sequence = 0, intersect;
   const timers = new Map(), events = new Map(), mediaEvents = new Map();
   const requests = [], revoked = [], allocated = [], elements = [];
@@ -18,7 +29,7 @@ function harness({ reduced = false, saved = null, missing = [], touch = false, h
   const base = { src: 'https://example.test/assets/course/previews/one.webp' };
   const properties = new Map();
   const preview = {
-    dataset: {}, isConnected: true,
+    dataset: { ...data }, isConnected: true,
     style: { setProperty: (k, v) => properties.set(k, v), removeProperty: k => properties.delete(k) },
     getClientRects: () => [1], getBoundingClientRect: () => ({ top: 400, height: 200 }),
     closest: selector => selector === '.card' ? card : selector === '.preview' ? preview : null,
@@ -44,6 +55,7 @@ function harness({ reduced = false, saved = null, missing = [], touch = false, h
     }
     setAttribute(k, v) { this.attrs.set(k, v); }
     async decode() {}
+    before(image) { elements.splice(elements.indexOf(this), 0, image); }
     remove() {
       const index = elements.indexOf(this);
       if (index >= 0) elements.splice(index, 1);
@@ -63,7 +75,7 @@ function harness({ reduced = false, saved = null, missing = [], touch = false, h
       requests.push({ url, signal });
       if (hold) await new Promise(resolve => pending.push(resolve));
       const absent = missing.some(part => url.endsWith(part));
-      return { ok: !absent, blob: async () => ({}) };
+      return { ok: !absent, blob: async () => ({ arrayBuffer: async () => recording(8200) }) };
     },
     URL: {
       createObjectURL: () => { const url = 'blob:fake/' + allocated.length; allocated.push(url); return url; },
@@ -205,4 +217,55 @@ test('missing source windows fall back to available real pictures or a labelled 
   assert.equal(none.elements.length, 0);
   none.leave();
   none.assertClean();
+});
+
+const CLIP = 'https://example.test/assets/course/previews/one.clip.webp';
+
+test('a recording loops alone when the exercise has no source pictures', async () => {
+  const player = harness({ data: { clip: CLIP } });
+  player.hover();
+  await player.advance(120);
+  assert.deepEqual(player.requests.map(request => request.url), [CLIP]);
+  assert.equal(player.preview.dataset.state, 'playing');
+  assert.equal(player.preview.dataset.caption, 'Clip / 8.2 s');
+  await player.advance(60_000);
+  assert.equal(player.requests.length, 1);
+  assert.deepEqual(player.elements.map(el => el.className), ['clip']);
+  player.leave();
+  player.assertClean();
+});
+
+test('a text result plays its recording, then two source windows, then the recording again', async () => {
+  const player = harness({ data: { clip: CLIP, source: '' } });
+  const visible = () => player.elements.filter(el => el.visible).map(el => el.dataset.slideName);
+  player.hover();
+  await player.advance(120);
+  assert.equal(player.preview.dataset.caption, 'Clip / 8.2 s');
+  assert.deepEqual(player.elements.map(el => el.className), ['clip', 'story-slide', 'story-slide']);
+  const first = player.elements[0].src;
+  await player.advance(8199);
+  assert.equal(player.preview.dataset.state, 'playing');
+  for (const [name, caption] of [['code1', 'Source 1 / 6 s'], ['code2', 'Source 2 / 6 s']]) {
+    await player.advance(name === 'code1' ? 1 : 6000);
+    assert.equal(player.preview.dataset.state, 'reading');
+    assert.equal(player.preview.dataset.caption, caption);
+    assert.deepEqual(visible(), [name]);
+  }
+  await player.advance(6000);
+  assert.equal(player.preview.dataset.caption, 'Clip / 8.2 s');
+  assert.deepEqual(visible(), []);
+  assert.deepEqual(player.elements.map(el => el.className), ['clip', 'story-slide', 'story-slide']);
+  assert.notEqual(player.elements[0].src, first, 'the recording starts again from its first picture');
+  assert.equal(player.requests.length, 3);
+  player.leave();
+  player.assertClean();
+});
+
+test('a recording without its source pictures keeps playing', async () => {
+  const player = harness({ data: { clip: CLIP, source: '' }, missing: ['.code1.webp', '.code2.webp'] });
+  player.hover();
+  await player.advance(30_000);
+  assert.equal(player.preview.dataset.caption, 'Clip / 8.2 s');
+  player.leave();
+  player.assertClean();
 });

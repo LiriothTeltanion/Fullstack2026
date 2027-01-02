@@ -1,5 +1,6 @@
-// Play recorded clips over the original stills. Where no clip exists, a
-// labelled tour of real screenshots (exercise + source) replaces the clip.
+// Play the recording of an exercise over its still. Exercises whose result is mostly text
+// then show two windows of their source code and start again. If a recording cannot load,
+// a labelled tour of the real screenshots (exercise + source) takes its place.
 // Mouse or keyboard: while the card is hovered or holds the focus.
 // Touch screens: while the card rests in the middle of the screen, one at a time.
 // Clips are fetched only when they are about to play. People who ask for reduced motion
@@ -77,11 +78,12 @@
 
   function show(preview, state, ms, label) {
     preview.style.setProperty("--preview-time", ms + "ms");
-    preview.dataset.caption = label + " / " + ms / 1000 + " s";
+    preview.dataset.caption = label + " / " + Math.round(ms / 100) / 10 + " s";
     preview.dataset.state = state;
   }
 
-  async function tour(turn) {
+  // Fetch the two source pictures of one exercise and lay them, still hidden, over its preview.
+  async function loadSlides(turn) {
     const { preview, controller } = turn;
     const still = preview.querySelector("img");
     if (!still) return;
@@ -113,9 +115,14 @@
     }));
     if (current !== turn) return;
     turn.slides = results.filter(Boolean);
-    if (!turn.slides.length) return; // Keep the original screenshot zoom.
     preview.append(...turn.slides);
-    const labels = { exercise: "Exercise", code1: "Source 1", code2: "Source 2" };
+  }
+  const labels = { exercise: "Exercise", code1: "Source 1", code2: "Source 2" };
+
+  async function tour(turn) {
+    const { preview } = turn;
+    await loadSlides(turn);
+    if (current !== turn || !turn.slides?.length) return; // Keep the original screenshot zoom.
     const frames = [null, ...turn.slides];
     // A partial tour remains readable (9 s per scene for two scenes).
     const step = Math.max(SLIDE_MS, 18000 / frames.length);
@@ -136,6 +143,61 @@
     advance();
   }
 
+  // A new object URL starts the recording from its first frame every time.
+  async function startClip(turn, blob) {
+    const url = URL.createObjectURL(blob);
+    const image = new Image();
+    image.className = "clip";
+    image.alt = "";
+    image.src = url;
+    try {
+      await image.decode();
+    } catch (error) {
+      URL.revokeObjectURL(url);
+      throw error;
+    }
+    if (current !== turn) {
+      URL.revokeObjectURL(url);
+      return false;
+    }
+    // The first slide, if any, stays above the recording.
+    if (turn.slides?.length) turn.slides[0].before(image);
+    else turn.preview.append(image);
+    turn.image?.remove();
+    if (turn.url) URL.revokeObjectURL(turn.url);
+    Object.assign(turn, { image, url });
+    return true;
+  }
+
+  // Once the recording has played, show the code behind it, then start again.
+  async function addSource(turn, { blob, ms }) {
+    const { preview } = turn;
+    const played = new Promise(resolve => {
+      turn.slideTimer = setTimeout(resolve, ms);
+    });
+    await loadSlides(turn);
+    await played;
+    while (current === turn && turn.slides?.length) {
+      for (const slide of turn.slides) {
+        const name = slide.dataset.slideName;
+        preview.dataset.slide = name;
+        for (const item of turn.slides) item.classList.toggle("is-visible", item === slide);
+        show(preview, "reading", SLIDE_MS, labels[name]);
+        await new Promise(resolve => {
+          turn.slideTimer = setTimeout(resolve, SLIDE_MS);
+        });
+        if (current !== turn) return;
+      }
+      if (!(await startClip(turn, blob))) return;
+      preview.dataset.slide = "exercise";
+      for (const item of turn.slides) item.classList.toggle("is-visible", false);
+      show(preview, "playing", ms, "Clip");
+      await new Promise(resolve => {
+        turn.slideTimer = setTimeout(resolve, ms);
+      });
+    }
+  }
+
   async function play(preview) {
     if (!moving() || current?.preview === preview || document.hidden ||
         !preview.isConnected || !preview.getClientRects().length) return;
@@ -148,18 +210,10 @@
       return;
     }
     try {
-      const { blob, ms } = await load(preview.dataset.clip, turn.controller.signal);
-      if (current !== turn) return;
-      // A new object URL starts the animation from its first frame every time.
-      turn.url = URL.createObjectURL(blob);
-      turn.image = new Image();
-      turn.image.className = "clip";
-      turn.image.alt = "";
-      turn.image.src = turn.url;
-      await turn.image.decode();
-      if (current !== turn) return;
-      preview.append(turn.image);
-      show(preview, "playing", ms, "Clip");
+      const clip = await load(preview.dataset.clip, turn.controller.signal);
+      if (current !== turn || !(await startClip(turn, clip.blob))) return;
+      show(preview, "playing", clip.ms, "Clip");
+      if (preview.dataset.source !== undefined) await addSource(turn, clip);
     } catch {
       if (current === turn) stop();
     }
@@ -230,7 +284,8 @@
         preview.tabIndex = 0;
       }
       preview.setAttribute("aria-description", preview.dataset.clip
-        ? "Recorded preview. Open the exercise."
+        ? "Recorded preview" + (preview.dataset.source === undefined ? "" : " and source code") +
+          ". Open the exercise."
         : "Still screenshot and source tour, when available. Open the exercise.");
       if (touch.matches) middle.observe(preview);
     }

@@ -178,6 +178,7 @@ export default {
   [week.w6d4 + "DailyChallenge/NodejsAppAndNPM/task-3"]: {
     ...lab(430),
     alt: "The file content printed with its heading: two lines about reading with the fs module, then Done.",
+    film: true,
     async run({ page }) {
       await press(page, "Read file");
       await expect(page, "File content");
@@ -244,6 +245,7 @@ export default {
   [week.w6d4 + "Exercises/ExercisesXP/exercise-7-file-explorer/file-explorer"]: {
     ...lab(490),
     alt: "Directory listing with source.txt and its new copy, destination.txt, plus the copied text.",
+    film: true,
     async run({ page }) {
       await press(page, "Copy and list files");
       await expect(page, "destination.txt");
@@ -346,6 +348,7 @@ export default {
     ...lab(540),
     subject: "Validation and API key guards",
     alt: "A delete without the x-api-key header stopped with HTTP 401, over the log of earlier requests.",
+    expectsError: true,
     async run({ page, frame }) {
       await send(page, "POST /posts");
       await frame(1000);

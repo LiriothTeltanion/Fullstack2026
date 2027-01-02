@@ -42,6 +42,7 @@
     link.href = file.demo.href;
     link.tabIndex = -1;
     if (art.clip) link.dataset.clip = 'assets/course/previews/' + art.id + '.clip.webp';
+    if (art.source) link.dataset.source = '';
     const still = new Image(720, 450);
     still.alt = art.alt;
     still.src = 'assets/course/previews/' + art.id + '.webp';

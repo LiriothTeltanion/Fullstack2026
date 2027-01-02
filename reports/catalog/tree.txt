@@ -1,8 +1,8 @@
 Fullstack2026 canonical Git-index tree
-Regenerated: 2027-01-01
-Base HEAD: 7c8a956dd9c6d05df93e6dbd16d40e342bed3e5f
-Source-index SHA-256 (generated outputs excluded): bbee2be924245ed5659eb3382cc98758c0d064e0f3489dc3864af20591eb8607
-Indexed files: 4401
+Regenerated: 2027-01-02
+Base HEAD: 763847c368d475076279f7c638b03608fa9c309d
+Source-index SHA-256 (generated outputs excluded): 9b8ef8f3e9f91c77c412253a52e10535dec85a6a8eced551eb26f6ee3ab14431
+Indexed files: 4542
 
 .
 ├── .github
@@ -317,198 +317,263 @@ Indexed files: 4401
 │   │   │   ├── store.js
 │   │   │   └── workshop.js
 │   │   ├── previews
+│   │   │   ├── w01-d1-build-up-a-string.clip.webp
 │   │   │   ├── w01-d1-build-up-a-string.code1.webp
 │   │   │   ├── w01-d1-build-up-a-string.code2.webp
 │   │   │   ├── w01-d1-build-up-a-string.webp
+│   │   │   ├── w01-d1-exercises-xp-gold.clip.webp
 │   │   │   ├── w01-d1-exercises-xp-gold.code1.webp
 │   │   │   ├── w01-d1-exercises-xp-gold.code2.webp
 │   │   │   ├── w01-d1-exercises-xp-gold.webp
+│   │   │   ├── w01-d1-exercises-xp-ninja.clip.webp
 │   │   │   ├── w01-d1-exercises-xp-ninja.code1.webp
 │   │   │   ├── w01-d1-exercises-xp-ninja.code2.webp
 │   │   │   ├── w01-d1-exercises-xp-ninja.webp
+│   │   │   ├── w01-d1-exercises-xp.clip.webp
 │   │   │   ├── w01-d1-exercises-xp.code1.webp
 │   │   │   ├── w01-d1-exercises-xp.code2.webp
 │   │   │   ├── w01-d1-exercises-xp.webp
+│   │   │   ├── w01-d1-remote-exercise-password-checker.clip.webp
 │   │   │   ├── w01-d1-remote-exercise-password-checker.code1.webp
 │   │   │   ├── w01-d1-remote-exercise-password-checker.code2.webp
 │   │   │   ├── w01-d1-remote-exercise-password-checker.webp
+│   │   │   ├── w01-d2-exercises-xp-gold.clip.webp
 │   │   │   ├── w01-d2-exercises-xp-gold.code1.webp
 │   │   │   ├── w01-d2-exercises-xp-gold.code2.webp
 │   │   │   ├── w01-d2-exercises-xp-gold.webp
+│   │   │   ├── w01-d2-exercises-xp-ninja.clip.webp
 │   │   │   ├── w01-d2-exercises-xp-ninja.code1.webp
 │   │   │   ├── w01-d2-exercises-xp-ninja.code2.webp
 │   │   │   ├── w01-d2-exercises-xp-ninja.webp
+│   │   │   ├── w01-d2-exercises-xp.clip.webp
 │   │   │   ├── w01-d2-exercises-xp.code1.webp
 │   │   │   ├── w01-d2-exercises-xp.code2.webp
 │   │   │   ├── w01-d2-exercises-xp.webp
+│   │   │   ├── w01-d2-gold-happy-birthday.clip.webp
 │   │   │   ├── w01-d2-gold-happy-birthday.code1.webp
 │   │   │   ├── w01-d2-gold-happy-birthday.code2.webp
 │   │   │   ├── w01-d2-gold-happy-birthday.webp
+│   │   │   ├── w01-d2-list-and-strings.clip.webp
 │   │   │   ├── w01-d2-list-and-strings.code1.webp
 │   │   │   ├── w01-d2-list-and-strings.code2.webp
 │   │   │   ├── w01-d2-list-and-strings.webp
+│   │   │   ├── w01-d2-remote-exercise-tricky-counter.clip.webp
 │   │   │   ├── w01-d2-remote-exercise-tricky-counter.code1.webp
 │   │   │   ├── w01-d2-remote-exercise-tricky-counter.code2.webp
 │   │   │   ├── w01-d2-remote-exercise-tricky-counter.webp
+│   │   │   ├── w01-d3-caesar-cypher.clip.webp
 │   │   │   ├── w01-d3-caesar-cypher.code1.webp
 │   │   │   ├── w01-d3-caesar-cypher.code2.webp
 │   │   │   ├── w01-d3-caesar-cypher.webp
+│   │   │   ├── w01-d3-dictionaries.clip.webp
 │   │   │   ├── w01-d3-dictionaries.code1.webp
 │   │   │   ├── w01-d3-dictionaries.code2.webp
 │   │   │   ├── w01-d3-dictionaries.webp
+│   │   │   ├── w01-d3-exercises-xp-gold.clip.webp
 │   │   │   ├── w01-d3-exercises-xp-gold.code1.webp
 │   │   │   ├── w01-d3-exercises-xp-gold.code2.webp
 │   │   │   ├── w01-d3-exercises-xp-gold.webp
+│   │   │   ├── w01-d3-exercises-xp-ninja.clip.webp
 │   │   │   ├── w01-d3-exercises-xp-ninja.code1.webp
 │   │   │   ├── w01-d3-exercises-xp-ninja.code2.webp
 │   │   │   ├── w01-d3-exercises-xp-ninja.webp
+│   │   │   ├── w01-d3-exercises-xp-plus.clip.webp
 │   │   │   ├── w01-d3-exercises-xp-plus.code1.webp
 │   │   │   ├── w01-d3-exercises-xp-plus.code2.webp
 │   │   │   ├── w01-d3-exercises-xp-plus.webp
+│   │   │   ├── w01-d3-exercises-xp.clip.webp
 │   │   │   ├── w01-d3-exercises-xp.code1.webp
 │   │   │   ├── w01-d3-exercises-xp.code2.webp
 │   │   │   ├── w01-d3-exercises-xp.webp
+│   │   │   ├── w01-d3-remote-exercise-list-comprehension.clip.webp
 │   │   │   ├── w01-d3-remote-exercise-list-comprehension.code1.webp
 │   │   │   ├── w01-d3-remote-exercise-list-comprehension.code2.webp
 │   │   │   ├── w01-d3-remote-exercise-list-comprehension.webp
+│   │   │   ├── w01-d3-timed-challenge-1.clip.webp
 │   │   │   ├── w01-d3-timed-challenge-1.code1.webp
 │   │   │   ├── w01-d3-timed-challenge-1.code2.webp
 │   │   │   ├── w01-d3-timed-challenge-1.webp
+│   │   │   ├── w01-d3-timed-challenge-2.clip.webp
 │   │   │   ├── w01-d3-timed-challenge-2.code1.webp
 │   │   │   ├── w01-d3-timed-challenge-2.code2.webp
 │   │   │   ├── w01-d3-timed-challenge-2.webp
+│   │   │   ├── w01-d4-coffee-shop-menu-manager.clip.webp
 │   │   │   ├── w01-d4-coffee-shop-menu-manager.code1.webp
 │   │   │   ├── w01-d4-coffee-shop-menu-manager.code2.webp
 │   │   │   ├── w01-d4-coffee-shop-menu-manager.webp
+│   │   │   ├── w01-d4-exercises-xp-gold.clip.webp
 │   │   │   ├── w01-d4-exercises-xp-gold.code1.webp
 │   │   │   ├── w01-d4-exercises-xp-gold.code2.webp
 │   │   │   ├── w01-d4-exercises-xp-gold.webp
+│   │   │   ├── w01-d4-exercises-xp-ninja.clip.webp
 │   │   │   ├── w01-d4-exercises-xp-ninja.code1.webp
 │   │   │   ├── w01-d4-exercises-xp-ninja.code2.webp
 │   │   │   ├── w01-d4-exercises-xp-ninja.webp
+│   │   │   ├── w01-d4-exercises-xp.clip.webp
 │   │   │   ├── w01-d4-exercises-xp.code1.webp
 │   │   │   ├── w01-d4-exercises-xp.code2.webp
 │   │   │   ├── w01-d4-exercises-xp.webp
+│   │   │   ├── w01-d4-solve-the-matrix.clip.webp
 │   │   │   ├── w01-d4-solve-the-matrix.code1.webp
 │   │   │   ├── w01-d4-solve-the-matrix.code2.webp
 │   │   │   ├── w01-d4-solve-the-matrix.webp
+│   │   │   ├── w01-d4-timed-challenge-1.clip.webp
 │   │   │   ├── w01-d4-timed-challenge-1.code1.webp
 │   │   │   ├── w01-d4-timed-challenge-1.code2.webp
 │   │   │   ├── w01-d4-timed-challenge-1.webp
+│   │   │   ├── w01-d5-advanced-algorithm.clip.webp
 │   │   │   ├── w01-d5-advanced-algorithm.code1.webp
 │   │   │   ├── w01-d5-advanced-algorithm.code2.webp
 │   │   │   ├── w01-d5-advanced-algorithm.webp
+│   │   │   ├── w01-d5-challenges-1.clip.webp
 │   │   │   ├── w01-d5-challenges-1.code1.webp
 │   │   │   ├── w01-d5-challenges-1.code2.webp
 │   │   │   ├── w01-d5-challenges-1.webp
+│   │   │   ├── w01-d5-challenges-2.clip.webp
 │   │   │   ├── w01-d5-challenges-2.code1.webp
 │   │   │   ├── w01-d5-challenges-2.code2.webp
 │   │   │   ├── w01-d5-challenges-2.webp
+│   │   │   ├── w01-d5-challenges.clip.webp
 │   │   │   ├── w01-d5-challenges.code1.webp
 │   │   │   ├── w01-d5-challenges.code2.webp
 │   │   │   ├── w01-d5-challenges.webp
+│   │   │   ├── w01-d5-hangman.clip.webp
 │   │   │   ├── w01-d5-hangman.code1.webp
 │   │   │   ├── w01-d5-hangman.code2.webp
 │   │   │   ├── w01-d5-hangman.webp
+│   │   │   ├── w01-d5-remote-exercise-find-duplicates.clip.webp
 │   │   │   ├── w01-d5-remote-exercise-find-duplicates.code1.webp
 │   │   │   ├── w01-d5-remote-exercise-find-duplicates.code2.webp
 │   │   │   ├── w01-d5-remote-exercise-find-duplicates.webp
+│   │   │   ├── w01-d5-remote-exercise-our-first-gui.clip.webp
 │   │   │   ├── w01-d5-remote-exercise-our-first-gui.code1.webp
 │   │   │   ├── w01-d5-remote-exercise-our-first-gui.code2.webp
 │   │   │   ├── w01-d5-remote-exercise-our-first-gui.webp
+│   │   │   ├── w01-d5-tic-tac-toe.clip.webp
 │   │   │   ├── w01-d5-tic-tac-toe.code1.webp
 │   │   │   ├── w01-d5-tic-tac-toe.code2.webp
 │   │   │   ├── w01-d5-tic-tac-toe.webp
+│   │   │   ├── w01-remote-fibonacci.clip.webp
 │   │   │   ├── w01-remote-fibonacci.code1.webp
 │   │   │   ├── w01-remote-fibonacci.code2.webp
 │   │   │   ├── w01-remote-fibonacci.webp
+│   │   │   ├── w02-d1-daily-challenge.clip.webp
 │   │   │   ├── w02-d1-daily-challenge.code1.webp
 │   │   │   ├── w02-d1-daily-challenge.code2.webp
 │   │   │   ├── w02-d1-daily-challenge.webp
+│   │   │   ├── w02-d1-exercises-xp-gold.clip.webp
 │   │   │   ├── w02-d1-exercises-xp-gold.code1.webp
 │   │   │   ├── w02-d1-exercises-xp-gold.code2.webp
 │   │   │   ├── w02-d1-exercises-xp-gold.webp
+│   │   │   ├── w02-d1-exercises-xp-ninja.clip.webp
 │   │   │   ├── w02-d1-exercises-xp-ninja.code1.webp
 │   │   │   ├── w02-d1-exercises-xp-ninja.code2.webp
 │   │   │   ├── w02-d1-exercises-xp-ninja.webp
+│   │   │   ├── w02-d1-exercises-xp.clip.webp
 │   │   │   ├── w02-d1-exercises-xp.code1.webp
 │   │   │   ├── w02-d1-exercises-xp.code2.webp
 │   │   │   ├── w02-d1-exercises-xp.webp
+│   │   │   ├── w02-d2-dna.clip.webp
 │   │   │   ├── w02-d2-dna.code1.webp
 │   │   │   ├── w02-d2-dna.code2.webp
 │   │   │   ├── w02-d2-dna.webp
+│   │   │   ├── w02-d2-exercises-xp-gold.clip.webp
 │   │   │   ├── w02-d2-exercises-xp-gold.code1.webp
 │   │   │   ├── w02-d2-exercises-xp-gold.code2.webp
 │   │   │   ├── w02-d2-exercises-xp-gold.webp
+│   │   │   ├── w02-d2-exercises-xp-ninja.clip.webp
 │   │   │   ├── w02-d2-exercises-xp-ninja.code1.webp
 │   │   │   ├── w02-d2-exercises-xp-ninja.code2.webp
 │   │   │   ├── w02-d2-exercises-xp-ninja.webp
+│   │   │   ├── w02-d2-exercises-xp.clip.webp
 │   │   │   ├── w02-d2-exercises-xp.code1.webp
 │   │   │   ├── w02-d2-exercises-xp.code2.webp
 │   │   │   ├── w02-d2-exercises-xp.webp
+│   │   │   ├── w02-d2-pagination.clip.webp
 │   │   │   ├── w02-d2-pagination.code1.webp
 │   │   │   ├── w02-d2-pagination.code2.webp
 │   │   │   ├── w02-d2-pagination.webp
+│   │   │   ├── w02-d3-circle.clip.webp
 │   │   │   ├── w02-d3-circle.code1.webp
 │   │   │   ├── w02-d3-circle.code2.webp
 │   │   │   ├── w02-d3-circle.webp
+│   │   │   ├── w02-d3-exercises-xp-gold.clip.webp
 │   │   │   ├── w02-d3-exercises-xp-gold.code1.webp
 │   │   │   ├── w02-d3-exercises-xp-gold.code2.webp
 │   │   │   ├── w02-d3-exercises-xp-gold.webp
+│   │   │   ├── w02-d3-exercises-xp-ninja.clip.webp
 │   │   │   ├── w02-d3-exercises-xp-ninja.code1.webp
 │   │   │   ├── w02-d3-exercises-xp-ninja.code2.webp
 │   │   │   ├── w02-d3-exercises-xp-ninja.webp
+│   │   │   ├── w02-d3-exercises-xp.clip.webp
 │   │   │   ├── w02-d3-exercises-xp.code1.webp
 │   │   │   ├── w02-d3-exercises-xp.code2.webp
 │   │   │   ├── w02-d3-exercises-xp.webp
+│   │   │   ├── w02-d3-remote-exercise-extending-list.clip.webp
 │   │   │   ├── w02-d3-remote-exercise-extending-list.code1.webp
 │   │   │   ├── w02-d3-remote-exercise-extending-list.code2.webp
 │   │   │   ├── w02-d3-remote-exercise-extending-list.webp
+│   │   │   ├── w02-d3-translator.clip.webp
 │   │   │   ├── w02-d3-translator.code1.webp
 │   │   │   ├── w02-d3-translator.code2.webp
 │   │   │   ├── w02-d3-translator.webp
+│   │   │   ├── w02-d3-user-info.clip.webp
 │   │   │   ├── w02-d3-user-info.code1.webp
 │   │   │   ├── w02-d3-user-info.code2.webp
 │   │   │   ├── w02-d3-user-info.webp
+│   │   │   ├── w02-d4-exercises-xp-gold.clip.webp
 │   │   │   ├── w02-d4-exercises-xp-gold.code1.webp
 │   │   │   ├── w02-d4-exercises-xp-gold.code2.webp
 │   │   │   ├── w02-d4-exercises-xp-gold.webp
+│   │   │   ├── w02-d4-exercises-xp-ninja.clip.webp
 │   │   │   ├── w02-d4-exercises-xp-ninja.code1.webp
 │   │   │   ├── w02-d4-exercises-xp-ninja.code2.webp
 │   │   │   ├── w02-d4-exercises-xp-ninja.webp
+│   │   │   ├── w02-d4-exercises-xp.clip.webp
 │   │   │   ├── w02-d4-exercises-xp.code1.webp
 │   │   │   ├── w02-d4-exercises-xp.code2.webp
 │   │   │   ├── w02-d4-exercises-xp.webp
+│   │   │   ├── w02-d4-sys-guess-game.clip.webp
 │   │   │   ├── w02-d4-sys-guess-game.code1.webp
 │   │   │   ├── w02-d4-sys-guess-game.code2.webp
 │   │   │   ├── w02-d4-sys-guess-game.webp
+│   │   │   ├── w02-d4-text-analysis.clip.webp
 │   │   │   ├── w02-d4-text-analysis.code1.webp
 │   │   │   ├── w02-d4-text-analysis.code2.webp
 │   │   │   ├── w02-d4-text-analysis.webp
+│   │   │   ├── w02-d4-translator-using-files.clip.webp
 │   │   │   ├── w02-d4-translator-using-files.code1.webp
 │   │   │   ├── w02-d4-translator-using-files.code2.webp
 │   │   │   ├── w02-d4-translator-using-files.webp
+│   │   │   ├── w02-d5-anagram-checker.clip.webp
 │   │   │   ├── w02-d5-anagram-checker.code1.webp
 │   │   │   ├── w02-d5-anagram-checker.code2.webp
 │   │   │   ├── w02-d5-anagram-checker.webp
+│   │   │   ├── w02-d5-modules.clip.webp
 │   │   │   ├── w02-d5-modules.code1.webp
 │   │   │   ├── w02-d5-modules.code2.webp
 │   │   │   ├── w02-d5-modules.webp
+│   │   │   ├── w02-d5-oop-quiz.clip.webp
 │   │   │   ├── w02-d5-oop-quiz.code1.webp
 │   │   │   ├── w02-d5-oop-quiz.code2.webp
 │   │   │   ├── w02-d5-oop-quiz.webp
+│   │   │   ├── w02-d5-rock-paper-scissors.clip.webp
 │   │   │   ├── w02-d5-rock-paper-scissors.code1.webp
 │   │   │   ├── w02-d5-rock-paper-scissors.code2.webp
 │   │   │   ├── w02-d5-rock-paper-scissors.webp
+│   │   │   ├── w02-d5-weather-app.clip.webp
 │   │   │   ├── w02-d5-weather-app.code1.webp
 │   │   │   ├── w02-d5-weather-app.code2.webp
 │   │   │   ├── w02-d5-weather-app.webp
+│   │   │   ├── w02-remote-air-management.clip.webp
 │   │   │   ├── w02-remote-air-management.code1.webp
 │   │   │   ├── w02-remote-air-management.code2.webp
 │   │   │   ├── w02-remote-air-management.webp
+│   │   │   ├── w02-remote-mini-project-vaccines.clip.webp
 │   │   │   ├── w02-remote-mini-project-vaccines.code1.webp
 │   │   │   ├── w02-remote-mini-project-vaccines.code2.webp
 │   │   │   ├── w02-remote-mini-project-vaccines.webp
+│   │   │   ├── w03-d1-bubble-sort.clip.webp
 │   │   │   ├── w03-d1-bubble-sort.code1.webp
 │   │   │   ├── w03-d1-bubble-sort.code2.webp
 │   │   │   ├── w03-d1-bubble-sort.webp
@@ -516,9 +581,11 @@ Indexed files: 4401
 │   │   │   ├── w03-d1-daily-challenge-not-bad.webp
 │   │   │   ├── w03-d1-daily-challenge-stars.clip.webp
 │   │   │   ├── w03-d1-daily-challenge-stars.webp
+│   │   │   ├── w03-d1-exercises-xp-gold.clip.webp
 │   │   │   ├── w03-d1-exercises-xp-gold.code1.webp
 │   │   │   ├── w03-d1-exercises-xp-gold.code2.webp
 │   │   │   ├── w03-d1-exercises-xp-gold.webp
+│   │   │   ├── w03-d1-exercises-xp-ninja.clip.webp
 │   │   │   ├── w03-d1-exercises-xp-ninja.code1.webp
 │   │   │   ├── w03-d1-exercises-xp-ninja.code2.webp
 │   │   │   ├── w03-d1-exercises-xp-ninja.webp
@@ -531,15 +598,18 @@ Indexed files: 4401
 │   │   │   ├── w03-d2-daily-challenge-planets.code1.webp
 │   │   │   ├── w03-d2-daily-challenge-planets.code2.webp
 │   │   │   ├── w03-d2-daily-challenge-planets.webp
+│   │   │   ├── w03-d2-exercises-xp-gold.clip.webp
 │   │   │   ├── w03-d2-exercises-xp-gold.code1.webp
 │   │   │   ├── w03-d2-exercises-xp-gold.code2.webp
 │   │   │   ├── w03-d2-exercises-xp-gold.webp
 │   │   │   ├── w03-d2-exercises-xp-ninja.code1.webp
 │   │   │   ├── w03-d2-exercises-xp-ninja.code2.webp
 │   │   │   ├── w03-d2-exercises-xp-ninja.webp
+│   │   │   ├── w03-d2-exercises-xp.clip.webp
 │   │   │   ├── w03-d2-exercises-xp.code1.webp
 │   │   │   ├── w03-d2-exercises-xp.code2.webp
 │   │   │   ├── w03-d2-exercises-xp.webp
+│   │   │   ├── w03-d2-words-in-the-stars.clip.webp
 │   │   │   ├── w03-d2-words-in-the-stars.code1.webp
 │   │   │   ├── w03-d2-words-in-the-stars.code2.webp
 │   │   │   ├── w03-d2-words-in-the-stars.webp
@@ -557,15 +627,19 @@ Indexed files: 4401
 │   │   │   ├── w03-d3-mini-project-createa-sign-in-form.webp
 │   │   │   ├── w03-d3-tell-the-story.clip.webp
 │   │   │   ├── w03-d3-tell-the-story.webp
+│   │   │   ├── w03-d4-exercises-xp-gold.clip.webp
 │   │   │   ├── w03-d4-exercises-xp-gold.code1.webp
 │   │   │   ├── w03-d4-exercises-xp-gold.code2.webp
 │   │   │   ├── w03-d4-exercises-xp-gold.webp
+│   │   │   ├── w03-d4-exercises-xp-ninja.clip.webp
 │   │   │   ├── w03-d4-exercises-xp-ninja.code1.webp
 │   │   │   ├── w03-d4-exercises-xp-ninja.code2.webp
 │   │   │   ├── w03-d4-exercises-xp-ninja.webp
+│   │   │   ├── w03-d4-exercises-xp.clip.webp
 │   │   │   ├── w03-d4-exercises-xp.code1.webp
 │   │   │   ├── w03-d4-exercises-xp.code2.webp
 │   │   │   ├── w03-d4-exercises-xp.webp
+│   │   │   ├── w03-d4-groceries.clip.webp
 │   │   │   ├── w03-d4-groceries.code1.webp
 │   │   │   ├── w03-d4-groceries.code2.webp
 │   │   │   ├── w03-d4-groceries.webp
@@ -593,32 +667,41 @@ Indexed files: 4401
 │   │   │   ├── w03-remote-optional-js-exercises.webp
 │   │   │   ├── w04-d1-car-inventory.clip.webp
 │   │   │   ├── w04-d1-car-inventory.webp
+│   │   │   ├── w04-d1-exercises-xp-gold-2.clip.webp
 │   │   │   ├── w04-d1-exercises-xp-gold-2.code1.webp
 │   │   │   ├── w04-d1-exercises-xp-gold-2.code2.webp
 │   │   │   ├── w04-d1-exercises-xp-gold-2.webp
+│   │   │   ├── w04-d1-exercises-xp-gold.clip.webp
 │   │   │   ├── w04-d1-exercises-xp-gold.code1.webp
 │   │   │   ├── w04-d1-exercises-xp-gold.code2.webp
 │   │   │   ├── w04-d1-exercises-xp-gold.webp
+│   │   │   ├── w04-d1-exercises-xp-ninja-2.clip.webp
 │   │   │   ├── w04-d1-exercises-xp-ninja-2.code1.webp
 │   │   │   ├── w04-d1-exercises-xp-ninja-2.code2.webp
 │   │   │   ├── w04-d1-exercises-xp-ninja-2.webp
+│   │   │   ├── w04-d1-exercises-xp-ninja.clip.webp
 │   │   │   ├── w04-d1-exercises-xp-ninja.code1.webp
 │   │   │   ├── w04-d1-exercises-xp-ninja.code2.webp
 │   │   │   ├── w04-d1-exercises-xp-ninja.webp
 │   │   │   ├── w04-d1-exercises-xp.clip.webp
 │   │   │   ├── w04-d1-exercises-xp.webp
+│   │   │   ├── w04-d1-go-wildcats.clip.webp
 │   │   │   ├── w04-d1-go-wildcats.code1.webp
 │   │   │   ├── w04-d1-go-wildcats.code2.webp
 │   │   │   ├── w04-d1-go-wildcats.webp
+│   │   │   ├── w04-d2-daily-challenge.clip.webp
 │   │   │   ├── w04-d2-daily-challenge.code1.webp
 │   │   │   ├── w04-d2-daily-challenge.code2.webp
 │   │   │   ├── w04-d2-daily-challenge.webp
+│   │   │   ├── w04-d2-exercises-xp-gold.clip.webp
 │   │   │   ├── w04-d2-exercises-xp-gold.code1.webp
 │   │   │   ├── w04-d2-exercises-xp-gold.code2.webp
 │   │   │   ├── w04-d2-exercises-xp-gold.webp
+│   │   │   ├── w04-d2-exercises-xp-ninja.clip.webp
 │   │   │   ├── w04-d2-exercises-xp-ninja.code1.webp
 │   │   │   ├── w04-d2-exercises-xp-ninja.code2.webp
 │   │   │   ├── w04-d2-exercises-xp-ninja.webp
+│   │   │   ├── w04-d2-exercises-xp.clip.webp
 │   │   │   ├── w04-d2-exercises-xp.code1.webp
 │   │   │   ├── w04-d2-exercises-xp.code2.webp
 │   │   │   ├── w04-d2-exercises-xp.webp
@@ -632,6 +715,7 @@ Indexed files: 4401
 │   │   │   ├── w04-d3-random-quote-generator.webp
 │   │   │   ├── w04-d3-true-or-false.clip.webp
 │   │   │   ├── w04-d3-true-or-false.webp
+│   │   │   ├── w04-d4-exercises-xp-gold.clip.webp
 │   │   │   ├── w04-d4-exercises-xp-gold.code1.webp
 │   │   │   ├── w04-d4-exercises-xp-gold.code2.webp
 │   │   │   ├── w04-d4-exercises-xp-gold.webp
@@ -639,9 +723,11 @@ Indexed files: 4401
 │   │   │   ├── w04-d4-exercises-xp.webp
 │   │   │   ├── w04-d4-play-with-words.clip.webp
 │   │   │   ├── w04-d4-play-with-words.webp
+│   │   │   ├── w04-d5-exercises-xp-gold.clip.webp
 │   │   │   ├── w04-d5-exercises-xp-gold.code1.webp
 │   │   │   ├── w04-d5-exercises-xp-gold.code2.webp
 │   │   │   ├── w04-d5-exercises-xp-gold.webp
+│   │   │   ├── w04-d5-exercises-xp-ninja.clip.webp
 │   │   │   ├── w04-d5-exercises-xp-ninja.code1.webp
 │   │   │   ├── w04-d5-exercises-xp-ninja.code2.webp
 │   │   │   ├── w04-d5-exercises-xp-ninja.webp
@@ -657,39 +743,51 @@ Indexed files: 4401
 │   │   │   ├── w05-d1-pokedex.webp
 │   │   │   ├── w05-d1-star-wars-web-app.clip.webp
 │   │   │   ├── w05-d1-star-wars-web-app.webp
+│   │   │   ├── w05-d2-exercises-xp-gold.clip.webp
 │   │   │   ├── w05-d2-exercises-xp-gold.code1.webp
 │   │   │   ├── w05-d2-exercises-xp-gold.code2.webp
 │   │   │   ├── w05-d2-exercises-xp-gold.webp
+│   │   │   ├── w05-d2-exercises-xp-ninja.clip.webp
 │   │   │   ├── w05-d2-exercises-xp-ninja.code1.webp
 │   │   │   ├── w05-d2-exercises-xp-ninja.code2.webp
 │   │   │   ├── w05-d2-exercises-xp-ninja.webp
+│   │   │   ├── w05-d2-exercises-xp.clip.webp
 │   │   │   ├── w05-d2-exercises-xp.code1.webp
 │   │   │   ├── w05-d2-exercises-xp.code2.webp
 │   │   │   ├── w05-d2-exercises-xp.webp
+│   │   │   ├── w05-d2-union-type-validator.clip.webp
 │   │   │   ├── w05-d2-union-type-validator.code1.webp
 │   │   │   ├── w05-d2-union-type-validator.code2.webp
 │   │   │   ├── w05-d2-union-type-validator.webp
+│   │   │   ├── w05-d3-daily-challenge.clip.webp
 │   │   │   ├── w05-d3-daily-challenge.code1.webp
 │   │   │   ├── w05-d3-daily-challenge.code2.webp
 │   │   │   ├── w05-d3-daily-challenge.webp
+│   │   │   ├── w05-d3-exercises-xp-gold.clip.webp
 │   │   │   ├── w05-d3-exercises-xp-gold.code1.webp
 │   │   │   ├── w05-d3-exercises-xp-gold.code2.webp
 │   │   │   ├── w05-d3-exercises-xp-gold.webp
+│   │   │   ├── w05-d3-exercises-xp-ninja.clip.webp
 │   │   │   ├── w05-d3-exercises-xp-ninja.code1.webp
 │   │   │   ├── w05-d3-exercises-xp-ninja.code2.webp
 │   │   │   ├── w05-d3-exercises-xp-ninja.webp
+│   │   │   ├── w05-d3-exercises-xp.clip.webp
 │   │   │   ├── w05-d3-exercises-xp.code1.webp
 │   │   │   ├── w05-d3-exercises-xp.code2.webp
 │   │   │   ├── w05-d3-exercises-xp.webp
+│   │   │   ├── w05-d4-daily-challenge.clip.webp
 │   │   │   ├── w05-d4-daily-challenge.code1.webp
 │   │   │   ├── w05-d4-daily-challenge.code2.webp
 │   │   │   ├── w05-d4-daily-challenge.webp
+│   │   │   ├── w05-d4-exercises-xp-gold.clip.webp
 │   │   │   ├── w05-d4-exercises-xp-gold.code1.webp
 │   │   │   ├── w05-d4-exercises-xp-gold.code2.webp
 │   │   │   ├── w05-d4-exercises-xp-gold.webp
+│   │   │   ├── w05-d4-exercises-xp-ninja.clip.webp
 │   │   │   ├── w05-d4-exercises-xp-ninja.code1.webp
 │   │   │   ├── w05-d4-exercises-xp-ninja.code2.webp
 │   │   │   ├── w05-d4-exercises-xp-ninja.webp
+│   │   │   ├── w05-d4-exercises-xp.clip.webp
 │   │   │   ├── w05-d4-exercises-xp.code1.webp
 │   │   │   ├── w05-d4-exercises-xp.code2.webp
 │   │   │   ├── w05-d4-exercises-xp.webp
@@ -697,42 +795,55 @@ Indexed files: 4401
 │   │   │   ├── w05-remote-exercises-xp.webp
 │   │   │   ├── w05-remote-recipe-finder.clip.webp
 │   │   │   ├── w05-remote-recipe-finder.webp
+│   │   │   ├── w06-d1-actors.clip.webp
 │   │   │   ├── w06-d1-actors.code1.webp
 │   │   │   ├── w06-d1-actors.code2.webp
 │   │   │   ├── w06-d1-actors.webp
+│   │   │   ├── w06-d1-exercises-xp-gold.clip.webp
 │   │   │   ├── w06-d1-exercises-xp-gold.code1.webp
 │   │   │   ├── w06-d1-exercises-xp-gold.code2.webp
 │   │   │   ├── w06-d1-exercises-xp-gold.webp
+│   │   │   ├── w06-d1-exercises-xp-plus.clip.webp
 │   │   │   ├── w06-d1-exercises-xp-plus.code1.webp
 │   │   │   ├── w06-d1-exercises-xp-plus.code2.webp
 │   │   │   ├── w06-d1-exercises-xp-plus.webp
+│   │   │   ├── w06-d1-exercises-xp.clip.webp
 │   │   │   ├── w06-d1-exercises-xp.code1.webp
 │   │   │   ├── w06-d1-exercises-xp.code2.webp
 │   │   │   ├── w06-d1-exercises-xp.webp
+│   │   │   ├── w06-d2-exercises-xp-gold.clip.webp
 │   │   │   ├── w06-d2-exercises-xp-gold.code1.webp
 │   │   │   ├── w06-d2-exercises-xp-gold.code2.webp
 │   │   │   ├── w06-d2-exercises-xp-gold.webp
+│   │   │   ├── w06-d2-exercises-xp-ninja.clip.webp
 │   │   │   ├── w06-d2-exercises-xp-ninja.code1.webp
 │   │   │   ├── w06-d2-exercises-xp-ninja.code2.webp
 │   │   │   ├── w06-d2-exercises-xp-ninja.webp
+│   │   │   ├── w06-d2-exercises-xp.clip.webp
 │   │   │   ├── w06-d2-exercises-xp.code1.webp
 │   │   │   ├── w06-d2-exercises-xp.code2.webp
 │   │   │   ├── w06-d2-exercises-xp.webp
+│   │   │   ├── w06-d2-sql-puzzle.clip.webp
 │   │   │   ├── w06-d2-sql-puzzle.code1.webp
 │   │   │   ├── w06-d2-sql-puzzle.code2.webp
 │   │   │   ├── w06-d2-sql-puzzle.webp
+│   │   │   ├── w06-d3-exercises-xp-gold.clip.webp
 │   │   │   ├── w06-d3-exercises-xp-gold.code1.webp
 │   │   │   ├── w06-d3-exercises-xp-gold.code2.webp
 │   │   │   ├── w06-d3-exercises-xp-gold.webp
+│   │   │   ├── w06-d3-exercises-xp-ninja.clip.webp
 │   │   │   ├── w06-d3-exercises-xp-ninja.code1.webp
 │   │   │   ├── w06-d3-exercises-xp-ninja.code2.webp
 │   │   │   ├── w06-d3-exercises-xp-ninja.webp
+│   │   │   ├── w06-d3-exercises-xp.clip.webp
 │   │   │   ├── w06-d3-exercises-xp.code1.webp
 │   │   │   ├── w06-d3-exercises-xp.code2.webp
 │   │   │   ├── w06-d3-exercises-xp.webp
+│   │   │   ├── w06-d3-items-and-orders.clip.webp
 │   │   │   ├── w06-d3-items-and-orders.code1.webp
 │   │   │   ├── w06-d3-items-and-orders.code2.webp
 │   │   │   ├── w06-d3-items-and-orders.webp
+│   │   │   ├── w06-d3-tables-relationships.clip.webp
 │   │   │   ├── w06-d3-tables-relationships.code1.webp
 │   │   │   ├── w06-d3-tables-relationships.code2.webp
 │   │   │   ├── w06-d3-tables-relationships.webp
@@ -748,6 +859,7 @@ Indexed files: 4401
 │   │   │   ├── w06-d4-exercises-xp-exercise-5-math-app-math-app.webp
 │   │   │   ├── w06-d4-exercises-xp-exercise-6-npm-beginner-chalk-npm-beginner.clip.webp
 │   │   │   ├── w06-d4-exercises-xp-exercise-6-npm-beginner-chalk-npm-beginner.webp
+│   │   │   ├── w06-d4-exercises-xp-exercise-7-file-explorer-file-explorer.clip.webp
 │   │   │   ├── w06-d4-exercises-xp-exercise-7-file-explorer-file-explorer.code1.webp
 │   │   │   ├── w06-d4-exercises-xp-exercise-7-file-explorer-file-explorer.code2.webp
 │   │   │   ├── w06-d4-exercises-xp-exercise-7-file-explorer-file-explorer.webp
@@ -761,6 +873,7 @@ Indexed files: 4401
 │   │   │   ├── w06-d4-nodejs-app-and-npm-task-1.webp
 │   │   │   ├── w06-d4-nodejs-app-and-npm-task-2.clip.webp
 │   │   │   ├── w06-d4-nodejs-app-and-npm-task-2.webp
+│   │   │   ├── w06-d4-nodejs-app-and-npm-task-3.clip.webp
 │   │   │   ├── w06-d4-nodejs-app-and-npm-task-3.code1.webp
 │   │   │   ├── w06-d4-nodejs-app-and-npm-task-3.code2.webp
 │   │   │   ├── w06-d4-nodejs-app-and-npm-task-3.webp
@@ -780,12 +893,15 @@ Indexed files: 4401
 │   │   │   ├── w07-d1-exercises-xp.webp
 │   │   │   ├── w07-d1-trivia-quiz-game.clip.webp
 │   │   │   ├── w07-d1-trivia-quiz-game.webp
+│   │   │   ├── w07-d2-exercises-xp-gold.clip.webp
 │   │   │   ├── w07-d2-exercises-xp-gold.code1.webp
 │   │   │   ├── w07-d2-exercises-xp-gold.code2.webp
 │   │   │   ├── w07-d2-exercises-xp-gold.webp
+│   │   │   ├── w07-d2-exercises-xp-ninja.clip.webp
 │   │   │   ├── w07-d2-exercises-xp-ninja.code1.webp
 │   │   │   ├── w07-d2-exercises-xp-ninja.code2.webp
 │   │   │   ├── w07-d2-exercises-xp-ninja.webp
+│   │   │   ├── w07-d2-exercises-xp.clip.webp
 │   │   │   ├── w07-d2-exercises-xp.code1.webp
 │   │   │   ├── w07-d2-exercises-xp.code2.webp
 │   │   │   ├── w07-d2-exercises-xp.webp
@@ -801,12 +917,15 @@ Indexed files: 4401
 │   │   │   ├── w07-d3-task-api2.webp
 │   │   │   ├── w07-d3-task-management-api.clip.webp
 │   │   │   ├── w07-d3-task-management-api.webp
+│   │   │   ├── w07-d4-exercises-xp-gold.clip.webp
 │   │   │   ├── w07-d4-exercises-xp-gold.code1.webp
 │   │   │   ├── w07-d4-exercises-xp-gold.code2.webp
 │   │   │   ├── w07-d4-exercises-xp-gold.webp
+│   │   │   ├── w07-d4-exercises-xp.clip.webp
 │   │   │   ├── w07-d4-exercises-xp.code1.webp
 │   │   │   ├── w07-d4-exercises-xp.code2.webp
 │   │   │   ├── w07-d4-exercises-xp.webp
+│   │   │   ├── w07-d4-landing-page-using-react.clip.webp
 │   │   │   ├── w07-d4-landing-page-using-react.code1.webp
 │   │   │   ├── w07-d4-landing-page-using-react.code2.webp
 │   │   │   ├── w07-d4-landing-page-using-react.webp
@@ -884,6 +1003,7 @@ Indexed files: 4401
 │   │   │   ├── w09-d4-exercises-xp-gold.webp
 │   │   │   ├── w09-d4-exercises-xp-ninja.clip.webp
 │   │   │   ├── w09-d4-exercises-xp-ninja.webp
+│   │   │   ├── w09-d4-exercises-xp.clip.webp
 │   │   │   ├── w09-d4-exercises-xp.code1.webp
 │   │   │   ├── w09-d4-exercises-xp.code2.webp
 │   │   │   ├── w09-d4-exercises-xp.webp
@@ -919,6 +1039,7 @@ Indexed files: 4401
 │   │   │   ├── w10-d2-recipe-book-app.webp
 │   │   │   ├── w10-d3-exercises-xp.clip.webp
 │   │   │   ├── w10-d3-exercises-xp.webp
+│   │   │   ├── w10-d4-advanced-functionalities.clip.webp
 │   │   │   ├── w10-d4-advanced-functionalities.code1.webp
 │   │   │   ├── w10-d4-advanced-functionalities.code2.webp
 │   │   │   ├── w10-d4-advanced-functionalities.webp
@@ -934,9 +1055,11 @@ Indexed files: 4401
 │   │   │   ├── w12-d5-demo-day-presentation.webp
 │   │   │   ├── w13-d1-avengers.clip.webp
 │   │   │   ├── w13-d1-avengers.webp
+│   │   │   ├── w13-d1-landing-page.clip.webp
 │   │   │   ├── w13-d1-landing-page.code1.webp
 │   │   │   ├── w13-d1-landing-page.code2.webp
 │   │   │   ├── w13-d1-landing-page.webp
+│   │   │   ├── w13-d2-command-line.clip.webp
 │   │   │   ├── w13-d2-command-line.code1.webp
 │   │   │   ├── w13-d2-command-line.code2.webp
 │   │   │   ├── w13-d2-command-line.webp
@@ -946,6 +1069,7 @@ Indexed files: 4401
 │   │   │   ├── w13-d2-media-queries.webp
 │   │   │   ├── w13-d2-shopping-website.clip.webp
 │   │   │   ├── w13-d2-shopping-website.webp
+│   │   │   ├── w13-d3-css-layout.clip.webp
 │   │   │   ├── w13-d3-css-layout.code1.webp
 │   │   │   ├── w13-d3-css-layout.code2.webp
 │   │   │   ├── w13-d3-css-layout.webp
@@ -955,6 +1079,7 @@ Indexed files: 4401
 │   │   │   ├── w13-d3-css-pattern.code1.webp
 │   │   │   ├── w13-d3-css-pattern.code2.webp
 │   │   │   ├── w13-d3-css-pattern.webp
+│   │   │   ├── w13-d3-my-cv.clip.webp
 │   │   │   ├── w13-d3-my-cv.code1.webp
 │   │   │   ├── w13-d3-my-cv.code2.webp
 │   │   │   ├── w13-d3-my-cv.webp
@@ -962,9 +1087,11 @@ Indexed files: 4401
 │   │   │   ├── w13-d3-three-landing-pages.webp
 │   │   │   ├── w13-d4-recreate-landing-page-2.clip.webp
 │   │   │   ├── w13-d4-recreate-landing-page-2.webp
+│   │   │   ├── w13-d4-recreate-landing-page.clip.webp
 │   │   │   ├── w13-d4-recreate-landing-page.code1.webp
 │   │   │   ├── w13-d4-recreate-landing-page.code2.webp
 │   │   │   ├── w13-d4-recreate-landing-page.webp
+│   │   │   ├── w13-d4-startup-landing-page.clip.webp
 │   │   │   ├── w13-d4-startup-landing-page.code1.webp
 │   │   │   ├── w13-d4-startup-landing-page.code2.webp
 │   │   │   ├── w13-d4-startup-landing-page.webp
@@ -998,12 +1125,19 @@ Indexed files: 4401
 │   │   │   ├── w14-d8-balink-bookstore.webp
 │   │   │   ├── w14-d8-fs-sales-dashboard.clip.webp
 │   │   │   ├── w14-d8-fs-sales-dashboard.webp
+│   │   │   ├── w14-d8-junior-developer-assignment.clip.webp
 │   │   │   ├── w14-d8-junior-developer-assignment.code1.webp
 │   │   │   ├── w14-d8-junior-developer-assignment.code2.webp
 │   │   │   ├── w14-d8-junior-developer-assignment.webp
+│   │   │   ├── w14-d8-tikal-assignment.clip.webp
 │   │   │   ├── w14-d8-tikal-assignment.code1.webp
 │   │   │   ├── w14-d8-tikal-assignment.code2.webp
 │   │   │   └── w14-d8-tikal-assignment.webp
+│   │   ├── reel
+│   │   │   ├── chapters.json
+│   │   │   ├── exercises.mp4
+│   │   │   ├── exercises.webm
+│   │   │   └── poster.webp
 │   │   ├── vanilla
 │   │   │   ├── lab.css
 │   │   │   ├── lab.js
@@ -1023,12 +1157,15 @@ Indexed files: 4401
 │   │   ├── previews.js
 │   │   ├── project-links.css
 │   │   ├── reader.css
-│   │   └── reader.js
+│   │   ├── reader.js
+│   │   └── reel.js
 │   ├── readme
 │   │   ├── days
 │   │   │   └── week1-day1-python-foundations.svg
 │   │   ├── hero
 │   │   │   ├── course-journey.svg
+│   │   │   ├── exercise-reel-still.webp
+│   │   │   ├── exercise-reel.gif
 │   │   │   ├── footer-pulse.svg
 │   │   │   ├── readiness-live.svg
 │   │   │   ├── roadmap-horizon.svg
@@ -1578,6 +1715,7 @@ Indexed files: 4401
 │   │   ├── calculator.test.mjs
 │   │   ├── course_art.test.mjs
 │   │   ├── course_previews.test.mjs
+│   │   ├── course_reel.test.mjs
 │   │   ├── herolo_open_meteo.test.mjs
 │   │   ├── math_helpers.test.mjs
 │   │   ├── netlify_ignore.test.mjs
@@ -1698,7 +1836,11 @@ Indexed files: 4401
 │   │   ├── capture.mjs
 │   │   ├── package-lock.json
 │   │   ├── package.json
+│   │   ├── readme-shots.mjs
 │   │   ├── README.md
+│   │   ├── record.mjs
+│   │   ├── reel.html
+│   │   ├── reel.mjs
 │   │   └── source-frames.mjs
 │   ├── build_labs.mjs
 │   ├── build_lessons.py
