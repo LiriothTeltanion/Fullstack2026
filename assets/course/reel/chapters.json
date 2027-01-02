@@ -1,0 +1,86 @@
+[
+  {
+    "id": "w03-d5-mini-project-coloring-game",
+    "title": "Pixel art",
+    "technology": "JavaScript",
+    "meta": "Week 3, JavaScript",
+    "start": 0
+  },
+  {
+    "id": "w13-d4-recreate-landing-page-2",
+    "title": "Neon Nights",
+    "technology": "Bootstrap",
+    "meta": "Week 13, Bootstrap",
+    "start": 6.56
+  },
+  {
+    "id": "w09-d5-exercises-xp-ninja",
+    "title": "Kanban board",
+    "technology": "Redux",
+    "meta": "Week 9, Redux",
+    "start": 12.32
+  },
+  {
+    "id": "w07-d4-react-carousel",
+    "title": "Carousel",
+    "technology": "React",
+    "meta": "Week 7, React",
+    "start": 18.4
+  },
+  {
+    "id": "w01-d5-hangman",
+    "title": "Hangman",
+    "technology": "Python",
+    "meta": "Week 1, Python",
+    "start": 24.4
+  },
+  {
+    "id": "w13-d2-shopping-website",
+    "title": "Music shop",
+    "technology": "HTML and CSS",
+    "meta": "Week 13, HTML and CSS",
+    "start": 30.88
+  },
+  {
+    "id": "w03-remote-exercises-xp1-exercise-4-whack-a-mole",
+    "title": "Whack-a-mole",
+    "technology": "JavaScript",
+    "meta": "Week 3, JavaScript",
+    "start": 35.28
+  },
+  {
+    "id": "w08-d1-exercises-xp-ninja",
+    "title": "Compass clock",
+    "technology": "React",
+    "meta": "Week 8, React",
+    "start": 41.2
+  },
+  {
+    "id": "w06-d3-items-and-orders",
+    "title": "Order totals",
+    "technology": "PostgreSQL",
+    "meta": "Week 6, PostgreSQL",
+    "start": 47.76
+  },
+  {
+    "id": "w08-d3-herolo-assignment",
+    "title": "Weather app",
+    "technology": "React",
+    "meta": "Week 8, React",
+    "start": 53.04
+  },
+  {
+    "id": "w07-d3-multiplayer-strategy",
+    "title": "Territory",
+    "technology": "Node.js",
+    "meta": "Week 7, Node.js",
+    "start": 58.48
+  },
+  {
+    "id": "w14-d7-meme-generator",
+    "title": "Meme generator",
+    "technology": "React",
+    "meta": "Week 14, React",
+    "start": 64.64
+  }
+]

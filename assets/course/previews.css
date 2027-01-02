@@ -24,6 +24,8 @@
 .preview[data-state="exploring"] > img:first-child {
   animation: preview-camera var(--preview-time) ease-in-out infinite;
 }
+/* Restart the timeline when a second recording replaces the first. */
+.preview[data-state="original"]::before { animation-name: preview-tour-sweep; }
 /* Source images retain the whole screenshot and are never represented as live interactions. */
 .preview .story-slide {
   position: absolute; inset: 0; object-fit: contain; object-position: center;
