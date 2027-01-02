@@ -21,9 +21,15 @@ I wrote these exercises, mini-projects and tests during fourteen weeks of full-s
 
 <p align="center">
   <picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/readme/lessons/fibonacci-material-ii-still.svg">
+  <img src="assets/readme/lessons/fibonacci-material-ii.svg" width="100%" alt="Fibonacci. Engraved illuminated squares and a spiral illustrating 1, 1, 2, 3, 5 and 8.">
+</picture>
+<br><sub>Material Studio II · 2027-01-02 · original artwork retained below</sub><br>
+<picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/readme/lessons/fibonacci-still.svg">
     <img src="assets/readme/lessons/fibonacci.svg" width="100%" alt="A spiral connects squares with sides 1, 1, 2, 3, 5 and 8. The first seven Fibonacci numbers end in 8.">
   </picture>
+<br><sub>Edition I · 2027-01-02 · visible historical artwork</sub>
 </p>
 
 ## Three exercises you can run in a browser
@@ -94,9 +100,15 @@ Recorded on the live site on 27 December 2026.
 
 <p align="center">
   <picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/readme/lessons/grid-material-ii-still.svg">
+  <img src="assets/readme/lessons/grid-material-ii.svg" width="100%" alt="Pixel grid. A hardware matrix with 256 cells forms a pixel rocket.">
+</picture>
+<br><sub>Material Studio II · 2027-01-02 · original artwork retained below</sub><br>
+<picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/readme/lessons/grid-still.svg">
     <img src="assets/readme/lessons/grid.svg" width="100%" alt="A pixel rocket on a vintage monitor. A 16 by 16 drawing grid contains 256 cells.">
   </picture>
+<br><sub>Edition I · 2027-01-02 · visible historical artwork</sub>
 </p>
 
 ## ✨ Overview
@@ -237,9 +249,15 @@ The [course map](.learning/course-map.yml) lists every week and day, and the [di
 
 <p align="center">
   <picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/readme/lessons/events-material-ii-still.svg">
+  <img src="assets/readme/lessons/events-material-ii.svg" width="100%" alt="Key events. Tapping J is illustrated by a keycap and stick hitting a snare.">
+</picture>
+<br><sub>Material Studio II · 2027-01-02 · original artwork retained below</sub><br>
+<picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/readme/lessons/events-still.svg">
     <img src="assets/readme/lessons/events.svg" width="100%" alt="The drum pad maps the J key to a snare hit. A signal runs from the key to a red snare drum.">
   </picture>
+<br><sub>Edition I · 2027-01-02 · visible historical artwork</sub>
 </p>
 
 ## Two JavaScript exercises to try
@@ -262,9 +280,15 @@ Captured on 21 December 2026 from the public Render frontends. The forecast refl
 
 <p align="center">
   <picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/readme/lessons/orders-material-ii-still.svg">
+  <img src="assets/readme/lessons/orders-material-ii.svg" width="100%" alt="Order totals. Two receipts, a data cylinder, six-string guitar neck and a capo illustrate 2 × 35 + 49.90 = 119.90.">
+</picture>
+<br><sub>Material Studio II · 2027-01-02 · original artwork retained below</sub><br>
+<picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/readme/lessons/orders-still.svg">
     <img src="assets/readme/lessons/orders.svg" width="100%" alt="A six-string guitar with a capo illustrates the SQL order: two string sets at 35 plus a capo at 49.90 total 119.90.">
   </picture>
+<br><sub>Edition I · 2027-01-02 · visible historical artwork</sub>
 </p>
 
 ## 🌟 Project highlights
@@ -345,9 +369,15 @@ The browser labs use temporary accounts, in-memory stores, local request dispatc
 
 <p align="center">
   <picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/readme/lessons/local-material-ii-still.svg">
+  <img src="assets/readme/lessons/local-material-ii.svg" width="100%" alt="Local server. A desktop monitor shows npm run dev and localhost:8000.">
+</picture>
+<br><sub>Material Studio II · 2027-01-02 · original artwork retained below</sub><br>
+<picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/readme/lessons/local-still.svg">
     <img src="assets/readme/lessons/local.svg" width="100%" alt="A laptop terminal runs npm run dev to serve the demo site locally on port 8000. A signal travels to a stack of servers.">
   </picture>
+<br><sub>Edition I · 2027-01-02 · visible historical artwork</sub>
 </p>
 
 ## ⚡ Quick start
@@ -379,9 +409,15 @@ To log the next exercise in my own words, I use the small intake tool (`npm run 
 
 <p align="center">
   <picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/readme/lessons/precision-material-ii-still.svg">
+  <img src="assets/readme/lessons/precision-material-ii.svg" width="100%" alt="Precision. The display of a physical calculator shows 0.3 for 0.1 + 0.2.">
+</picture>
+<br><sub>Material Studio II · 2027-01-02 · original artwork retained below</sub><br>
+<picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/readme/lessons/precision-still.svg">
     <img src="assets/readme/lessons/precision.svg" width="100%" alt="The React calculator displays 0.3 for 0.1 plus 0.2. This is a tested display result, not raw JavaScript addition.">
   </picture>
+<br><sub>Edition I · 2027-01-02 · visible historical artwork</sub>
 </p>
 
 ## 🧪 Quality and testing
@@ -462,9 +498,15 @@ Conventions: folder names stay ASCII PascalCase (icons live only in display titl
 
 <p align="center">
   <picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/readme/lessons/direction-material-ii-still.svg">
+  <img src="assets/readme/lessons/direction-material-ii.svg" width="100%" alt="Reading order. A leather-bound book illustrates Spanish libro on the left and Hebrew sefer on the right.">
+</picture>
+<br><sub>Material Studio II · 2027-01-02 · original artwork retained below</sub><br>
+<picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/readme/lessons/direction-still.svg">
     <img src="assets/readme/lessons/direction.svg" width="100%" alt="An open book pairs Spanish libro with Hebrew sefer. Spanish runs left to right, Hebrew right to left.">
   </picture>
+<br><sub>Edition I · 2027-01-02 · visible historical artwork</sub>
 </p>
 
 ## 🌍 Multilingual summary

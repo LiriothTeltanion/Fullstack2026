@@ -6,11 +6,11 @@
 - `exercise_catalog_metadata.csv` — versioned structural labels and review-entry hints; semantic titles/goals/technologies are derived conservatively and do not prove runtime or assignment correctness.
 - `exercise_catalog.csv` — machine-readable canonical path catalog.
 - `file_inventory.csv` — indexed-blob inventory (self-entry intentionally excluded to avoid a recursive hash).
-- `tree.txt` — exact-case tree for 4695 Git-indexed files.
+- `tree.txt` — exact-case tree for 4709 Git-indexed files.
 - `rename_plan.csv` — unapproved later-wave proposals only.
 - `catalog_manifest.json` — generation date, base HEAD, and stable source-index fingerprint.
 
-Generation basis: HEAD `67e63cbd73117ea28250f3fb415f0da17ac59bab` plus the staged source index fingerprint `sha256:f0f83a3717ca875cbae642bc48e6d61b3a90e021409efb12c6e9576d35c8e8f1`.
+Generation basis: HEAD `e75ffeb3226530c15ace17685da52a731be0de4a` plus the staged source index fingerprint `sha256:bb849fbe4d51873203ca1a05c2ec8403ffc932f250934447654b3312cb3c34c5`.
 
 Regenerate with `python tools/refresh_structure_catalogs.py --repo . --write`; verify drift with `python tools/refresh_structure_catalogs.py --repo . --check`.
 

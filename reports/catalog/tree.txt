@@ -1,8 +1,8 @@
 Fullstack2026 canonical Git-index tree
 Regenerated: 2027-01-02
-Base HEAD: 67e63cbd73117ea28250f3fb415f0da17ac59bab
-Source-index SHA-256 (generated outputs excluded): f0f83a3717ca875cbae642bc48e6d61b3a90e021409efb12c6e9576d35c8e8f1
-Indexed files: 4695
+Base HEAD: e75ffeb3226530c15ace17685da52a731be0de4a
+Source-index SHA-256 (generated outputs excluded): bb849fbe4d51873203ca1a05c2ec8403ffc932f250934447654b3312cb3c34c5
+Indexed files: 4709
 
 .
 ├── .github
@@ -1316,18 +1316,32 @@ Indexed files: 4695
 │   │   │   ├── six-weeks-journey.svg
 │   │   │   └── stack-galaxy.svg
 │   │   ├── lessons
+│   │   │   ├── direction-material-ii-still.svg
+│   │   │   ├── direction-material-ii.svg
 │   │   │   ├── direction-still.svg
 │   │   │   ├── direction.svg
+│   │   │   ├── events-material-ii-still.svg
+│   │   │   ├── events-material-ii.svg
 │   │   │   ├── events-still.svg
 │   │   │   ├── events.svg
+│   │   │   ├── fibonacci-material-ii-still.svg
+│   │   │   ├── fibonacci-material-ii.svg
 │   │   │   ├── fibonacci-still.svg
 │   │   │   ├── fibonacci.svg
+│   │   │   ├── grid-material-ii-still.svg
+│   │   │   ├── grid-material-ii.svg
 │   │   │   ├── grid-still.svg
 │   │   │   ├── grid.svg
+│   │   │   ├── local-material-ii-still.svg
+│   │   │   ├── local-material-ii.svg
 │   │   │   ├── local-still.svg
 │   │   │   ├── local.svg
+│   │   │   ├── orders-material-ii-still.svg
+│   │   │   ├── orders-material-ii.svg
 │   │   │   ├── orders-still.svg
 │   │   │   ├── orders.svg
+│   │   │   ├── precision-material-ii-still.svg
+│   │   │   ├── precision-material-ii.svg
 │   │   │   ├── precision-still.svg
 │   │   │   └── precision.svg
 │   │   ├── progress

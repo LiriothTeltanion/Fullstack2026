@@ -6,7 +6,10 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from tools.validate_readme_visuals import LESSON_SVGS, validate, validate_lessons
+from tools.validate_readme_visuals import (
+    LESSON_SVGS, MATERIAL_LESSON_SVGS, MATERIAL_LESSON_BYTES, MATERIAL_LESSON_TOTAL_BYTES,
+    validate, validate_lessons,
+)
 
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -194,6 +197,34 @@ class ReadmeVisualTests(unittest.TestCase):
             validate_lessons(ROOT, broken, assets, list(LESSON_SVGS), problems)
             self.assertIn("lesson needs a visible static/motion picture pair: " + example, problems)
 
+    def test_material_lesson_contract_preserves_named_history_and_exact_pairs(self):
+        manifest = json.loads((ROOT / "assets/readme/visual_manifest.json").read_text(encoding="utf-8"))
+        assets = {entry["path"]: entry for entry in manifest["assets"]}
+        readme = (ROOT / "README.md").read_text(encoding="utf-8")
+        self.assertEqual(manifest["policy"]["material_section_animation_limit"], 7)
+        self.assertEqual(len(MATERIAL_LESSON_SVGS), 7)
+        self.assertFalse(LESSON_SVGS.intersection(MATERIAL_LESSON_SVGS))
+        for paths, cap in ((LESSON_SVGS, 12_000), (MATERIAL_LESSON_SVGS, MATERIAL_LESSON_BYTES)):
+            problems = []
+            validate_lessons(ROOT, readme, assets, list(paths), problems, paths=paths, max_bytes=cap)
+            self.assertEqual(problems, [])
+        target = "assets/readme/lessons/grid-material-ii.svg"
+        for broken in (
+            readme.replace("grid-material-ii-still.svg", "orders-material-ii-still.svg"),
+            f"<details>{readme}</details>",
+            readme.replace('media="(prefers-reduced-motion: reduce)"', 'media="screen"'),
+        ):
+            problems = []
+            validate_lessons(
+                ROOT, broken, assets, list(MATERIAL_LESSON_SVGS), problems,
+                paths=MATERIAL_LESSON_SVGS, max_bytes=MATERIAL_LESSON_BYTES,
+            )
+            self.assertIn("lesson needs a visible static/motion picture pair: " + target, problems)
+        self.assertLess(
+            sum((ROOT / f).stat().st_size for p in MATERIAL_LESSON_SVGS for f in (p, p.removesuffix(".svg") + "-still.svg")),
+            MATERIAL_LESSON_TOTAL_BYTES + 1,
+        )
+
     def test_an_unrelated_motion_file_is_not_exempt(self):
         with tempfile.TemporaryDirectory() as temp_dir:
             repo = Path(temp_dir)
@@ -208,6 +239,24 @@ class ReadmeVisualTests(unittest.TestCase):
             self._write_fixture_manifest(repo, asset)
             (repo / "README.md").write_text(
                 '<img src="assets/readme/lessons/unrelated.svg" alt="Evidence map">\n' * 2,
+                encoding="utf-8",
+            )
+            self.assertTrue(any("maximum is 1" in message for message in validate(repo)))
+
+    def test_an_unrelated_material_ii_motion_file_is_not_exempt(self):
+        with tempfile.TemporaryDirectory() as temp_dir:
+            repo = Path(temp_dir)
+            asset = repo / "assets/readme/lessons/unrelated-material-ii.svg"
+            asset.parent.mkdir(parents=True)
+            asset.write_text(
+                '<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" '
+                'viewBox="0 0 1200 440"><title>Test</title><desc>Test</desc>'
+                '<style>/* prefers-reduced-motion */ .dot { animation: move 1s; }</style></svg>',
+                encoding="utf-8",
+            )
+            self._write_fixture_manifest(repo, asset)
+            (repo / "README.md").write_text(
+                '<img src="assets/readme/lessons/unrelated-material-ii.svg" alt="Evidence map">\n' * 2,
                 encoding="utf-8",
             )
             self.assertTrue(any("maximum is 1" in message for message in validate(repo)))

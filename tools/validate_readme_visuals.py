@@ -172,6 +172,13 @@ def validate_svg(
 LESSON_NAMES = ("fibonacci", "grid", "events", "orders", "local", "precision", "direction")
 LESSON_SVGS = frozenset(f"assets/readme/lessons/{name}.svg" for name in LESSON_NAMES)
 LESSON_BYTES = 12_000
+# The new edition has seven exact named pairs. It never exempts other paths or
+# changes the original budget. Material illustrations have their own bounded cost.
+MATERIAL_LESSON_SVGS = frozenset(
+    f"assets/readme/lessons/{name}-material-ii.svg" for name in LESSON_NAMES
+)
+MATERIAL_LESSON_BYTES = 72_000
+MATERIAL_LESSON_TOTAL_BYTES = 390_000
 
 
 def validate_lessons(
@@ -180,11 +187,14 @@ def validate_lessons(
     assets: dict[str, dict[str, object]],
     animations: list[str],
     problems: list[str],
+    *,
+    paths: frozenset[str] = LESSON_SVGS,
+    max_bytes: int = LESSON_BYTES,
 ) -> None:
     """Each visible section lesson needs one complete, lightweight static alternative."""
     visible = re.sub(r"<details\b.*?</details>|<!--.*?-->", "", readme, flags=re.S | re.I)
     pairs = re.findall(r"<picture\b[^>]*>(.*?)</picture>", visible, flags=re.S | re.I)
-    for path in sorted(LESSON_SVGS):
+    for path in sorted(paths):
         still = path.removesuffix(".svg") + "-still.svg"
         if animations.count(path) != 1:
             problems.append(f"expected exactly one animated lesson: {path}")
@@ -200,8 +210,8 @@ def validate_lessons(
             if not entry or entry.get("motion_required") is not (relative == path):
                 problems.append(f"lesson manifest classification mismatch: {relative}")
             file = repo / relative
-            if not file.is_file() or file.stat().st_size > LESSON_BYTES:
-                problems.append(f"lesson missing or over {LESSON_BYTES} bytes: {relative}")
+            if not file.is_file() or file.stat().st_size > max_bytes:
+                problems.append(f"lesson missing or over {max_bytes} bytes: {relative}")
         if not (repo / still).is_file():
             continue
         if ANIMATION_RE.search((repo / still).read_text(encoding="utf-8")):
@@ -250,11 +260,39 @@ def validate(repo: Path) -> list[str]:
         elif entry.get("sha256") != sha256(path):
             problems.append(f"visual manifest hash drift: {relative}")
 
-    if "section_animation_limit" in manifest.get("policy", {}) or LESSON_SVGS.intersection(manifest_assets):
+    policy = manifest.get("policy", {})
+    material_active = (
+        "material_section_animation_limit" in policy
+        or bool(MATERIAL_LESSON_SVGS.intersection(manifest_assets))
+        or bool(MATERIAL_LESSON_SVGS.intersection(animated))
+    )
+    if "section_animation_limit" in policy or LESSON_SVGS.intersection(manifest_assets) or material_active:
         if manifest.get("policy", {}).get("section_animation_limit") != len(LESSON_SVGS):
             problems.append("section animation budget must match the named lessons")
         validate_lessons(repo, readme, manifest_assets, animated, problems)
-    ordinary = [path for path in animated if path not in LESSON_SVGS]
+    if material_active:
+        if policy.get("material_section_animation_limit") != len(MATERIAL_LESSON_SVGS):
+            problems.append("Material Studio II animation budget must match the seven named lessons")
+        validate_lessons(
+            repo, readme, manifest_assets, animated, problems,
+            paths=MATERIAL_LESSON_SVGS, max_bytes=MATERIAL_LESSON_BYTES,
+        )
+        material_bytes = 0
+        for relative in sorted(MATERIAL_LESSON_SVGS):
+            for name in (relative, relative.removesuffix(".svg") + "-still.svg"):
+                asset = repo / name
+                if asset.is_file():
+                    material_bytes += asset.stat().st_size
+                entry = manifest_assets.get(name, {})
+                if entry.get("dimensions") != "1000x280" or entry.get("view_box") != "0 0 1000 280":
+                    problems.append(f"Material Studio II plate must preserve its 1000x280 canvas: {name}")
+        if material_bytes > MATERIAL_LESSON_TOTAL_BYTES:
+            problems.append(f"Material Studio II plates exceed {MATERIAL_LESSON_TOTAL_BYTES} aggregate bytes")
+
+    ordinary = [
+        path for path in animated
+        if path not in LESSON_SVGS and path not in MATERIAL_LESSON_SVGS
+    ]
     if len(ordinary) > 1:
         problems.append(f"root README references {len(ordinary)} animated SVGs; maximum is 1: {ordinary}")
 
