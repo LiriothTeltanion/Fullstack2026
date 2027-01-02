@@ -10,11 +10,19 @@ does not reinterpret early work as production-ready code.
 
 - Gave each of the 277 exercises its own icon and a picture taken while it runs, on the showcase cards and in the source library. Exercises that move play a recorded clip on hover, on keyboard focus or in the middle of a phone screen. A "Moving previews" button and the reduced-motion setting stop the clips.
 - Added `tools/previews`, which takes those pictures and clips from the real demo pages.
+- Added a 70-second film of twelve exercises running, with the name and icon of each one. It is the main picture of the README and plays in the header of the showcase, where each icon jumps to its exercise.
+- Added an address to every showcase card, such as `#w08-d4-calculator`, that opens the main screen with that card highlighted.
 - Added English, Spanish and Hebrew project links and Linktree to the README, exercise showcase and source library footers.
 - Linked three browser exercises to their source and expected results in the README. Added direct Spanish and Hebrew navigation and checks against the demo registry.
 - Added a runnable entry point for each of the 277 exercise folders, including 65 Python labs, 75 web labs, 88 React and TypeScript clients, and 49 database, Node and capstone activities.
 - Connected the source reader to the matching demo, including nested files. Preserved original pages and the ten inline previews.
 - Added a build-time coverage check and a test for missing, duplicate or mismatched demo links.
+
+### Changed
+
+- Recorded the previews again in real time, with the mouse pointer, typing and smooth movement. Text exercises now show the input being typed, the click on Run and the output appearing. Their source code follows.
+- Every exercise link in the README opens the main screen at that exercise.
+- Took the README pictures of the site again with the new icons and previews.
 
 ### Fixed
 

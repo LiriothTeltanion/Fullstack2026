@@ -1,5 +1,6 @@
 """The source reader and showcase must never lose a working lab registration."""
 import json
+import re
 import subprocess
 import sys
 import unittest
@@ -33,8 +34,11 @@ class CourseDemoTests(unittest.TestCase):
                 self.assertIn('hreflang="he" dir="rtl"', footer)
 
     def test_readme_examples_follow_the_demo_registry(self):
-        """A renumbered React bundle can still return 200 for a different exercise."""
+        """Every exercise link opens the main screen, at the card of that same exercise."""
+        main = "https://kevincusnir.com/fullstack2026"
         registry = json.loads((ROOT / "assets/course/demos.json").read_text(encoding="utf-8"))
+        art = json.loads((ROOT / "assets/course/art.json").read_text(encoding="utf-8"))
+        showcase = (ROOT / "index.html").read_text(encoding="utf-8")
         readme = (ROOT / "README.md").read_text(encoding="utf-8")
         intro = readme.split("## At a glance", 1)[0]
         spanish, hebrew = readme.split('<a id="es"></a>', 1)[1].split('<a id="he"></a>', 1)
@@ -45,11 +49,24 @@ class CourseDemoTests(unittest.TestCase):
             ("Week8React/Day4MiniProject/DailyChallenge/Calculator", "src/utils/calculate.js"),
         ):
             with self.subTest(folder=folder):
-                link = f"](https://kevin-fullstack2026.vercel.app/{registry[folder]['href']})"
+                anchor = art[folder]["id"]
+                card = showcase.split(f' id="{anchor}"', 1)[1].split("</article>", 1)[0]
+                self.assertIn(f'href="{registry[folder]["href"]}"', card)
+                link = f"]({main}#{anchor})"
                 for section in (intro, spanish, hebrew):
                     self.assertIn(link, section)
                 self.assertIn(f"]({folder}/{source})", intro)
                 self.assertTrue((ROOT / folder / source).is_file())
+
+    def test_readme_opens_the_showcase_only_through_its_main_screen(self):
+        ids = {entry["id"] for entry in json.loads(
+            (ROOT / "assets/course/art.json").read_text(encoding="utf-8")).values()}
+        for guide in ("README.md", "tools/live-labs/README.md"):
+            text = (ROOT / guide).read_text(encoding="utf-8")
+            deep = re.findall(r"https://kevin-fullstack2026\.vercel\.app/[^)\s\"]+", text)
+            self.assertEqual(deep, [], guide)
+            for anchor in re.findall(r"https://kevincusnir\.com/fullstack2026#([^)\s\"]+)", text):
+                self.assertIn(anchor, ids, guide)
 
     def test_readme_shortcuts_keep_primary_and_alternate_hosts_distinct(self):
         readme = (ROOT / "README.md").read_text(encoding="utf-8")

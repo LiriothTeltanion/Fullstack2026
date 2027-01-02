@@ -1,4 +1,4 @@
-/* Exercise previews: the original still, plus a recorded clip or a real screenshot tour. */
+/* Exercise previews: the original still, plus its recording and, for text results, its source code. */
 .preview { position: relative; display: block; aspect-ratio: 16 / 10; overflow: hidden; background: #081526; }
 .preview img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: left top; }
 .preview .clip { position: absolute; inset: 0; }
@@ -30,7 +30,8 @@
   opacity: 0; background: #081526; transition: opacity .65s ease; pointer-events: none;
 }
 .preview .story-slide.is-visible { opacity: 1; }
-.preview[data-tour]::before { animation-name: preview-tour-sweep; }
+/* Another animation name starts the progress line again when the source follows the recording. */
+.preview[data-tour]::before, .preview[data-state="reading"]::before { animation-name: preview-tour-sweep; }
 .preview[data-tour] > img:first-child { animation: preview-camera var(--story-step, 6s) ease-in-out infinite; }
 @keyframes preview-tour-sweep { from { transform: scaleX(0); } to { transform: scaleX(1); } }
 @keyframes preview-sweep { from { transform: scaleX(0); } to { transform: scaleX(1); } }

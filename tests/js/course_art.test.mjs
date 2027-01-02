@@ -28,12 +28,13 @@ test('every exercise has its own drawing, never a shared or unsafe one', () => {
 test('every exercise has its own picture with a specific description', () => {
   const stills = new Set();
   for (const folder of demos) {
-    const { id, subject, alt, clip } = art[folder];
+    const { id, subject, alt, clip, source } = art[folder];
     const still = webp(id + '.webp');
     assert.ok(still.length < 60_000, `${folder}: the still weighs ${still.length} bytes`);
     stills.add(still.toString('base64'));
     assert.ok(subject.length > 3 && !/^Exercises? XP/.test(subject), folder);
     assert.ok(alt.length >= 50 && alt.length <= 140 && /[.!]$/.test(alt), `${folder}: ${alt}`);
+    assert.ok(clip || source, folder + ': nothing moves in this preview');
     if (clip) {
       const moving = webp(id + '.clip.webp');
       checkTimeline(moving, folder);
@@ -83,7 +84,7 @@ function stillContent(bytes, name) {
   return image;
 }
 
-test('every screenshot-only exercise has two unique, lightweight source windows', () => {
+test('every exercise marked with source code has two unique, lightweight windows of it', () => {
   const fingerprints = new Set();
   for (const folder of demos) {
     const id = art[folder].id;
@@ -92,8 +93,8 @@ test('every screenshot-only exercise has two unique, lightweight source windows'
   assert.equal(fingerprints.size, demos.length);
   let sourceShots = 0;
   for (const folder of demos) {
-    const { id, clip } = art[folder];
-    if (clip) continue;
+    const { id, source } = art[folder];
+    if (!source) continue;
     for (const suffix of ['code1', 'code2']) {
       const name = id + '.' + suffix + '.webp';
       const bytes = webp(name);
@@ -106,14 +107,16 @@ test('every screenshot-only exercise has two unique, lightweight source windows'
       sourceShots++;
     }
   }
-  assert.equal(sourceShots, 2 * demos.filter(folder => !art[folder].clip).length);
+  assert.equal(sourceShots, 2 * demos.filter(folder => art[folder].source).length);
+  assert.ok(sourceShots >= 2 * 133);
 });
 
 test('there are no leftover pictures from renamed or removed exercises', () => {
   const ids = Object.values(art);
   const icons = ids.map(({ id }) => id + '.svg');
-  const previews = ids.flatMap(({ id, clip }) => [id + '.webp',
-    ...(clip ? [id + '.clip.webp'] : [id + '.code1.webp', id + '.code2.webp'])]);
+  const previews = ids.flatMap(({ id, clip, source }) => [id + '.webp',
+    ...(clip ? [id + '.clip.webp'] : []),
+    ...(source ? [id + '.code1.webp', id + '.code2.webp'] : [])]);
   const files = folder => readdirSync(new URL(folder, root)).filter(name => name !== 'README.md');
   assert.deepEqual(files('icons/').sort(), icons.sort());
   assert.deepEqual(files('previews/').sort(), previews.sort());

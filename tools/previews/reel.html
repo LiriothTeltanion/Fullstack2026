@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Exercise reel</title>
+    <style>
+      * {
+        box-sizing: border-box;
+        margin: 0;
+      }
+      body {
+        width: 1200px;
+        height: 640px;
+        overflow: hidden;
+        color: #f2f8ff;
+        font-family: Inter, "Segoe UI", system-ui, sans-serif;
+        background:
+          radial-gradient(780px 460px at 72% 30%, #17609a59, transparent 72%),
+          linear-gradient(#1a365a3d 1px, transparent 1px) 0 0 / 40px 40px,
+          linear-gradient(90deg, #1a365a3d 1px, transparent 1px) 0 0 / 40px 40px,
+          #071426;
+      }
+      canvas {
+        display: block;
+      }
+      .about {
+        position: absolute;
+        left: 44px;
+        top: 42px;
+        width: 350px;
+      }
+      h1 {
+        font-size: 45px;
+        line-height: 1.1;
+        letter-spacing: -0.045em;
+        font-weight: 800;
+        width: max-content;
+        background: linear-gradient(95deg, #b9ecff, #63a9ff 62%, #7ee6d0);
+        background-clip: text;
+        color: transparent;
+        padding: 0 6px 4px 0;
+      }
+      .about p {
+        margin-top: 8px;
+        font-size: 19px;
+        line-height: 1.45;
+        color: #b9d0e8;
+      }
+      .now {
+        position: absolute;
+        left: 44px;
+        top: 232px;
+        width: 350px;
+      }
+      .now img {
+        display: block;
+        width: 118px;
+        height: 118px;
+        filter: drop-shadow(0 10px 18px #0207108c);
+      }
+      .now h2 {
+        margin-top: 20px;
+        font-size: 32px;
+        line-height: 1.15;
+        letter-spacing: -0.025em;
+        font-weight: 750;
+      }
+      .now p {
+        margin-top: 7px;
+        font-size: 20px;
+        color: #86e2f4;
+        font-weight: 550;
+      }
+      .screen {
+        position: absolute;
+        left: 432px;
+        top: 42px;
+        width: 724px;
+        height: 453px;
+        border-radius: 18px;
+        overflow: hidden;
+        background: #050d1a;
+        box-shadow:
+          0 0 0 2px #5fa8d6,
+          0 22px 54px #000914b8;
+      }
+      .screen canvas {
+        width: 724px;
+        height: 453px;
+      }
+      ol {
+        position: absolute;
+        left: 44px;
+        top: 532px;
+        width: 1112px;
+        padding: 0;
+        list-style: none;
+        display: flex;
+        justify-content: space-between;
+      }
+      li {
+        position: relative;
+        width: 62px;
+        height: 84px;
+      }
+      li img {
+        width: 62px;
+        height: 62px;
+        display: block;
+        opacity: 0.55;
+      }
+      li i {
+        position: absolute;
+        left: 0;
+        bottom: 6px;
+        width: 62px;
+        height: 5px;
+        border-radius: 3px;
+        background: #24486b;
+        overflow: hidden;
+      }
+      li i::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        border-radius: 3px;
+        transform-origin: left;
+        transform: scaleX(var(--done, 0));
+        background: linear-gradient(90deg, #63a9ff, #7ee6d0);
+      }
+      .only-screen {
+        width: 1120px;
+        height: 700px;
+      }
+      .only-screen > :not(.screen) {
+        display: none;
+      }
+      .only-screen .screen {
+        inset: 0;
+        width: 1120px;
+        height: 700px;
+        border-radius: 0;
+        box-shadow: none;
+      }
+      .only-screen canvas {
+        width: 1120px;
+        height: 700px;
+      }
+    </style>
+  </head>
+  <body>
+    <section class="about">
+      <h1>Fullstack2026</h1>
+      <p>277 exercises by Kevin Cusnir.<br />Each one has a demo to try.</p>
+    </section>
+    <section class="now">
+      <img alt="" id="icon" />
+      <h2 id="title"></h2>
+      <p id="meta"></p>
+    </section>
+    <div class="screen"><canvas width="1120" height="700" id="screen"></canvas></div>
+    <ol id="strip"></ol>
+    <script>
+      // `reel.mjs` calls `setup` once and then `render` for every picture of the film.
+      const SLIDE = 420;
+      const $ = id => document.getElementById(id);
+      const brush = $("screen").getContext("2d");
+      const ease = part => part * part * (3 - 2 * part);
+      const pictures = new Map();
+      let scenes, total;
+
+      function picture(address) {
+        if (!pictures.has(address)) {
+          const image = new Image();
+          image.src = address;
+          pictures.set(
+            address,
+            image.decode().then(() => image)
+          );
+          if (pictures.size > 24) pictures.delete(pictures.keys().next().value);
+        }
+        return pictures.get(address);
+      }
+
+      /** The filmed picture that is on screen `at` milliseconds into a scene. */
+      function filmed(scene, at) {
+        let time = 0;
+        for (const [index, delay] of scene.delays.entries()) {
+          time += delay;
+          if (at < time) return picture(`${scene.frames}/${index}.png`);
+        }
+        return picture(`${scene.frames}/${scene.delays.length - 1}.png`);
+      }
+
+      window.setup = async list => {
+        scenes = list;
+        total = 0;
+        for (const scene of scenes) {
+          scene.start = total;
+          total += scene.length;
+          const item = document.createElement("li");
+          item.innerHTML = `<img alt="" src="${scene.icon}"><i></i>`;
+          $("strip").append(item);
+        }
+        await Promise.all(
+          [...document.images].filter(image => image.src).map(image => image.decode())
+        );
+        await document.fonts.ready;
+        return total;
+      };
+
+      window.render = async at => {
+        const index = scenes.findLastIndex(scene => scene.start <= at);
+        const scene = scenes[index];
+        const before = scenes.at(index - 1);
+        const time = at - scene.start;
+        const part = ease(Math.min(1, time / SLIDE));
+        // Both pictures travel, the old one slower, so the new one seems to slide over it.
+        brush.globalAlpha = 1;
+        if (part < 1) {
+          brush.drawImage(await filmed(before, Infinity), -part * 340, 0, 1120, 700);
+          brush.globalAlpha = part * 0.55;
+          brush.fillStyle = "#040b16";
+          brush.fillRect(0, 0, 1120, 700);
+          brush.globalAlpha = 1;
+        }
+        brush.drawImage(await filmed(scene, time - SLIDE / 2), (1 - part) * 1120, 0, 1120, 700);
+
+        const shown = part < 0.5 ? before : scene;
+        if ($("title").textContent !== shown.title) {
+          $("icon").src = shown.icon;
+          await $("icon").decode();
+          $("title").textContent = shown.title;
+          $("meta").textContent = shown.meta;
+        }
+        const now = document.querySelector(".now");
+        now.style.opacity = Math.abs(part - 0.5) * 2;
+        now.style.transform = `translateX(${(part < 0.5 ? -part : 1 - part) * 44}px)`;
+        for (const [place, item] of [...$("strip").children].entries()) {
+          const active =
+            place === index ? part : scenes.at(index - 1) === scenes[place] ? 1 - part : 0;
+          const icon = item.firstChild;
+          icon.style.opacity = 0.55 + active * 0.45;
+          icon.style.transform = `translateY(${-active * 8}px) scale(${1 + active * 0.14})`;
+          const done = place === index ? time / scene.length : 0;
+          item.lastChild.style.setProperty("--done", done);
+        }
+      };
+    </script>
+  </body>
+</html>
