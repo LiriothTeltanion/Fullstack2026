@@ -2,8 +2,8 @@
   "schema_version": 2,
   "generated_on": "2027-01-02",
   "generator": "tools/refresh_structure_catalogs.py",
-  "base_head": "27c77d31b96ea5a523aeb4db1ac1e2840df033b1",
-  "source_index_sha256": "21fd5ca3398d1be5ee46cfb9bdf10bbf6c9276460c9f06365ad3ef270d69c5b7",
+  "base_head": "e75ffeb3226530c15ace17685da52a731be0de4a",
+  "source_index_sha256": "bb849fbe4d51873203ca1a05c2ec8403ffc932f250934447654b3312cb3c34c5",
   "source_index_file_count": 4702,
   "fingerprint_excludes": [
     "reports/catalog/catalog_manifest.json",
