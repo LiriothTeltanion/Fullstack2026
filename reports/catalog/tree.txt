@@ -1,8 +1,8 @@
 Fullstack2026 canonical Git-index tree
 Regenerated: 2027-01-02
-Base HEAD: 763847c368d475076279f7c638b03608fa9c309d
-Source-index SHA-256 (generated outputs excluded): 713899bed9da24dcbea37044aa7963eeb5070afa77ee5ad5749805387b4ca929
-Indexed files: 4681
+Base HEAD: 67e63cbd73117ea28250f3fb415f0da17ac59bab
+Source-index SHA-256 (generated outputs excluded): f0f83a3717ca875cbae642bc48e6d61b3a90e021409efb12c6e9576d35c8e8f1
+Indexed files: 4695
 
 .
 ├── .github
@@ -1315,6 +1315,21 @@ Indexed files: 4681
 │   │   │   ├── root-banner.svg
 │   │   │   ├── six-weeks-journey.svg
 │   │   │   └── stack-galaxy.svg
+│   │   ├── lessons
+│   │   │   ├── direction-still.svg
+│   │   │   ├── direction.svg
+│   │   │   ├── events-still.svg
+│   │   │   ├── events.svg
+│   │   │   ├── fibonacci-still.svg
+│   │   │   ├── fibonacci.svg
+│   │   │   ├── grid-still.svg
+│   │   │   ├── grid.svg
+│   │   │   ├── local-still.svg
+│   │   │   ├── local.svg
+│   │   │   ├── orders-still.svg
+│   │   │   ├── orders.svg
+│   │   │   ├── precision-still.svg
+│   │   │   └── precision.svg
 │   │   ├── progress
 │   │   │   ├── actors-deac7f3275.svg
 │   │   │   ├── advanced-algorithm-911e3731b7.svg

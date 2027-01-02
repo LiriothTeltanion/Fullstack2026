@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="240" viewBox="0 0 1000 240" role="img" aria-labelledby="title desc">
+<title id="title">Key events</title>
+<desc id="desc">The drum pad maps the J key to a snare hit. A signal runs from the key to a red snare drum.</desc>
+
+<defs>
+<linearGradient id="metal" x2="1" y2="0"><stop offset="0" stop-color="#263a4d"/><stop offset="0.167" stop-color="#d2e7ed"/><stop offset="0.333" stop-color="#617789"/><stop offset="0.5" stop-color="#30404f"/><stop offset="0.667" stop-color="#a7c8d2"/><stop offset="0.833" stop-color="#e2f9ff"/><stop offset="1" stop-color="#586671"/></linearGradient>
+<linearGradient id="gold" x2="0" y2="1"><stop offset="0" stop-color="#7c4219"/><stop offset="0.25" stop-color="#ffcb70"/><stop offset="0.5" stop-color="#fff1bb"/><stop offset="0.75" stop-color="#e79c48"/><stop offset="1" stop-color="#92461e"/></linearGradient>
+<linearGradient id="red" x2="1" y2="0"><stop offset="0" stop-color="#5a1022"/><stop offset="0.167" stop-color="#c72838"/><stop offset="0.333" stop-color="#ff7453"/><stop offset="0.5" stop-color="#ca2735"/><stop offset="0.667" stop-color="#7b1229"/><stop offset="0.833" stop-color="#e84a35"/><stop offset="1" stop-color="#7d1028"/></linearGradient><radialGradient id="skin" cx=".5" cy=".5" r=".50"><stop offset="0" stop-color="#fff5e0"/><stop offset="0.5" stop-color="#e4dad2"/><stop offset="1" stop-color="#afa29b"/></radialGradient>
+<linearGradient id="cap" x2="0" y2="1"><stop offset="0" stop-color="#ffc999"/><stop offset="0.5" stop-color="#ff8053"/><stop offset="1" stop-color="#e84d49"/></linearGradient>
+<linearGradient id="wall" x2="1" y2="0"><stop offset="0" stop-color="#071326"/><stop offset="0.5" stop-color="#34213a"/><stop offset="1" stop-color="#5e2632"/></linearGradient><radialGradient id="glow" cx=".5" cy=".5" r=".50"><stop offset="0" stop-color="#ffba87"/><stop offset="1" stop-color="#ffba87" stop-opacity="0"/></radialGradient><clipPath id="trim"><rect x="1" y="1" width="998" height="238" rx="21"/></clipPath><pattern id="grain" width="29" height="29" patternUnits="userSpaceOnUse">
+<path d="M0 29V0H29" stroke="#b6f3ff" opacity=".13" fill="none"/></pattern></defs>
+<g clip-path="url(#trim)">
+<rect x="0" y="0" width="1000" height="240" rx="0" fill="url(#wall)"/><rect x="464" y="0" width="536" height="240" rx="0" fill="url(#grain)"/><ellipse cx="769" cy="121" rx="311" ry="224" fill="url(#glow)" opacity=".23"/>
+<path d="M0 218Q340 248 585 191T1010 206V240H0Z" fill="#051020" opacity=".34"/>
+<path d="M0 222Q363 253 584 200T1010 210" fill="none" stroke="#ffba87" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".26"/>
+<path d="M45 45H70" fill="none" stroke="#ffba87" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="85" y="51" font-family="Consolas,Menlo,monospace" font-size="18" font-weight="700" fill="#ffba87" text-anchor="start" letter-spacing="2">03 / JAVASCRIPT</text>
+<text x="42" y="128" font-family="system-ui,Arial,sans-serif" font-size="57" font-weight="770" fill="#f4f9ff" text-anchor="start" letter-spacing="-1.8">Key events</text>
+<text x="45" y="190" font-size="32" font-family="Consolas,Menlo,monospace" font-weight="600" fill="#d2dfef">Press J <tspan fill="#ffba87">→ snare</tspan></text>
+<ellipse cx="735" cy="219" rx="228" ry="19" fill="#090d1d" opacity=".6"/>
+<path d="M899 63q65 55 4 100" fill="none" stroke="#ffd2b2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity=".28"/>
+<path d="M899 72q65 55 4 100" fill="none" stroke="#ffd2b2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity=".28"/>
+<path d="M899 81q65 55 4 100" fill="none" stroke="#ffd2b2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity=".28"/>
+<g transform="rotate(-2 777 125)">
+<path d="M632 92V175A144 41 0 0 0 920 175V92Z" fill="url(#red)"/>
+<path d="M631 171V183A145 41 0 0 0 921 183V171A145 41 0 0 1 631 171" fill="url(#metal)"/>
+<path d="M630 87V101A146 42 0 0 0 922 101V87A146 42 0 0 1 630 87" fill="url(#metal)"/><rect x="635" y="102" width="5" height="81" rx="1" fill="url(#metal)"/><rect x="631" y="123" width="14" height="44" rx="4" fill="url(#metal)"/><rect x="632" y="99" width="10" height="6" rx="1" fill="url(#metal)"/><rect x="633" y="179" width="9" height="8" rx="1" fill="url(#metal)"/><rect x="662" y="118" width="5" height="81" rx="1" fill="url(#metal)"/><rect x="658" y="139" width="14" height="44" rx="4" fill="url(#metal)"/><rect x="659" y="115" width="10" height="6" rx="1" fill="url(#metal)"/><rect x="660" y="195" width="9" height="8" rx="1" fill="url(#metal)"/><rect x="711" y="130" width="5" height="81" rx="1" fill="url(#metal)"/><rect x="707" y="151" width="14" height="44" rx="4" fill="url(#metal)"/><rect x="708" y="127" width="10" height="6" rx="1" fill="url(#metal)"/><rect x="709" y="207" width="9" height="8" rx="1" fill="url(#metal)"/><rect x="774" y="134" width="5" height="81" rx="1" fill="url(#metal)"/><rect x="770" y="155" width="14" height="44" rx="4" fill="url(#metal)"/><rect x="771" y="131" width="10" height="6" rx="1" fill="url(#metal)"/><rect x="772" y="211" width="9" height="8" rx="1" fill="url(#metal)"/><rect x="837" y="130" width="5" height="81" rx="1" fill="url(#metal)"/><rect x="833" y="151" width="14" height="44" rx="4" fill="url(#metal)"/><rect x="834" y="127" width="10" height="6" rx="1" fill="url(#metal)"/><rect x="835" y="207" width="9" height="8" rx="1" fill="url(#metal)"/><rect x="886" y="118" width="5" height="81" rx="1" fill="url(#metal)"/><rect x="882" y="139" width="14" height="44" rx="4" fill="url(#metal)"/><rect x="883" y="115" width="10" height="6" rx="1" fill="url(#metal)"/><rect x="884" y="195" width="9" height="8" rx="1" fill="url(#metal)"/><rect x="913" y="102" width="5" height="81" rx="1" fill="url(#metal)"/><rect x="909" y="123" width="14" height="44" rx="4" fill="url(#metal)"/><rect x="910" y="99" width="10" height="6" rx="1" fill="url(#metal)"/><rect x="911" y="179" width="9" height="8" rx="1" fill="url(#metal)"/><ellipse cx="776" cy="87" rx="147" ry="42" fill="url(#metal)"/><ellipse cx="776" cy="87" rx="139" ry="37" fill="#554854"/><ellipse cx="776" cy="89" rx="136" ry="33" fill="url(#skin)"/><ellipse cx="776" cy="88" rx="123" ry="29" fill="none" stroke="#c8b5a4" stroke-width="1.4"/><ellipse cx="806" cy="173" rx="18" ry="13" fill="url(#gold)"/><circle cx="806" cy="173" r="5" fill="#553132"/>
+<g transform="rotate(21 764 77)">
+<g transform="translate(764 77)">
+<path d="M-170 -8Q-182 -1 -170 6L-13 2L-4 0L-13 -3Z" fill="url(#gold)"/><ellipse cx="-3" cy="0" rx="7" ry="4" fill="url(#gold)"/></g></g>
+<g transform="rotate(-21 788 77)">
+<g transform="translate(788 77)">
+<g transform="scale(-1 1)">
+<path d="M-170 -8Q-182 -1 -170 6L-13 2L-4 0L-13 -3Z" fill="url(#gold)"/><ellipse cx="-3" cy="0" rx="7" ry="4" fill="url(#gold)"/></g></g></g></g>
+<g transform="rotate(-9 555 122)"><rect x="514" y="84" width="89" height="93" rx="14" fill="#552739"/><rect x="514" y="73" width="89" height="92" rx="14" fill="url(#cap)"/><rect x="519" y="77" width="79" height="79" rx="12" fill="#ffb489"/>
+<text x="556" y="135" font-family="Consolas,Menlo,monospace" font-size="56" font-weight="700" fill="#681a29" text-anchor="middle" >J</text></g>
+</g>
+<rect x="1" y="1" width="998" height="238" rx="21" fill="none" stroke="#ffba87" stroke-opacity=".4"/>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="240" viewBox="0 0 1000 240" role="img" aria-labelledby="title desc">
+<title id="title">Fibonacci</title>
+<desc id="desc">A spiral connects squares with sides 1, 1, 2, 3, 5 and 8. The first seven Fibonacci numbers end in 8.</desc>
+<style>@media (prefers-reduced-motion: reduce){.motion{display:none}}</style>
+<defs>
+<linearGradient id="gold" x2="0" y2="1"><stop offset="0" stop-color="#7c4219"/><stop offset="0.25" stop-color="#ffcb70"/><stop offset="0.5" stop-color="#fff1bb"/><stop offset="0.75" stop-color="#e79c48"/><stop offset="1" stop-color="#92461e"/></linearGradient>
+<linearGradient id="metal" x2="1" y2="0"><stop offset="0" stop-color="#263a4d"/><stop offset="0.167" stop-color="#d2e7ed"/><stop offset="0.333" stop-color="#617789"/><stop offset="0.5" stop-color="#30404f"/><stop offset="0.667" stop-color="#a7c8d2"/><stop offset="0.833" stop-color="#e2f9ff"/><stop offset="1" stop-color="#586671"/></linearGradient>
+<linearGradient id="slate" x2=".88" y2="1"><stop offset="0" stop-color="#143951"/><stop offset="1" stop-color="#092034"/></linearGradient>
+<linearGradient id="wood" x2="0" y2="1"><stop offset="0" stop-color="#a84d1f"/><stop offset="0.333" stop-color="#ffc06b"/><stop offset="0.667" stop-color="#f8a945"/><stop offset="1" stop-color="#9b3f18"/></linearGradient>
+<linearGradient id="wall" x2="1" y2="0"><stop offset="0" stop-color="#071326"/><stop offset="0.5" stop-color="#103444"/><stop offset="1" stop-color="#173648"/></linearGradient><radialGradient id="glow" cx=".5" cy=".5" r=".50"><stop offset="0" stop-color="#6ffbd8"/><stop offset="1" stop-color="#6ffbd8" stop-opacity="0"/></radialGradient><clipPath id="trim"><rect x="1" y="1" width="998" height="238" rx="21"/></clipPath><pattern id="grain" width="29" height="29" patternUnits="userSpaceOnUse">
+<path d="M0 29V0H29" stroke="#b6f3ff" opacity=".13" fill="none"/></pattern></defs>
+<g clip-path="url(#trim)">
+<rect x="0" y="0" width="1000" height="240" rx="0" fill="url(#wall)"/><rect x="464" y="0" width="536" height="240" rx="0" fill="url(#grain)"/><ellipse cx="769" cy="121" rx="311" ry="224" fill="url(#glow)" opacity=".23"/>
+<path d="M0 218Q340 248 585 191T1010 206V240H0Z" fill="#051020" opacity=".34"/>
+<path d="M0 222Q363 253 584 200T1010 210" fill="none" stroke="#6ffbd8" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".26"/>
+<path d="M45 45H70" fill="none" stroke="#6ffbd8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="85" y="51" font-family="Consolas,Menlo,monospace" font-size="18" font-weight="700" fill="#6ffbd8" text-anchor="start" letter-spacing="2">01 / PYTHON</text>
+<text x="42" y="128" font-family="system-ui,Arial,sans-serif" font-size="60" font-weight="770" fill="#f4f9ff" text-anchor="start" letter-spacing="-1.8">Fibonacci</text>
+<text x="45" y="190" font-size="32" font-family="Consolas,Menlo,monospace" font-weight="600" fill="#d2dfef">0  1  1  2  3  5 <tspan fill="#6ffbd8">8</tspan></text>
+<ellipse cx="752" cy="220" rx="240" ry="21" fill="#03101b" opacity=".56"/>
+<g transform="rotate(-3 700 118)"><rect x="543" y="13" width="319" height="216" rx="14" fill="#08131c"/><rect x="543" y="8" width="319" height="216" rx="14" fill="url(#gold)"/><rect x="546" y="11" width="313" height="210" rx="12" fill="url(#slate)"/><rect x="552" y="17" width="301" height="198" rx="9" fill="url(#grain)"/><circle cx="553" cy="18" r="3" fill="url(#gold)"/><circle cx="853" cy="18" r="3" fill="url(#gold)"/><circle cx="553" cy="214" r="3" fill="url(#gold)"/><circle cx="853" cy="214" r="3" fill="url(#gold)"/><rect x="560" y="28" width="176" height="176" rx="0" fill="#0d2d3c" stroke="#6ec5c4" stroke-width="1"/>
+<text x="650" y="161" font-family="Consolas,Menlo,monospace" font-size="18" font-weight="600" fill="#abcad1" text-anchor="middle" >8</text><rect x="736" y="28" width="110" height="110" rx="0" fill="#0d2d3c" stroke="#6ec5c4" stroke-width="1"/>
+<text x="776" y="90" font-family="Consolas,Menlo,monospace" font-size="18" font-weight="600" fill="#abcad1" text-anchor="middle" >5</text><rect x="780" y="138" width="66" height="66" rx="0" fill="#0d2d3c" stroke="#6ec5c4" stroke-width="1"/>
+<text x="803" y="168" font-family="Consolas,Menlo,monospace" font-size="18" font-weight="600" fill="#abcad1" text-anchor="middle" >3</text><rect x="736" y="160" width="44" height="44" rx="0" fill="#0d2d3c" stroke="#6ec5c4" stroke-width="1"/>
+<text x="765" y="179" font-family="Consolas,Menlo,monospace" font-size="18" font-weight="600" fill="#abcad1" text-anchor="middle" >2</text><rect x="736" y="138" width="22" height="22" rx="0" fill="#0d2d3c" stroke="#6ec5c4" stroke-width="1"/>
+<text x="748" y="154" font-family="Consolas,Menlo,monospace" font-size="12" font-weight="600" fill="#abcad1" text-anchor="middle" >1</text><rect x="758" y="138" width="22" height="22" rx="0" fill="#0d2d3c" stroke="#6ec5c4" stroke-width="1"/>
+<text x="770" y="154" font-family="Consolas,Menlo,monospace" font-size="12" font-weight="600" fill="#abcad1" text-anchor="middle" >1</text>
+<path d="M560 204A176 176 0 0 1 736 28A110 110 0 0 1 846 138A66 66 0 0 1 780 204A44 44 0 0 1 736 160A22 22 0 0 1 758 138A22 22 0 0 1 780 160" fill="none" stroke="#ffde91" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<g class="motion"><g>
+<path d="M560 204A176 176 0 0 1 736 28A110 110 0 0 1 846 138A66 66 0 0 1 780 204A44 44 0 0 1 736 160A22 22 0 0 1 758 138A22 22 0 0 1 780 160" fill="none" stroke="#acfdf0" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" pathLength="100" stroke-dasharray="100"/><animate attributeName="stroke-dashoffset" values="100;0;0;100" keyTimes="0;.71;.83;1" dur="8s" repeatCount="indefinite"/></g><g><circle cx="0" cy="0" r="20" fill="url(#glow)"/><circle cx="0" cy="0" r="5" fill="#fff9c0"/><animateMotion path="M560 204A176 176 0 0 1 736 28A110 110 0 0 1 846 138A66 66 0 0 1 780 204A44 44 0 0 1 736 160A22 22 0 0 1 758 138A22 22 0 0 1 780 160" dur="8s" repeatCount="indefinite"/></g></g></g>
+<g transform="rotate(18 892 97)"><rect x="882" y="17" width="18" height="145" rx="1" fill="url(#wood)"/>
+<path d="M882 162H900L891 189Z" fill="#f6dcb1"/>
+<path d="M887 179H895L891 189Z" fill="#071622"/><rect x="882" y="4" width="18" height="18" rx="5" fill="#e87870"/><rect x="881" y="15" width="20" height="15" rx="1" fill="url(#metal)"/>
+<path d="M889 35V157" fill="none" stroke="#ffe3a7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+</g>
+<rect x="1" y="1" width="998" height="238" rx="21" fill="none" stroke="#6ffbd8" stroke-opacity=".4"/>
+</svg>

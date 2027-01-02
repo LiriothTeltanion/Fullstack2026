@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="240" viewBox="0 0 1000 240" role="img" aria-labelledby="title desc">
+<title id="title">Reading order</title>
+<desc id="desc">An open book pairs Spanish libro with Hebrew sefer. Spanish runs left to right, Hebrew right to left.</desc>
+
+<defs>
+<linearGradient id="paper" x2="1" y2="0"><stop offset="0" stop-color="#c7a680"/><stop offset="0.25" stop-color="#fff0d1"/><stop offset="0.5" stop-color="#fff2d4"/><stop offset="0.75" stop-color="#f8dbbc"/><stop offset="1" stop-color="#ad815c"/></linearGradient>
+<linearGradient id="spine" x2="1" y2="0"><stop offset="0" stop-color="#663544"/><stop offset="0.5" stop-color="#bd805f"/><stop offset="1" stop-color="#421e39"/></linearGradient>
+<linearGradient id="sky" x2="0" y2="1"><stop offset="0" stop-color="#586693"/><stop offset="0.5" stop-color="#faa387"/><stop offset="1" stop-color="#ffcd7d"/></linearGradient>
+<linearGradient id="wall" x2="1" y2="0"><stop offset="0" stop-color="#071326"/><stop offset="0.5" stop-color="#34223b"/><stop offset="1" stop-color="#72454a"/></linearGradient><radialGradient id="glow" cx=".5" cy=".5" r=".50"><stop offset="0" stop-color="#ffbe9e"/><stop offset="1" stop-color="#ffbe9e" stop-opacity="0"/></radialGradient><clipPath id="trim"><rect x="1" y="1" width="998" height="238" rx="21"/></clipPath><pattern id="grain" width="29" height="29" patternUnits="userSpaceOnUse">
+<path d="M0 29V0H29" stroke="#b6f3ff" opacity=".13" fill="none"/></pattern></defs>
+<g clip-path="url(#trim)">
+<rect x="0" y="0" width="1000" height="240" rx="0" fill="url(#wall)"/><rect x="464" y="0" width="536" height="240" rx="0" fill="url(#grain)"/><ellipse cx="769" cy="121" rx="311" ry="224" fill="url(#glow)" opacity=".23"/>
+<path d="M0 218Q340 248 585 191T1010 206V240H0Z" fill="#051020" opacity=".34"/>
+<path d="M0 222Q363 253 584 200T1010 210" fill="none" stroke="#ffbe9e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".26"/>
+<path d="M45 45H70" fill="none" stroke="#ffbe9e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="85" y="51" font-family="Consolas,Menlo,monospace" font-size="18" font-weight="700" fill="#ffbe9e" text-anchor="start" letter-spacing="2">07 / ES / HE</text>
+<text x="42" y="128" font-family="system-ui,Arial,sans-serif" font-size="53" font-weight="770" fill="#f4f9ff" text-anchor="start" letter-spacing="-1.8">Reading order</text>
+<text x="45" y="190" font-size="29" font-family="Consolas,Menlo,monospace" font-weight="600" fill="#d2dfef">Spanish → <tspan fill="#ffbe9e">← Hebrew</tspan></text>
+<ellipse cx="738" cy="215" rx="245" ry="24" fill="#081425" opacity=".7"/>
+<path d="M492 28Q618 5 725 39Q849 0 959 28V213Q825 196 725 231Q607 197 492 213Z" fill="#754454" stroke="#d09976" stroke-width="3"/><rect x="699" y="47" width="56" height="186" rx="13" fill="url(#spine)"/>
+<path d="M500 23Q611 0 725 34Q835 -4 950 21V204Q826 191 725 221Q608 189 500 204Z" fill="#e2bd9d"/>
+<path d="M504 18Q611 -4 725 29V214Q610 183 504 198Z" fill="url(#paper)"/>
+<path d="M725 29Q838 -4 945 18V198Q828 183 725 214Z" fill="url(#paper)"/>
+<path d="M725 31V210" fill="none" stroke="#805446" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M676 13L696 17V69L684 57L676 69Z" fill="#a73839"/>
+<text x="602" y="84" font-family="Georgia,serif" font-size="40" font-weight="650" fill="#23384b" text-anchor="middle" >Libro</text>
+<text x="834" y="84" font-family="Arial,sans-serif" font-size="46" font-weight="700" fill="#23384b" text-anchor="middle" >ספר</text><rect x="529" y="117" width="165" height="56" rx="3" fill="url(#sky)"/><rect x="755" y="117" width="165" height="56" rx="3" fill="url(#sky)"/><circle cx="656" cy="144" r="13" fill="#ffefaf"/><circle cx="802" cy="146" r="11" fill="#ffe7a7"/>
+<path d="M529 144L550 135L565 147L599 124L649 157L682 133L694 144V173H529Z" fill="#59608a"/>
+<path d="M529 157Q544 145 567 159Q610 167 634 153Q661 142 694 153V173H529Z" fill="#234b57"/>
+<path d="M755 146Q801 166 854 152L920 142V173H755Z" fill="#b56c4a"/>
+<path d="M755 169H798V156H809V161H817V147H824V159H836V153H855V161H862V133H867V161H882V151H897V166H920V173H755Z" fill="#47395a"/>
+<path d="M532 100h152l-11 -5m10 5l-11 5" fill="none" stroke="#8c5350" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M917 100h-152l10 -5m-11 5l10 5" fill="none" stroke="#8c5350" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<rect x="1" y="1" width="998" height="238" rx="21" fill="none" stroke="#ffbe9e" stroke-opacity=".4"/>
+</svg>
