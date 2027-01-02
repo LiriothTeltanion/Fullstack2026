@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="240" viewBox="0 0 1000 240" role="img" aria-labelledby="title desc">
+<title id="title">Precision</title>
+<desc id="desc">The React calculator displays 0.3 for 0.1 plus 0.2. This is a tested display result, not raw JavaScript addition.</desc>
+<style>@media (prefers-reduced-motion: reduce){.motion{display:none}}</style>
+<defs>
+<linearGradient id="metal" x2="1" y2="0"><stop offset="0" stop-color="#263a4d"/><stop offset="0.167" stop-color="#d2e7ed"/><stop offset="0.333" stop-color="#617789"/><stop offset="0.5" stop-color="#30404f"/><stop offset="0.667" stop-color="#a7c8d2"/><stop offset="0.833" stop-color="#e2f9ff"/><stop offset="1" stop-color="#586671"/></linearGradient>
+<linearGradient id="shell" x2="0" y2="1"><stop offset="0" stop-color="#fcebd8"/><stop offset="0.5" stop-color="#d5c3b2"/><stop offset="1" stop-color="#b49d94"/></linearGradient>
+<linearGradient id="key" x2="0" y2="1"><stop offset="0" stop-color="#4e5961"/><stop offset="1" stop-color="#26373e"/></linearGradient>
+<linearGradient id="lcd" x2="0" y2="1"><stop offset="0" stop-color="#829d8b"/><stop offset="1" stop-color="#c5d0a1"/></linearGradient>
+<linearGradient id="wall" x2="1" y2="0"><stop offset="0" stop-color="#071326"/><stop offset="0.5" stop-color="#1c3041"/><stop offset="1" stop-color="#2d5752"/></linearGradient><radialGradient id="glow" cx=".5" cy=".5" r=".50"><stop offset="0" stop-color="#94f0df"/><stop offset="1" stop-color="#94f0df" stop-opacity="0"/></radialGradient><clipPath id="trim"><rect x="1" y="1" width="998" height="238" rx="21"/></clipPath><pattern id="grain" width="29" height="29" patternUnits="userSpaceOnUse">
+<path d="M0 29V0H29" stroke="#b6f3ff" opacity=".13" fill="none"/></pattern></defs>
+<g clip-path="url(#trim)">
+<rect x="0" y="0" width="1000" height="240" rx="0" fill="url(#wall)"/><rect x="464" y="0" width="536" height="240" rx="0" fill="url(#grain)"/><ellipse cx="769" cy="121" rx="311" ry="224" fill="url(#glow)" opacity=".23"/>
+<path d="M0 218Q340 248 585 191T1010 206V240H0Z" fill="#051020" opacity=".34"/>
+<path d="M0 222Q363 253 584 200T1010 210" fill="none" stroke="#94f0df" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".26"/>
+<path d="M45 45H70" fill="none" stroke="#94f0df" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="85" y="51" font-family="Consolas,Menlo,monospace" font-size="18" font-weight="700" fill="#94f0df" text-anchor="start" letter-spacing="2">06 / REACT</text>
+<text x="42" y="128" font-family="system-ui,Arial,sans-serif" font-size="60" font-weight="770" fill="#f4f9ff" text-anchor="start" letter-spacing="-1.8">Precision</text>
+<text x="45" y="190" font-size="34" font-family="Consolas,Menlo,monospace" font-weight="600" fill="#d2dfef">0.1 + 0.2 <tspan fill="#94f0df">= 0.3</tspan></text>
+<ellipse cx="713" cy="224" rx="236" ry="17" fill="#071221" opacity=".66"/>
+<g transform="rotate(-2 736 119)"><rect x="530" y="27" width="407" height="205" rx="21" fill="#50424b"/><rect x="530" y="13" width="407" height="207" rx="21" fill="url(#shell)" stroke="#e1e1cf"/><rect x="543" y="26" width="382" height="69" rx="13" fill="#282d36"/><rect x="555" y="34" width="354" height="51" rx="5" fill="url(#lcd)"/>
+<text x="895" y="73" font-family="Consolas,Menlo,monospace" font-size="43" font-weight="700" fill="#16372e" text-anchor="end" >0.3</text>
+<text x="568" y="68" font-family="Consolas,Menlo,monospace" font-size="24" font-weight="500" fill="#344f45" text-anchor="start" >0.1 + 0.2</text><rect x="548" y="107" width="67" height="28" rx="5" fill="#473839"/><rect x="548" y="103" width="67" height="28" rx="5" fill="url(#key)"/>
+<text x="581" y="124" font-family="Consolas,Menlo,monospace" font-size="21" font-weight="600" fill="#f4f7ff" text-anchor="middle" >7</text><rect x="623" y="107" width="67" height="28" rx="5" fill="#473839"/><rect x="623" y="103" width="67" height="28" rx="5" fill="url(#key)"/>
+<text x="656" y="124" font-family="Consolas,Menlo,monospace" font-size="21" font-weight="600" fill="#f4f7ff" text-anchor="middle" >8</text><rect x="698" y="107" width="67" height="28" rx="5" fill="#473839"/><rect x="698" y="103" width="67" height="28" rx="5" fill="url(#key)"/>
+<text x="731" y="124" font-family="Consolas,Menlo,monospace" font-size="21" font-weight="600" fill="#f4f7ff" text-anchor="middle" >9</text><rect x="773" y="107" width="67" height="28" rx="5" fill="#473839"/><rect x="773" y="103" width="67" height="28" rx="5" fill="#086c70"/>
+<text x="806" y="124" font-family="Consolas,Menlo,monospace" font-size="21" font-weight="600" fill="#f4f7ff" text-anchor="middle" >÷</text><rect x="848" y="107" width="67" height="28" rx="5" fill="#473839"/><rect x="848" y="103" width="67" height="28" rx="5" fill="#be573d"/>
+<text x="881" y="124" font-family="Consolas,Menlo,monospace" font-size="21" font-weight="600" fill="#f4f7ff" text-anchor="middle" >C</text><rect x="548" y="142" width="67" height="28" rx="5" fill="#473839"/><rect x="548" y="138" width="67" height="28" rx="5" fill="url(#key)"/>
+<text x="581" y="159" font-family="Consolas,Menlo,monospace" font-size="21" font-weight="600" fill="#f4f7ff" text-anchor="middle" >4</text><rect x="623" y="142" width="67" height="28" rx="5" fill="#473839"/><rect x="623" y="138" width="67" height="28" rx="5" fill="url(#key)"/>
+<text x="656" y="159" font-family="Consolas,Menlo,monospace" font-size="21" font-weight="600" fill="#f4f7ff" text-anchor="middle" >5</text><rect x="698" y="142" width="67" height="28" rx="5" fill="#473839"/><rect x="698" y="138" width="67" height="28" rx="5" fill="url(#key)"/>
+<text x="731" y="159" font-family="Consolas,Menlo,monospace" font-size="21" font-weight="600" fill="#f4f7ff" text-anchor="middle" >6</text><rect x="773" y="142" width="67" height="28" rx="5" fill="#473839"/><rect x="773" y="138" width="67" height="28" rx="5" fill="#086c70"/>
+<text x="806" y="159" font-family="Consolas,Menlo,monospace" font-size="21" font-weight="600" fill="#f4f7ff" text-anchor="middle" >×</text><rect x="848" y="142" width="67" height="28" rx="5" fill="#473839"/><rect x="848" y="138" width="67" height="28" rx="5" fill="#086c70"/>
+<text x="881" y="159" font-family="Consolas,Menlo,monospace" font-size="21" font-weight="600" fill="#f4f7ff" text-anchor="middle" >−</text><rect x="548" y="177" width="67" height="28" rx="5" fill="#473839"/><rect x="548" y="173" width="67" height="28" rx="5" fill="url(#key)"/>
+<text x="581" y="194" font-family="Consolas,Menlo,monospace" font-size="21" font-weight="600" fill="#f4f7ff" text-anchor="middle" >1</text>
+<g class="motion"><g><rect x="548" y="173" width="67" height="28" rx="5" fill="none" stroke="#abfff4" stroke-width="3"/><animate attributeName="opacity" values="0;1;0;0;0;0;0;0" dur="4.8s" repeatCount="indefinite" begin="0.0s"/></g></g><rect x="623" y="177" width="67" height="28" rx="5" fill="#473839"/><rect x="623" y="173" width="67" height="28" rx="5" fill="url(#key)"/>
+<text x="656" y="194" font-family="Consolas,Menlo,monospace" font-size="21" font-weight="600" fill="#f4f7ff" text-anchor="middle" >2</text>
+<g class="motion"><g><rect x="623" y="173" width="67" height="28" rx="5" fill="none" stroke="#abfff4" stroke-width="3"/><animate attributeName="opacity" values="0;1;0;0;0;0;0;0" dur="4.8s" repeatCount="indefinite" begin="1.38s"/></g></g><rect x="698" y="177" width="67" height="28" rx="5" fill="#473839"/><rect x="698" y="173" width="67" height="28" rx="5" fill="url(#key)"/>
+<text x="731" y="194" font-family="Consolas,Menlo,monospace" font-size="21" font-weight="600" fill="#f4f7ff" text-anchor="middle" >3</text><rect x="773" y="177" width="67" height="28" rx="5" fill="#473839"/><rect x="773" y="173" width="67" height="28" rx="5" fill="#086c70"/>
+<text x="806" y="194" font-family="Consolas,Menlo,monospace" font-size="21" font-weight="600" fill="#f4f7ff" text-anchor="middle" >+</text>
+<g class="motion"><g><rect x="773" y="173" width="67" height="28" rx="5" fill="none" stroke="#abfff4" stroke-width="3"/><animate attributeName="opacity" values="0;1;0;0;0;0;0;0" dur="4.8s" repeatCount="indefinite" begin="0.69s"/></g></g><rect x="848" y="177" width="67" height="28" rx="5" fill="#473839"/><rect x="848" y="173" width="67" height="28" rx="5" fill="#086c70"/>
+<text x="881" y="194" font-family="Consolas,Menlo,monospace" font-size="21" font-weight="600" fill="#f4f7ff" text-anchor="middle" >=</text>
+<g class="motion"><g><rect x="848" y="173" width="67" height="28" rx="5" fill="none" stroke="#abfff4" stroke-width="3"/><animate attributeName="opacity" values="0;1;0;0;0;0;0;0" dur="4.8s" repeatCount="indefinite" begin="2.07s"/></g></g>
+<g class="motion"><g>
+<path d="M772 58l9 9 15 -19" fill="none" stroke="#0c644d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><animate attributeName="opacity" values="0;0;0;0;1;1;1;0" dur="4.8s" repeatCount="indefinite"/></g></g></g>
+</g>
+<rect x="1" y="1" width="998" height="238" rx="21" fill="none" stroke="#94f0df" stroke-opacity=".4"/>
+</svg>

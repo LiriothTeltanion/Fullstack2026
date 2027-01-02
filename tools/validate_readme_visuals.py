@@ -167,6 +167,49 @@ def validate_svg(
     return animated
 
 
+# Keep the ordinary one-animation budget. These separately budgeted illustrations
+# are named, not a blanket exemption for a whole folder or all <picture> tags.
+LESSON_NAMES = ("fibonacci", "grid", "events", "orders", "local", "precision", "direction")
+LESSON_SVGS = frozenset(f"assets/readme/lessons/{name}.svg" for name in LESSON_NAMES)
+LESSON_BYTES = 12_000
+
+
+def validate_lessons(
+    repo: Path,
+    readme: str,
+    assets: dict[str, dict[str, object]],
+    animations: list[str],
+    problems: list[str],
+) -> None:
+    """Each visible section lesson needs one complete, lightweight static alternative."""
+    visible = re.sub(r"<details\b.*?</details>|<!--.*?-->", "", readme, flags=re.S | re.I)
+    pairs = re.findall(r"<picture\b[^>]*>(.*?)</picture>", visible, flags=re.S | re.I)
+    for path in sorted(LESSON_SVGS):
+        still = path.removesuffix(".svg") + "-still.svg"
+        if animations.count(path) != 1:
+            problems.append(f"expected exactly one animated lesson: {path}")
+        pattern = (
+            r'<source\s+media="\(prefers-reduced-motion: reduce\)"\s+srcset="'
+            + re.escape(still) + r'"\s*/?>\s*<img\s+src="'
+            + re.escape(path) + r'"\s+[^>]*>'
+        )
+        if sum(bool(re.fullmatch(pattern, pair.strip())) for pair in pairs) != 1:
+            problems.append(f"lesson needs a visible static/motion picture pair: {path}")
+        for relative in (path, still):
+            entry = assets.get(relative)
+            if not entry or entry.get("motion_required") is not (relative == path):
+                problems.append(f"lesson manifest classification mismatch: {relative}")
+            file = repo / relative
+            if not file.is_file() or file.stat().st_size > LESSON_BYTES:
+                problems.append(f"lesson missing or over {LESSON_BYTES} bytes: {relative}")
+        if not (repo / still).is_file():
+            continue
+        if ANIMATION_RE.search((repo / still).read_text(encoding="utf-8")):
+            problems.append(f"lesson fallback must be static: {still}")
+        if assets.get(path, {}).get("alt_text") != assets.get(still, {}).get("alt_text"):
+            problems.append(f"lesson alternatives disagree: {path}")
+
+
 def validate(repo: Path) -> list[str]:
     problems: list[str] = []
     readme_path = repo / "README.md"
@@ -176,7 +219,8 @@ def validate(repo: Path) -> list[str]:
     if not manifest_path.is_file():
         return ["assets/readme/visual_manifest.json is missing"]
 
-    references = root_image_references(readme_path.read_text(encoding="utf-8"))
+    readme = readme_path.read_text(encoding="utf-8")
+    references = root_image_references(readme)
     manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
     manifest_assets = {entry["path"]: entry for entry in manifest.get("assets", [])}
     animated: list[str] = []
@@ -206,8 +250,13 @@ def validate(repo: Path) -> list[str]:
         elif entry.get("sha256") != sha256(path):
             problems.append(f"visual manifest hash drift: {relative}")
 
-    if len(animated) > 1:
-        problems.append(f"root README references {len(animated)} animated SVGs; maximum is 1: {animated}")
+    if "section_animation_limit" in manifest.get("policy", {}) or LESSON_SVGS.intersection(manifest_assets):
+        if manifest.get("policy", {}).get("section_animation_limit") != len(LESSON_SVGS):
+            problems.append("section animation budget must match the named lessons")
+        validate_lessons(repo, readme, manifest_assets, animated, problems)
+    ordinary = [path for path in animated if path not in LESSON_SVGS]
+    if len(ordinary) > 1:
+        problems.append(f"root README references {len(ordinary)} animated SVGs; maximum is 1: {ordinary}")
 
     for relative, entry in manifest_assets.items():
         pure = PurePosixPath(relative)

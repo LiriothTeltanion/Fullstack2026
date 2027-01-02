@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="240" viewBox="0 0 1000 240" role="img" aria-labelledby="title desc">
+<title id="title">Order totals</title>
+<desc id="desc">A six-string guitar with a capo illustrates the SQL order: two string sets at 35 plus a capo at 49.90 total 119.90.</desc>
+
+<defs>
+<linearGradient id="gold" x2="0" y2="1"><stop offset="0" stop-color="#7c4219"/><stop offset="0.25" stop-color="#ffcb70"/><stop offset="0.5" stop-color="#fff1bb"/><stop offset="0.75" stop-color="#e79c48"/><stop offset="1" stop-color="#92461e"/></linearGradient>
+<linearGradient id="metal" x2="1" y2="0"><stop offset="0" stop-color="#263a4d"/><stop offset="0.167" stop-color="#d2e7ed"/><stop offset="0.333" stop-color="#617789"/><stop offset="0.5" stop-color="#30404f"/><stop offset="0.667" stop-color="#a7c8d2"/><stop offset="0.833" stop-color="#e2f9ff"/><stop offset="1" stop-color="#586671"/></linearGradient><radialGradient id="cedar" cx=".5" cy=".5" r=".50"><stop offset="0" stop-color="#ffce6a"/><stop offset="0.333" stop-color="#f79c4d"/><stop offset="0.667" stop-color="#c45b30"/><stop offset="1" stop-color="#5e2324"/></radialGradient>
+<linearGradient id="rosewood" x2="0" y2="1"><stop offset="0" stop-color="#642e20"/><stop offset="0.5" stop-color="#281926"/><stop offset="1" stop-color="#4f221c"/></linearGradient><pattern id="woodgrain" width="10" height="44" patternUnits="userSpaceOnUse">
+<path d="M0 4H10M0 9H10M0 14H10M0 17H10M0 20H10M0 27H10M0 35H10M0 39H10" stroke="#75352c" opacity=".24" fill="none"/></pattern>
+<linearGradient id="wall" x2="1" y2="0"><stop offset="0" stop-color="#071326"/><stop offset="0.5" stop-color="#311f32"/><stop offset="1" stop-color="#704031"/></linearGradient><radialGradient id="glow" cx=".5" cy=".5" r=".50"><stop offset="0" stop-color="#ffcf76"/><stop offset="1" stop-color="#ffcf76" stop-opacity="0"/></radialGradient><clipPath id="trim"><rect x="1" y="1" width="998" height="238" rx="21"/></clipPath><pattern id="grain" width="29" height="29" patternUnits="userSpaceOnUse">
+<path d="M0 29V0H29" stroke="#b6f3ff" opacity=".13" fill="none"/></pattern></defs>
+<g clip-path="url(#trim)">
+<rect x="0" y="0" width="1000" height="240" rx="0" fill="url(#wall)"/><rect x="464" y="0" width="536" height="240" rx="0" fill="url(#grain)"/><ellipse cx="769" cy="121" rx="311" ry="224" fill="url(#glow)" opacity=".23"/>
+<path d="M0 218Q340 248 585 191T1010 206V240H0Z" fill="#051020" opacity=".34"/>
+<path d="M0 222Q363 253 584 200T1010 210" fill="none" stroke="#ffcf76" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".26"/>
+<path d="M45 45H70" fill="none" stroke="#ffcf76" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="85" y="51" font-family="Consolas,Menlo,monospace" font-size="18" font-weight="700" fill="#ffcf76" text-anchor="start" letter-spacing="2">04 / POSTGRESQL</text>
+<text x="42" y="128" font-family="system-ui,Arial,sans-serif" font-size="56" font-weight="770" fill="#f4f9ff" text-anchor="start" letter-spacing="-1.8">Order totals</text>
+<text x="45" y="190" font-size="28" font-family="Consolas,Menlo,monospace" font-weight="600" fill="#d2dfef">2 × 35 + 49.90 <tspan fill="#ffcf76">= 119.90</tspan></text>
+<g transform="rotate(-15 730 119)">
+<g transform="translate(0 11)">
+<path d="M498 122C484 30 557 -18 643 17C684 34 695 72 740 52C801 23 840 47 856 90L863 121L856 163C831 223 782 217 739 196C700 176 677 221 631 233C551 256 485 215 498 122Z" fill="#3a161d" stroke="#241524" stroke-width="9"/></g>
+<path d="M498 122C484 30 557 -18 643 17C684 34 695 72 740 52C801 23 840 47 856 90L863 121L856 163C831 223 782 217 739 196C700 176 677 221 631 233C551 256 485 215 498 122Z" fill="url(#cedar)" stroke="#fee1a5" stroke-width="4"/>
+<path d="M498 122C484 30 557 -18 643 17C684 34 695 72 740 52C801 23 840 47 856 90L863 121L856 163C831 223 782 217 739 196C700 176 677 221 631 233C551 256 485 215 498 122Z" fill="url(#woodgrain)"/>
+<path d="M707 183Q748 172 749 145L817 144Q793 174 771 174Q742 197 707 183Z" fill="#4a1c20"/><circle cx="696" cy="125" r="58" fill="#36141c"/><circle cx="696" cy="125" r="55" fill="#f3c883"/><circle cx="696" cy="125" r="53" fill="#331b21"/><circle cx="696" cy="125" r="50" fill="#f7ce83"/><circle cx="696" cy="125" r="47" fill="#51221b"/><circle cx="696" cy="125" r="45" fill="#100f19"/><rect x="736" y="94" width="316" height="62" rx="5" fill="url(#rosewood)" stroke="#c67944" stroke-width="2"/><rect x="757" y="95" width="3" height="60" rx="0" fill="url(#metal)"/><rect x="781" y="95" width="3" height="60" rx="0" fill="url(#metal)"/><rect x="806" y="95" width="3" height="60" rx="0" fill="url(#metal)"/><rect x="834" y="95" width="3" height="60" rx="0" fill="url(#metal)"/><rect x="865" y="95" width="3" height="60" rx="0" fill="url(#metal)"/><rect x="899" y="95" width="3" height="60" rx="0" fill="url(#metal)"/><rect x="937" y="95" width="3" height="60" rx="0" fill="url(#metal)"/><rect x="979" y="95" width="3" height="60" rx="0" fill="url(#metal)"/><circle cx="768" cy="125" r="4" fill="#fbe3b2"/><circle cx="821" cy="125" r="4" fill="#fbe3b2"/><circle cx="917" cy="125" r="4" fill="#fbe3b2"/>
+<path d="M549 75Q566 60 587 80L586 170Q567 189 549 173L555 155V95Z" fill="#431e1e"/><rect x="577" y="95" width="5" height="64" rx="1" fill="#fff8bc"/><circle cx="564" cy="103" r="3.6" fill="#ffe5bb"/>
+<path d="M564 103H1030" fill="none" stroke="#fff0d8" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/><circle cx="564" cy="112" r="3.6" fill="#ffe5bb"/>
+<path d="M564 112H1030" fill="none" stroke="#fff0d8" stroke-width="1.69" stroke-linecap="round" stroke-linejoin="round"/><circle cx="564" cy="121" r="3.6" fill="#ffe5bb"/>
+<path d="M564 121H1030" fill="none" stroke="#fff0d8" stroke-width="1.48" stroke-linecap="round" stroke-linejoin="round"/><circle cx="564" cy="130" r="3.6" fill="#ffe5bb"/>
+<path d="M564 130H1030" fill="none" stroke="#fff0d8" stroke-width="1.27" stroke-linecap="round" stroke-linejoin="round"/><circle cx="564" cy="139" r="3.6" fill="#ffe5bb"/>
+<path d="M564 139H1030" fill="none" stroke="#fff0d8" stroke-width="1.06" stroke-linecap="round" stroke-linejoin="round"/><circle cx="564" cy="148" r="3.6" fill="#ffe5bb"/>
+<path d="M564 148H1030" fill="none" stroke="#fff0d8" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round"/><rect x="886" y="83" width="16" height="85" rx="6" fill="url(#metal)"/><rect x="886" y="81" width="16" height="7" rx="3" fill="#172332"/>
+<path d="M885 167Q861 165 854 175L832 196Q861 198 898 175Z" fill="#27313d"/></g>
+</g>
+<rect x="1" y="1" width="998" height="238" rx="21" fill="none" stroke="#ffcf76" stroke-opacity=".4"/>
+</svg>

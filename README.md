@@ -19,6 +19,13 @@ I wrote these exercises, mini-projects and tests during fourteen weeks of full-s
 
 </div>
 
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/readme/lessons/fibonacci-still.svg">
+    <img src="assets/readme/lessons/fibonacci.svg" width="100%" alt="A spiral connects squares with sides 1, 1, 2, 3, 5 and 8. The first seven Fibonacci numbers end in 8.">
+  </picture>
+</p>
+
 ## Three exercises you can run in a browser
 
 1. **[Python · Fibonacci](https://kevin-fullstack2026.vercel.app/python-demo/index.html?exercise=Week1Python%2FRemoteLearningPython%2FExercises%2FFibonacci)** — Enter `7` and choose **Run Python**. The list ends in `8`. Try `8` for a final value of `13`. Compare the [loop and memoized recursion](Week1Python/RemoteLearningPython/Exercises/Fibonacci/fibonacci.py) with the [first-click test](tests/js/python_lab.test.mjs). The first run downloads about 14 MB.
@@ -84,6 +91,13 @@ Recorded on the live site on 27 December 2026.
 [Changelog](CHANGELOG.md)
 
 ---
+
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/readme/lessons/grid-still.svg">
+    <img src="assets/readme/lessons/grid.svg" width="100%" alt="A pixel rocket on a vintage monitor. A 16 by 16 drawing grid contains 256 cells.">
+  </picture>
+</p>
 
 ## ✨ Overview
 
@@ -221,6 +235,13 @@ The [course map](.learning/course-map.yml) lists every week and day, and the [di
 
 ---
 
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/readme/lessons/events-still.svg">
+    <img src="assets/readme/lessons/events.svg" width="100%" alt="The drum pad maps the J key to a snare hit. A signal runs from the key to a red snare drum.">
+  </picture>
+</p>
+
 ## Two JavaScript exercises to try
 
 | [Pixel art](Week3JavaScriptandDOM/Day5MiniProject/Exercises/MiniProjectColoringGame/index.html) | [Drum pads](Week3JavaScriptandDOM/Day5MiniProject/Exercises/drumset-mini/index.html) |
@@ -238,6 +259,13 @@ Open either exercise's local `index.html` in a browser. Both screenshots were ca
 | [Read the weather exercise](Week8React/Day3ReactAdvancedHooks/Exercises/HeroloAssignment/README.md) | [Read the client and server setup](Week10AdvancedTypeScriptAndAuthentication/Day4TypeScriptAuthenticationProject/Exercises/CollaborativeStorytellingApp/README.md) |
 
 Captured on 21 December 2026 from the public Render frontends. The forecast reflects that session. The storytelling preview stops at the sign-in screen.
+
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/readme/lessons/orders-still.svg">
+    <img src="assets/readme/lessons/orders.svg" width="100%" alt="A six-string guitar with a capo illustrates the SQL order: two string sets at 35 plus a capo at 49.90 total 119.90.">
+  </picture>
+</p>
 
 ## 🌟 Project highlights
 
@@ -315,6 +343,13 @@ The browser labs use temporary accounts, in-memory stores, local request dispatc
 
 ---
 
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/readme/lessons/local-still.svg">
+    <img src="assets/readme/lessons/local.svg" width="100%" alt="A laptop terminal runs npm run dev to serve the demo site locally on port 8000. A signal travels to a stack of servers.">
+  </picture>
+</p>
+
 ## ⚡ Quick start
 
 ```powershell
@@ -341,6 +376,13 @@ The first build needs internet access for the locked client packages and pinned 
 To log the next exercise in my own words, I use the small intake tool (`npm run intake -- add`, or `npm run intake -- next` to see what is queued). It never copies course material. See the [intake guide](.learning/intake/README.md).
 
 ---
+
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/readme/lessons/precision-still.svg">
+    <img src="assets/readme/lessons/precision.svg" width="100%" alt="The React calculator displays 0.3 for 0.1 plus 0.2. This is a tested display result, not raw JavaScript addition.">
+  </picture>
+</p>
 
 ## 🧪 Quality and testing
 
@@ -417,6 +459,13 @@ Conventions: folder names stay ASCII PascalCase (icons live only in display titl
 - See the [security policy](SECURITY.md) for reporting a problem.
 
 ---
+
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/readme/lessons/direction-still.svg">
+    <img src="assets/readme/lessons/direction.svg" width="100%" alt="An open book pairs Spanish libro with Hebrew sefer. Spanish runs left to right, Hebrew right to left.">
+  </picture>
+</p>
 
 ## 🌍 Multilingual summary
 

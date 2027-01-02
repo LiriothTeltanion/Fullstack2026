@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="240" viewBox="0 0 1000 240" role="img" aria-labelledby="title desc">
+<title id="title">Local server</title>
+<desc id="desc">A laptop terminal runs npm run dev to serve the demo site locally on port 8000. A signal travels to a stack of servers.</desc>
+<style>@media (prefers-reduced-motion: reduce){.motion{display:none}}</style>
+<defs>
+<linearGradient id="metal" x2="1" y2="0"><stop offset="0" stop-color="#263a4d"/><stop offset="0.167" stop-color="#d2e7ed"/><stop offset="0.333" stop-color="#617789"/><stop offset="0.5" stop-color="#30404f"/><stop offset="0.667" stop-color="#a7c8d2"/><stop offset="0.833" stop-color="#e2f9ff"/><stop offset="1" stop-color="#586671"/></linearGradient>
+<linearGradient id="case" x2="0" y2="1"><stop offset="0" stop-color="#8699b7"/><stop offset="0.5" stop-color="#263f58"/><stop offset="1" stop-color="#132136"/></linearGradient>
+<linearGradient id="rack" x2="0" y2="1"><stop offset="0" stop-color="#3b647c"/><stop offset="1" stop-color="#102d43"/></linearGradient>
+<linearGradient id="screen" x2="0" y2="1"><stop offset="0" stop-color="#133e50"/><stop offset="1" stop-color="#071b32"/></linearGradient>
+<linearGradient id="wall" x2="1" y2="0"><stop offset="0" stop-color="#071326"/><stop offset="0.5" stop-color="#092b42"/><stop offset="1" stop-color="#16455d"/></linearGradient><radialGradient id="glow" cx=".5" cy=".5" r=".50"><stop offset="0" stop-color="#85ecff"/><stop offset="1" stop-color="#85ecff" stop-opacity="0"/></radialGradient><clipPath id="trim"><rect x="1" y="1" width="998" height="238" rx="21"/></clipPath><pattern id="grain" width="29" height="29" patternUnits="userSpaceOnUse">
+<path d="M0 29V0H29" stroke="#b6f3ff" opacity=".13" fill="none"/></pattern></defs>
+<g clip-path="url(#trim)">
+<rect x="0" y="0" width="1000" height="240" rx="0" fill="url(#wall)"/><rect x="464" y="0" width="536" height="240" rx="0" fill="url(#grain)"/><ellipse cx="769" cy="121" rx="311" ry="224" fill="url(#glow)" opacity=".23"/>
+<path d="M0 218Q340 248 585 191T1010 206V240H0Z" fill="#051020" opacity=".34"/>
+<path d="M0 222Q363 253 584 200T1010 210" fill="none" stroke="#85ecff" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" opacity=".26"/>
+<path d="M45 45H70" fill="none" stroke="#85ecff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="85" y="51" font-family="Consolas,Menlo,monospace" font-size="18" font-weight="700" fill="#85ecff" text-anchor="start" letter-spacing="2">05 / DEVELOPMENT</text>
+<text x="42" y="128" font-family="system-ui,Arial,sans-serif" font-size="55" font-weight="770" fill="#f4f9ff" text-anchor="start" letter-spacing="-1.8">Local server</text>
+<text x="45" y="190" font-size="30" font-family="Consolas,Menlo,monospace" font-weight="600" fill="#d2dfef">npm run dev <tspan fill="#85ecff">→ :8000</tspan></text>
+<ellipse cx="734" cy="219" rx="237" ry="19" fill="#030b19" opacity=".7"/>
+<path d="M802 51l26 -23h134l-22 23Z" fill="#6f90aa"/>
+<path d="M940 51l22 -23v46l-22 23Z" fill="#0a1a2b"/><rect x="802" y="51" width="138" height="46" rx="5" fill="url(#rack)" stroke="#7494ae"/><rect x="818" y="63" width="83" height="23" rx="4" fill="#0a202e"/>
+<path d="M827 68v13M834 68v13M841 68v13M848 68v13M855 68v13M862 68v13M869 68v13M876 68v13M883 68v13M890 68v13" fill="none" stroke="#43778d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="921" cy="74" r="5" fill="#8bfce2"/>
+<g class="motion"><g><circle cx="921" cy="74" r="12" fill="url(#glow)"/><animate attributeName="opacity" values=".22;1;.22" dur="3s" repeatCount="indefinite" begin="0.0s"/></g></g>
+<path d="M802 102l26 -23h134l-22 23Z" fill="#6f90aa"/>
+<path d="M940 102l22 -23v46l-22 23Z" fill="#0a1a2b"/><rect x="802" y="102" width="138" height="46" rx="5" fill="url(#rack)" stroke="#7494ae"/><rect x="818" y="114" width="83" height="23" rx="4" fill="#0a202e"/>
+<path d="M827 119v13M834 119v13M841 119v13M848 119v13M855 119v13M862 119v13M869 119v13M876 119v13M883 119v13M890 119v13" fill="none" stroke="#43778d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="921" cy="125" r="5" fill="#8bfce2"/>
+<g class="motion"><g><circle cx="921" cy="125" r="12" fill="url(#glow)"/><animate attributeName="opacity" values=".22;1;.22" dur="3s" repeatCount="indefinite" begin="-0.75s"/></g></g>
+<path d="M802 153l26 -23h134l-22 23Z" fill="#6f90aa"/>
+<path d="M940 153l22 -23v46l-22 23Z" fill="#0a1a2b"/><rect x="802" y="153" width="138" height="46" rx="5" fill="url(#rack)" stroke="#7494ae"/><rect x="818" y="165" width="83" height="23" rx="4" fill="#0a202e"/>
+<path d="M827 170v13M834 170v13M841 170v13M848 170v13M855 170v13M862 170v13M869 170v13M876 170v13M883 170v13M890 170v13" fill="none" stroke="#43778d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="921" cy="176" r="5" fill="#8bfce2"/>
+<g class="motion"><g><circle cx="921" cy="176" r="12" fill="url(#glow)"/><animate attributeName="opacity" values=".22;1;.22" dur="3s" repeatCount="indefinite" begin="-1.5s"/></g></g>
+<path d="M741 184V207Q741 219 753 219H910Q923 219 923 198" fill="none" stroke="#041324" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M741 184V207Q741 219 753 219H910Q923 219 923 198" fill="none" stroke="#5ad9fc" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<g class="motion"><g><circle cx="0" cy="0" r="20" fill="url(#glow)"/><circle cx="0" cy="0" r="5" fill="#fdffbd"/><animateMotion path="M741 184V207Q741 219 753 219H910Q923 219 923 198" dur="3.2s" repeatCount="indefinite"/></g></g>
+<g transform="rotate(-3 631 122)"><rect x="509" y="28" width="257" height="164" rx="10" fill="url(#case)" stroke="#9fbbd5"/><rect x="517" y="36" width="241" height="143" rx="4" fill="url(#screen)"/><circle cx="637" cy="32" r="1.5" fill="#081626"/>
+<path d="M517 58H758" fill="none" stroke="#2a576e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/><circle cx="531" cy="47" r="3.5" fill="#ff9084"/><circle cx="543" cy="47" r="3.5" fill="#ffcb78"/><circle cx="555" cy="47" r="3.5" fill="#77edc3"/>
+<text x="531" y="92" font-family="Consolas,Menlo,monospace" font-size="23" font-weight="650" fill="#9ff9ef" text-anchor="start" >$ npm run dev</text>
+<text x="531" y="129" font-family="Consolas,Menlo,monospace" font-size="23" font-weight="650" fill="#c8f5ff" text-anchor="start" >localhost:8000</text>
+<g class="motion"><g><rect x="533" y="144" width="13" height="19" rx="0" fill="#84e6f4"/><animate attributeName="opacity" values="1;1;.1;.1;1" dur="2.7s" repeatCount="indefinite"/></g></g>
+<path d="M509 185H766L798 209H471Z" fill="#94acbd"/><rect x="471" y="209" width="327" height="8" rx="4" fill="url(#case)"/>
+<path d="M521 190H755M512 195H763M504 200H772" fill="none" stroke="#355266" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="11 3"/><rect x="606" y="202" width="60" height="5" rx="2" fill="#5a768a"/></g>
+</g>
+<rect x="1" y="1" width="998" height="238" rx="21" fill="none" stroke="#85ecff" stroke-opacity=".4"/>
+</svg>
